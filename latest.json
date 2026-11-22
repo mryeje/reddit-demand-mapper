@@ -1,98 +1,112 @@
 [
   {
     "theme": "power_tools",
-    "post_count": 105,
-    "avg_engagement": 115.6952380952381,
-    "avg_relevance": 18.275047619047616,
-    "total_comments": 4057,
-    "demand_strength": 222005.27847619043,
+    "post_count": 122,
+    "avg_engagement": 166.65573770491804,
+    "avg_relevance": 16.21859016393441,
+    "total_comments": 5508,
+    "demand_strength": 329756.3752131145,
     "sample_posts": [
       {
-        "subreddit": "woodworking",
-        "title": "Shoji Lamp Revisited",
-        "selftext": "Hi all, since posting my last Shoji lamp, I made another \"sister\" lamp. I also got a few DMs asking general Kumiko questions and I wanted to give some more detail about what is needed to make these lamps (both tools and skill-wise).\n\nKumiko as it's intimidating for a beginner - and I'm not going to lie, it IS intimidating.  But with some patience, the right jigs setup, and willingness to redo some cuts which will inevitably go awry, it's quite possible.  \n\n1 - A table saw. I personally use a Dewalt 7491RS.  It's a contractors saw but I dialed it in very well in my calibration, which is important when making the rails of the lamp.  If things are even more than 1/32\" out of square, it's noticeable - CALIBRATION IS KEY!\n\nOnce calibrated square, you then need to build a Kumiko cross-cut sled. There are varying degrees of complexity in which crosscut sleds can be built, but the important thing is you build one which is square to the blade, has no wobble in the mitre slots, and allows for re",
-        "score": 544,
-        "num_comments": 16,
-        "created_utc": 1794351798.0,
-        "url": "https://www.reddit.com/gallery/1xt1jbo",
-        "permalink": "https://reddit.com/r/woodworking/comments/1xt1jbo/shoji_lamp_revisited/",
-        "relevance_score": 67.86,
+        "subreddit": "Dewalt",
+        "title": "DeWalt clearance at Home Depot and Lowe's, 3 weeks later: 57% off 20V XR 4Ah 2-packs, ATOMIC and FLEXVOLT still half off",
+        "selftext": "Follow-up to the check from a few weeks ago ([https://www.reddit.com/r/Dewalt/comments/1xk1j1o/comment/19supdyb6dute/](https://www.reddit.com/r/Dewalt/comments/1xk1j1o/comment/19supdyb6dute/)).\n\nThe best new find is the 20V MAX XR 4.0Ah battery 2-pack at $116.35 (was $269) at Home Depot. It dropped to that price at about 137 stores this week. Lowe's also has the 20V XR 3-speed oscillating kit at half off in about 95 stores.\n\nEach line shows the store with the lowest price.\n\n**Lowe's**\n\nNew this time:\n\n* [20V XR Brushless 3-Speed Oscillating Multi-Tool Kit (DCS356SD1)](https://endless.page/go?u=https%3A%2F%2Fwww.lowes.com%2Fpd%2FDEWALT-DEWALT-20V-XR-Cordless-Oscillating-Tool-Kit%2F5001914553&src=reddit&c=dewalt-1118&k=5001914553): **$124.52** (was $249) at **Franklin, KY** (10), \\~95 stores\n* [20V MAX 12\" Dual Bevel Sliding Cordless Miter Saw (DCS785B)](https://endless.page/go?u=https%3A%2F%2Fwww.lowes.com%2Fpd%2FDEWALT-20V-XR-12-In-Dual-Bevel-Sliding-Miter-Saw%2F5015801601&src=reddit&c",
+        "score": 63,
+        "num_comments": 30,
+        "created_utc": 1795058801.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1xzz85y/dewalt_clearance_at_home_depot_and_lowes_3_weeks/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1xzz85y/dewalt_clearance_at_home_depot_and_lowes_3_weeks/",
+        "relevance_score": 66.0,
         "matched_brands": [
           "dewalt",
           "dewalt",
-          "skil",
           "ge"
         ],
         "matched_products": [
-          "table saw",
-          "planer"
+          "chainsaw",
+          "hedge trimmer",
+          "string trimmer",
+          "drill",
+          "miter saw",
+          "jigsaw",
+          "angle grinder"
         ],
         "matched_keywords": [
-          "woodworking",
-          "contractor"
+          "cordless",
+          "brushless",
+          "battery",
+          "volt",
+          "ah",
+          "compact"
+        ],
+        "detected_intents": []
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Makita XRJ05 VS DeWalt DCS384 Recip saws",
+        "selftext": "I need to buy a reciprocating saw.   Job one is a lot of thick roots that need to be cut.  I will get a coated 9\" 3TPI carbide pruning blade when I get my saw.  Once I have it I'll use it for many things, of course.\n\nI'm interested in hearing user experience and expert opinion. I have the specs on paper, I want real world usage and expert opinion. Specs aren't everything.\n\nI also love the XRJ08.  It's wonderfully light weight but I'm not sure it's strong enough to do what I need repeatedly.  Anyone have the opportunity to use all 3?  Here's a table of differences.  If you have real world experience with recip saws in general, or any of these in particular, how do you like them?  What do they do well and what not so well?  What do you think are the most important things to look at when choosing a recip saw?  What differences matter and what ones don't.\n\nI like the idea of a speed limiter like the Makitas have.  How important is that when using a saw for a variety of tasks and materials?",
+        "score": 2,
+        "num_comments": 16,
+        "created_utc": 1794822579.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "relevance_score": 63.11999999999999,
+        "matched_brands": [
+          "dewalt",
+          "makita",
+          "dewalt",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "reciprocating saw"
+        ],
+        "matched_keywords": [
+          "brushless",
+          "battery",
+          "volt",
+          "ah",
+          "compact"
         ],
         "detected_intents": [
           "buying_intent",
           "buying_intent",
-          "learning_intent",
-          "learning_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
           "maintenance"
         ]
       },
       {
-        "subreddit": "Ryobi",
-        "title": "Ryobi Track Saw Splinter Guard Replacement",
-        "selftext": "Anyone know if the items on amazon that fit Makita/DeWalt/Milwaukee/Festool ect. splinter guards are compatible with Ryobi? I can't imagine that a rubber adhesive strip can't be? Just want to confirm before purchase.",
-        "score": 2,
-        "num_comments": 0,
-        "created_utc": 1794579024.0,
-        "url": "https://www.amazon.com/Replacement-Self-Adhesive-Anti-Splinter-Compatible-Accessories/dp/B0G18YFSDD/ref=sr_1_1?adgrpid=188348372124&dib=eyJ2IjoiMSJ9.zIQy2dOu8hqujvSy7N5yW4fAQ3gAJtwbuoe7O8gAoTrkfc5GGOWYIvuE8ovwGs11v1i9f6SLrMrOdO0nCJHGKYiuuSbjIQ6rooFgRftSi4WZRbpfUI8nXLA44j1ssmkZ57LWE_s588BqeLMxyPAzA3Ms5ujEOskc6qrbYmv5IqLa6YSs1zdQ1nG2GS5oTs1ffLmXtKqSc1MDZHjAxS-ZNwJBIKwgOfuZTJLzFQz6_WRpyLY5B3Bm-g9IJbB3YmUdmJzwn7IMNm3hzUYEN4SbK_lq_d5UYqoytYTDoKXrVJc.anyXdacb8jhKlIii-i6J-bbG8hkcu_OEwRLHI7gau4M&dib_tag=se&hvadid=779614835713&hvdev=c&hvexpln=0&hvlocphy=9004518&hvnetw=g&hvocijid=17431715797383154770--&hvqmt=e&hvrand=17431715797383154770&hvtargid=kwd-2486182524222&hydadcr=28625_14957696_2323199&keywords=ryobi%2Btrack%2Bsaw%2Bsplinter%2Bguard&mcid=25c59b6b77a7326c9f0dfbcd09cc7a49&qid=1794578864&sr=8-1&th=1",
-        "permalink": "https://reddit.com/r/ryobi/comments/1xv8vlc/ryobi_track_saw_splinter_guard_replacement/",
-        "relevance_score": 57.599999999999994,
+        "subreddit": "HomeImprovement",
+        "title": "Is RYOBI a decent brand?  Looking for a basic Drill, circular saw and a jigsaw",
+        "selftext": "THere is a black friday deal at HD right now and it is a RYOBI buy 2 get one free.  \nI am a woman and merely need a relatively simple, easy to use and budget friendly cordless tool set  for small projects and repairs. (mostly hobby/small shelves /fix stuff.\n\nIs RYOBI a decent brand? The deal woult be 179 for a drill and circular saw (smallish) and a \"free\" jigsaw.  My partner says RYOBI is crap though.  Yet all the other sets out there are far too much .. (I don't need 2 drills or another leafblower etc).\n\nThoughts?  \nI was even thinking about going to Harbor Freight but would pay about the same for a Bauer or their other brand.\n\nWant to keep 3 tools under 200 if possible.  Not building a house, but home repair and small projects. Thanks\n\nEDIT: \n\nThanks everyone. I ordered a circular saw a drill and a jig saw. There are other things I will need but this make me feel better. thanks for all your advice.  ",
+        "score": 202,
+        "num_comments": 613,
+        "created_utc": 1795283394.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "relevance_score": 55.559999999999995,
         "matched_brands": [
           "ryobi",
-          "dewalt",
-          "milwaukee",
-          "makita",
-          "dewalt",
-          "makita",
-          "milwaukee",
           "ryobi",
-          "festool"
-        ],
-        "matched_products": [],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "New Hobby Kit from Scratch",
-        "selftext": "I'm rebuilding my took kit from scratch and wanting to go with Makita 18v LXT. Looking for recommendations \n\nMy needs: Mainly hobbyist DIY renovation. My main upcoming projects are cabinetry (wardrobe) and replacing skirting \n\nBudget: <AUD$3500 / <USD$2500\n\nI am thinking of starting with these 4-5: \n\n**Drill / Impact Driver / Hammer drill:** Which 1-2 should I buy? My house is double brick so need something stronger than a basic drill but torn between an impact driver and hammer drill. Is it worth getting a separate basic drill for a lightweight option? \n\n**Multi tool:** I tend to use these for rough cutting and detail sanding \n\n**Sander** (plus dust extractor): What style of sander do you recommend for general cabinetry and trim finishing? \n\n**Track saw:** I would prefer a table saw, but think I need to compromise with a track saw from a storage space perspective. \n\nTools I am considering for the future: a nail gun/brad nailer, multi-angle drop saw ",
-        "score": 2,
-        "num_comments": 17,
-        "created_utc": 1794543796.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1xuyb38/new_hobby_kit_from_scratch/",
-        "permalink": "https://reddit.com/r/Makita/comments/1xuyb38/new_hobby_kit_from_scratch/",
-        "relevance_score": 54.0,
-        "matched_brands": [
-          "makita",
-          "makita",
+          "bauer",
           "ge"
         ],
         "matched_products": [
           "drill",
-          "impact driver",
-          "hammer drill",
-          "table saw",
-          "nail gun",
-          "brad nailer"
+          "circular saw",
+          "jigsaw"
         ],
-        "matched_keywords": [],
+        "matched_keywords": [
+          "cordless"
+        ],
         "detected_intents": [
           "buying_intent",
-          "buying_intent"
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "comparison"
         ]
       }
     ],
@@ -111,578 +125,66 @@
     ],
     "matched_videos": [
       {
-        "video_id": "4pCN-BDBG6I",
-        "title": "How to Change the Blade Clamp on the Milwaukee Sawzall",
-        "channel": "fixtechguides",
-        "description_snippet": "Visit http://eReplacementParts.com for power tool replacement parts.\n\nSUBSCRIBE AND NEVER MISS ANOTHER VIDEO!\nhttp://www.youtube.com/subscription_center?add_user=ereplacementparts\n\nCONNECT...",
-        "relevance_score": 52.55,
-        "scoring_breakdown": {
-          "semantic_score": 17.42,
-          "keyword_score": 19,
-          "intent_score": 4.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:saw",
-            "tfidf:lamp",
-            "fuzzy_tfidf:need(75.0)",
-            "product:saw",
-            "product:milwaukee"
-          ],
-          "intent_matches": [
-            "how_to_guide:1.1↔1.1",
-            "comparison:2.7↔0.9"
-          ]
-        }
-      },
-      {
         "video_id": "wBDLOndKnIg",
         "title": "How to Replace the Guard on a DeWALT DW708 Miter Saw",
         "channel": "fixtechguides",
         "description_snippet": "Give your DeWALT DW708 Miter Saw a simple upgrade by replacing your old guard with DeWALT's latest guard kit. \n\nUseful tools include a (torque) screwdriver, a small socket and needle nose pliers....",
-        "relevance_score": 50.06,
+        "relevance_score": 57.57,
         "scoring_breakdown": {
-          "semantic_score": 17.31,
-          "keyword_score": 19,
-          "intent_score": 2.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:splinter(75.0)",
-            "tfidf:saw",
-            "tfidf:need",
-            "product:dewalt",
-            "product:saw"
-          ],
-          "intent_matches": [
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 35.22,
-        "scoring_breakdown": {
-          "semantic_score": 14.89,
-          "keyword_score": 8,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:track(80.0)",
-            "tfidf:need"
-          ],
-          "intent_matches": [
-            "buying_advice:12.0↔1.0",
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "v5bgEvFV_4U",
-        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
-        "relevance_score": 33.97,
-        "scoring_breakdown": {
-          "semantic_score": 16.13,
-          "keyword_score": 8,
-          "intent_score": 2.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:drill(75.0)",
-            "tfidf:need"
-          ],
-          "intent_matches": [
-            "buying_advice:12.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "7J-9cxjKASY",
-        "title": "How to Replace the Switch on a Makita 5277B Circular Saw",
-        "channel": "fixtechguides",
-        "description_snippet": "This video tutorial will show you how simple it is to replace the switch on a Makita 5277B circular saw. Often times the switch will need to be replaced when your tool turns on intermittently,...",
-        "relevance_score": 48.77,
-        "scoring_breakdown": {
-          "semantic_score": 14.32,
-          "keyword_score": 21,
-          "intent_score": 2.2,
+          "semantic_score": 14.28,
+          "keyword_score": 30,
+          "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:saw",
-            "tfidf:makita",
             "tfidf:need",
-            "product:makita",
-            "product:saw"
+            "fuzzy_tfidf:like(75.0)",
+            "tfidf:small",
+            "tfidf:use"
           ],
-          "intent_matches": [
-            "how_to_guide:1.1↔2.2"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "outdoor_power_equipment",
-    "post_count": 37,
-    "avg_engagement": 121.78378378378379,
-    "avg_relevance": 19.40432432432432,
-    "total_comments": 1664,
-    "demand_strength": 87435.8854054054,
-    "sample_posts": [
-      {
-        "subreddit": "DIY",
-        "title": "Hercules VS Greenworks Pro VS Ryobi HP VS Ridgid",
-        "selftext": "I'm struggling to choose between budget tool brands, my main use cases would be general DIY/Home Maintenance, light woodworking and lawncare options are a plus. My main considerations are price to performance/value (especially batteries), warranty, and brand reliability. I'm also not against keeping the Ryobi for lawncare and going for a second brand for other tools.\n\nRyobi Pros :\n\n* I have one 2Ah, one 4Ah battery, a string trimmer, small chainsaw, and polesaw\n* Largest selection including lawncare\n* Longest running battery ecosyste\n* Offbrand batteries available through CEENR\n\nCons :\n\n* Many different battery types\n* Most expensive top tier batteries\n* Generally least powerful tools overall\n* Shortest warranty (3-year tool/battery)\n* Proprietary charger\n\nGreenworks Pros :\n\n* USB-C Charging (Biggest plus of Greenworks, more companies need to do this)\n* I have one 2Ah battery\n* 200+ tools\n* Best outdoor brand (Not my priority)\n* Mid cost batteries\n* Pro line performs better than Ryobi ",
-        "score": 14,
-        "num_comments": 55,
-        "created_utc": 1794157985.0,
-        "url": "https://www.reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "permalink": "https://reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "relevance_score": 79.91999999999999,
-        "matched_brands": [
-          "greenworks",
-          "ryobi",
-          "ryobi",
-          "ridgid",
-          "hercules",
-          "ge"
-        ],
-        "matched_products": [
-          "chainsaw",
-          "string trimmer"
-        ],
-        "matched_keywords": [
-          "outdoor",
-          "brushless",
-          "battery",
-          "ah",
-          "woodworking",
-          "reliability"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "comparison",
-          "comparison",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "Which Makita tools are better corded?",
-        "selftext": "I’ll admit all my Makita tools are cordless, but I was wondering what tools that are both common in corded and cordless variety people with experience of both would say are better corded?\n\nMy thoughts on which would be better corded based on the fact I’m disappointed with my cordless version of these tools:\n\n\\- Orbital Sander 18v - uncomfortable and unbalanced  \n\\- Shop Vac 36c (2x18v)- terrible suction and battery life  \n\\- Router 1/4 inch (18v and 40v) - top heavy   \n\\- Entry-level brushed 18v SDS drill - Just too weak, my basic shop brand corded SDS drill is far superior. I’d imagine though the better brushless options would be fine however. \n\nAlso I’d thought I’d mention some tools I have that I’m surprised are good or possibly better in cordless versions. Full disclosure I don’t have the corded versions to compare.\n\n\\- Mitre Saw 12 inch 40v - combined with a portable stand I actually find it very convenient being cordless.   \n\\- Small Leaf blower 18v - I’m surprised how affective ",
-        "score": 16,
-        "num_comments": 36,
-        "created_utc": 1794227653.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1xrqizv/which_makita_tools_are_better_corded/",
-        "permalink": "https://reddit.com/r/Makita/comments/1xrqizv/which_makita_tools_are_better_corded/",
-        "relevance_score": 47.51999999999999,
-        "matched_brands": [
-          "makita",
-          "makita"
-        ],
-        "matched_products": [
-          "leaf blower",
-          "drill",
-          "orbital sander",
-          "router",
-          "shop vac"
-        ],
-        "matched_keywords": [
-          "cordless",
-          "brushless",
-          "battery"
-        ],
-        "detected_intents": [
-          "comparison",
-          "comparison"
-        ]
-      },
-      {
-        "subreddit": "Chainsaw",
-        "title": "STIHL 028 WOOD BOSS AV WORTH IT IN 2026?",
-        "selftext": "There’s a few Stihl WB av non supers for sale for $250 range on Facebook marketplace, I’m buying a saw for overlanding, clearing fallen trees, firewood etc, my options are the woodboss, a Milwaukee 2727-20 brand new, or a stihl ms161 brand new.\n\nI’m a mechanic so I’m inclined to fixing the woodboss if need be. \n\nAlso, I’ve only used chainsaws before never owned a chainsaw. Anything to keep in mind when checking it out?",
-        "score": 3,
-        "num_comments": 9,
-        "created_utc": 1794242151.0,
-        "url": "https://www.reddit.com/r/Chainsaw/comments/1xrwf26/stihl_028_wood_boss_av_worth_it_in_2026/",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1xrwf26/stihl_028_wood_boss_av_worth_it_in_2026/",
-        "relevance_score": 39.0,
-        "matched_brands": [
-          "stihl",
-          "milwaukee",
-          "milwaukee",
-          "ge"
-        ],
-        "matched_products": [
-          "chainsaw"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting"
-        ]
-      }
-    ],
-    "content_angle": "OPE Reviews, Maintenance & Buying Guides",
-    "example_videos": [
-      "Chainsaw buying guide 2024",
-      "Pressure washer comparison",
-      "Lawn mower maintenance tips"
-    ],
-    "hashtags": [
-      "#chainsaw",
-      "#lawnmower",
-      "#pressurewasher",
-      "#OPE",
-      "#yardwork"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "HqVEdc7xCRM",
-        "title": "Tool Tear Down: Cordless Batteries | What's Inside and How to Replace Them | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "When it comes to power tools, lots of folks like to go old-school and stick with their plug-in, corded tools. However, more and more people these days find themselves turning to another option:...",
-        "relevance_score": 63.45,
-        "scoring_breakdown": {
-          "semantic_score": 20.81,
-          "keyword_score": 26,
-          "intent_score": 2.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tools",
-            "tfidf:corded",
-            "fuzzy_tfidf:battery(85.71428571428572)",
-            "tfidf:cordless",
-            "tfidf:batteries"
-          ],
-          "intent_matches": [
-            "buying_advice:10.0↔1.0"
-          ]
+          "intent_matches": []
         }
       },
       {
-        "video_id": "YkFqrESU39g",
-        "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
+        "video_id": "HW0ctkxWAOM",
+        "title": "DeWALT Circular Saw Repair - Replacing the Switch (DeWALT Part # 429977-00)",
         "channel": "fixtechguides",
-        "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 60.52,
+        "description_snippet": "Do you need a replacement Switch for your Circular Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances. To purchase...",
+        "relevance_score": 51.35,
         "scoring_breakdown": {
-          "semantic_score": 19.96,
-          "keyword_score": 21,
+          "semantic_score": 15.75,
+          "keyword_score": 30,
           "intent_score": 5.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
+          "content_boost": 1.0,
+          "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:battery",
-            "tfidf:better",
-            "tfidf:vs",
-            "product:saw",
-            "product:chainsaw"
+            "tfidf:saw",
+            "tfidf:need",
+            "tfidf:circular",
+            "tfidf:circular saw",
+            "fuzzy_tfidf:use(80.0)"
           ],
           "intent_matches": [
-            "buying_advice:10.0↔1.0",
-            "comparison:9.9↔1.8"
+            "buying_advice:11.0↔1.0",
+            "comparison:1.8↔1.8"
           ]
         }
       },
       {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 31.95,
-        "scoring_breakdown": {
-          "semantic_score": 17.58,
-          "keyword_score": 5,
-          "intent_score": 2.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tools"
-          ],
-          "intent_matches": [
-            "buying_advice:10.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "v5bgEvFV_4U",
-        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
-        "relevance_score": 29.13,
-        "scoring_breakdown": {
-          "semantic_score": 15.41,
-          "keyword_score": 5,
-          "intent_score": 2.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tools"
-          ],
-          "intent_matches": [
-            "buying_advice:10.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "h0LW6pBr0Yk",
-        "title": "Gas Powered Chainsaw or Battery Powered Chainsaw? Which One Is Better? | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We're back with another video in our Gas vs. Battery Power Equipment Series! This time, we're taking a look at Gas-Powered Chainsaws vs. Electric or Battery-Powered Chainsaws!\n\nIn this video...",
-        "relevance_score": 56.42,
-        "scoring_breakdown": {
-          "semantic_score": 22.89,
-          "keyword_score": 21,
-          "intent_score": 7.4,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:battery",
-            "tfidf:better",
-            "tfidf:vs",
-            "product:saw",
-            "product:chainsaw"
-          ],
-          "intent_matches": [
-            "buying_advice:10.0↔1.0",
-            "comparison:9.9↔2.7"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "how_to_guides",
-    "post_count": 57,
-    "avg_engagement": 61.10526315789474,
-    "avg_relevance": 24.555789473684207,
-    "total_comments": 2154,
-    "demand_strength": 85527.81473684209,
-    "sample_posts": [
-      {
-        "subreddit": "woodworking",
-        "title": "Shoji Lamp Revisited",
-        "selftext": "Hi all, since posting my last Shoji lamp, I made another \"sister\" lamp. I also got a few DMs asking general Kumiko questions and I wanted to give some more detail about what is needed to make these lamps (both tools and skill-wise).\n\nKumiko as it's intimidating for a beginner - and I'm not going to lie, it IS intimidating.  But with some patience, the right jigs setup, and willingness to redo some cuts which will inevitably go awry, it's quite possible.  \n\n1 - A table saw. I personally use a Dewalt 7491RS.  It's a contractors saw but I dialed it in very well in my calibration, which is important when making the rails of the lamp.  If things are even more than 1/32\" out of square, it's noticeable - CALIBRATION IS KEY!\n\nOnce calibrated square, you then need to build a Kumiko cross-cut sled. There are varying degrees of complexity in which crosscut sleds can be built, but the important thing is you build one which is square to the blade, has no wobble in the mitre slots, and allows for re",
-        "score": 544,
-        "num_comments": 16,
-        "created_utc": 1794351798.0,
-        "url": "https://www.reddit.com/gallery/1xt1jbo",
-        "permalink": "https://reddit.com/r/woodworking/comments/1xt1jbo/shoji_lamp_revisited/",
-        "relevance_score": 67.86,
-        "matched_brands": [
-          "dewalt",
-          "dewalt",
-          "skil",
-          "ge"
-        ],
-        "matched_products": [
-          "table saw",
-          "planer"
-        ],
-        "matched_keywords": [
-          "woodworking",
-          "contractor"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "learning_intent",
-          "learning_intent",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "Makita mechanics etc",
-        "selftext": "What tools do you guys wanna see from the Makita XGT line?  \nPersonally I’d love to see more expansion in their ratchet lineup, as well as something to compete with that new DeWalt extended die grinder. I also think they should make a version of the LXT 3” cut-off tool but in XGT. I feel like that would be a big seller imo.  \nA right-angle die grinder would be sick too. And man, that new Milwaukee impact that’s rated at like 950 ft-lbs while being around the size of a mid-torque is a BEAST 👀. Dare I say the new right-angle impact they made should be XGT flavored too?  \nPS I know it’s not really Makita’s style, but an ultra-short/compact yet still powerful impact is always appreciated 😂  \nI’ve made similar posts in the threads before about this kind of stuff, and I always see people saying that if these tools were XGT they’d be too heavy and that tools like this are meant for a smaller battery platform. I kinda disagree with that though. IMO, XGT is supposed to be the higher-performance",
-        "score": 4,
-        "num_comments": 14,
-        "created_utc": 1794254080.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1xs1ve3/makita_mechanics_etc/",
-        "permalink": "https://reddit.com/r/Makita/comments/1xs1ve3/makita_mechanics_etc/",
-        "relevance_score": 53.76,
-        "matched_brands": [
-          "dewalt",
-          "milwaukee",
-          "makita",
-          "dewalt",
-          "makita",
-          "milwaukee",
-          "ge"
-        ],
-        "matched_products": [],
-        "matched_keywords": [
-          "battery",
-          "torque",
-          "compact"
-        ],
-        "detected_intents": [
-          "learning_intent",
-          "comparison"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Got new LG washer and heat pump dryer",
-        "selftext": "After a ton of prep work to get the laundry room ready for new units that involved some plumbing, electrical, and carpentry, I got a new LG washer model DLHC4002W and dryer model WM4000HWA to replace an old mismatched top loader and electric strip dryer that came with the house. I have wanted a heat pump dryer for a while, initially for Wi-Fi and the efficiency of the appliance itself and the amount of air that gets sucked out of the house, but finally because we found that the reason the old dryer didn't work well was because of a long, winding dryer vent.\n\nGenerally speaking, these things are amazing. They work very well. I definitely needed to add the extra rinse, so I did the first load of shirts twice, but now I know. The heat pump dryer took about 2 hours the first time I ran it on \"Extra Dry\" mode, but I'm going to try the \"Normal\" and whatever is in-between settings.\n\nThe one UI/UX quirk that is mildly annoying is not being able to change the defaults, but it only takes a coupl",
-        "score": 35,
-        "num_comments": 42,
-        "created_utc": 1794684186.0,
-        "url": "https://i.redd.it/lgpc0sq0nm1i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xwawd4/got_new_lg_washer_and_heat_pump_dryer/",
-        "relevance_score": 48.959999999999994,
-        "matched_brands": [
-          "ge",
-          "lg"
-        ],
-        "matched_products": [
-          "washer",
-          "dryer",
-          "heat pump"
-        ],
-        "matched_keywords": [
-          "front load",
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "troubleshooting",
-          "learning_intent",
-          "comparison"
-        ]
-      }
-    ],
-    "content_angle": "How To Guides Content",
-    "example_videos": [
-      "Custom content needed"
-    ],
-    "hashtags": [
-      "#how_to_guides"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "2d46qh8cH9g",
-        "title": "5 Essential Power Tools Every DIYer Should Have | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Power Tools can certainly make life easier in the workshop. But if you're new to the game, you may be wondering what tools you'll need to get things started. In this video, we'll cover 5 tools...",
-        "relevance_score": 55.57,
-        "scoring_breakdown": {
-          "semantic_score": 17.55,
-          "keyword_score": 21,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:dryer(80.0)",
-            "tfidf:new",
-            "tfidf:tools",
-            "fuzzy_tfidf:like(75.0)",
-            "tfidf:work"
-          ],
-          "intent_matches": [
-            "buying_advice:6.0↔1.0",
-            "how_to_guide:2.2↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "AfzbV_krp74",
-        "title": "How to Replace Pad Levers on a Makita Finishing Sander",
-        "channel": "fixtechguides",
-        "description_snippet": "SAND AND DELIVER: Whether you are a sanding pro or a seasonal sander, this article will guide you through the steps required to remove and install new pad levers on a Makita finishing sander....",
-        "relevance_score": 51.83,
-        "scoring_breakdown": {
-          "semantic_score": 10.47,
-          "keyword_score": 25,
-          "intent_score": 4.4,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:dryer(75.0)",
-            "tfidf:new",
-            "tfidf:makita",
-            "fuzzy_tfidf:like(75.0)",
-            "brand:ps"
-          ],
-          "intent_matches": [
-            "how_to_guide:2.2↔3.3000000000000003"
-          ]
-        }
-      },
-      {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 43.21,
-        "scoring_breakdown": {
-          "semantic_score": 16.04,
-          "keyword_score": 13,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:dryer(80.0)",
-            "tfidf:tools",
-            "tfidf:work"
-          ],
-          "intent_matches": [
-            "buying_advice:6.0↔1.0",
-            "how_to_guide:2.2↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "INM-5C-dU6c",
-        "title": "Refrigerator Repair - Installing the Right-Hand Drawer Slide Assembly (GE Part # WR72X242)",
+        "video_id": "ntDRxb7XLdc",
+        "title": "Dryer Repair - Replacing the Dryer Drum Slide (GE Part# WE1M333)",
         "channel": "partselect",
         "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 39.88,
+        "relevance_score": 46.57,
         "scoring_breakdown": {
-          "semantic_score": 7.27,
-          "keyword_score": 19,
-          "intent_score": 4.4,
+          "semantic_score": 11.42,
+          "keyword_score": 22,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
@@ -690,35 +192,300 @@
           "keyword_matches": [
             "tfidf:model",
             "fuzzy_tfidf:like(75.0)",
-            "tfidf:right",
-            "brand:model",
-            "entity:model"
+            "fuzzy_tfidf:small(80.0)",
+            "tfidf:use",
+            "brand:model"
           ],
           "intent_matches": [
-            "how_to_guide:2.2↔3.3000000000000003"
+            "troubleshooting:1.2↔1.2"
           ]
         }
       },
       {
-        "video_id": "uDFEzTlGL-g",
-        "title": "Tool Hacks: 6 Useful Tips and Tricks for Around Your Workshop! | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Every veteran home DIY-er has a list of trusty tricks that they'll use to make life easier on themselves in the workshop. But even the most savvy handy person can use a set of new tips!\n\nIn...",
-        "relevance_score": 48.41,
+        "video_id": "RCJ87xZhiMg",
+        "title": "Refrigerator Repair - Replacing the Right-Hand Drawer Slide Assembly (GE Part# WR72X240)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 46.13,
         "scoring_breakdown": {
-          "semantic_score": 15.24,
+          "semantic_score": 11.08,
           "keyword_score": 22,
+          "intent_score": 2.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:like(75.0)",
+            "fuzzy_tfidf:small(80.0)",
+            "tfidf:use",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "troubleshooting:1.2↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "KH4UUBI9F1E",
+        "title": "Sander Repair - How to Use the Paper Punch (DeWALT Part # 144954-00)",
+        "channel": "fixtechguides",
+        "description_snippet": "Click here for more information on this part, installation instructions and more. https://www.ereplacementparts.com/paper-punch-p-69120.html\n\nThis particular Paper Punch is specific to DeWALT....",
+        "relevance_score": 50.99,
+        "scoring_breakdown": {
+          "semantic_score": 14.22,
+          "keyword_score": 25,
           "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:new",
-            "fuzzy_tfidf:tools(88.88888888888889)",
+            "fuzzy_tfidf:saw(80.0)",
             "fuzzy_tfidf:like(75.0)",
-            "tfidf:work",
-            "brand:ps"
+            "fuzzy_tfidf:circular(75.0)",
+            "fuzzy_tfidf:small(80.0)",
+            "tfidf:use"
+          ],
+          "intent_matches": []
+        }
+      }
+    ]
+  },
+  {
+    "theme": "product_comparisons",
+    "post_count": 44,
+    "avg_engagement": 143.0,
+    "avg_relevance": 24.861818181818172,
+    "total_comments": 2136,
+    "demand_strength": 156430.55999999994,
+    "sample_posts": [
+      {
+        "subreddit": "Makita",
+        "title": "Makita XRJ05 VS DeWalt DCS384 Recip saws",
+        "selftext": "I need to buy a reciprocating saw.   Job one is a lot of thick roots that need to be cut.  I will get a coated 9\" 3TPI carbide pruning blade when I get my saw.  Once I have it I'll use it for many things, of course.\n\nI'm interested in hearing user experience and expert opinion. I have the specs on paper, I want real world usage and expert opinion. Specs aren't everything.\n\nI also love the XRJ08.  It's wonderfully light weight but I'm not sure it's strong enough to do what I need repeatedly.  Anyone have the opportunity to use all 3?  Here's a table of differences.  If you have real world experience with recip saws in general, or any of these in particular, how do you like them?  What do they do well and what not so well?  What do you think are the most important things to look at when choosing a recip saw?  What differences matter and what ones don't.\n\nI like the idea of a speed limiter like the Makitas have.  How important is that when using a saw for a variety of tasks and materials?",
+        "score": 2,
+        "num_comments": 16,
+        "created_utc": 1794822579.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "relevance_score": 63.11999999999999,
+        "matched_brands": [
+          "dewalt",
+          "makita",
+          "dewalt",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "reciprocating saw"
+        ],
+        "matched_keywords": [
+          "brushless",
+          "battery",
+          "volt",
+          "ah",
+          "compact"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "HomeImprovement",
+        "title": "Is RYOBI a decent brand?  Looking for a basic Drill, circular saw and a jigsaw",
+        "selftext": "THere is a black friday deal at HD right now and it is a RYOBI buy 2 get one free.  \nI am a woman and merely need a relatively simple, easy to use and budget friendly cordless tool set  for small projects and repairs. (mostly hobby/small shelves /fix stuff.\n\nIs RYOBI a decent brand? The deal woult be 179 for a drill and circular saw (smallish) and a \"free\" jigsaw.  My partner says RYOBI is crap though.  Yet all the other sets out there are far too much .. (I don't need 2 drills or another leafblower etc).\n\nThoughts?  \nI was even thinking about going to Harbor Freight but would pay about the same for a Bauer or their other brand.\n\nWant to keep 3 tools under 200 if possible.  Not building a house, but home repair and small projects. Thanks\n\nEDIT: \n\nThanks everyone. I ordered a circular saw a drill and a jig saw. There are other things I will need but this make me feel better. thanks for all your advice.  ",
+        "score": 202,
+        "num_comments": 613,
+        "created_utc": 1795283394.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "relevance_score": 55.559999999999995,
+        "matched_brands": [
+          "ryobi",
+          "ryobi",
+          "bauer",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "circular saw",
+          "jigsaw"
+        ],
+        "matched_keywords": [
+          "cordless"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "comparison"
+        ]
+      },
+      {
+        "subreddit": "appliances",
+        "title": "Does everyone's love for Bosch apply to their lower end dishwashers as well?",
+        "selftext": "I'm in the market for a new dishwasher before my current one totally crumbles. We're hoping to stay under $1K including shipping, installation and haul away.\n\nI keep hearing that Bosch is one of the few reliable brands and totally worth the money... but does that mean that people are buying the more expensive models? Because I'm seeing one at my local Lowe's that is only slightly discounted and still under $600. It isn't my favorite just based on layout and appearance (the tines on the racks are weirdly slanted and close together and the silverware holder is tiny, though it does have a third rack) but I'd consider it if it's going to last longer and clean more reliably for the price.\n\nOther options include a slightly higher end Bosch that might not be *that* much more expensive overall because it's above the threshold for free delivery. (I can't really tell what's supposed to be better about it and the layout is similar.) Or maybe the Whirlpool WDTA50 because it's recommended by Wirecu",
+        "score": 5,
+        "num_comments": 60,
+        "created_utc": 1795134545.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "relevance_score": 53.51999999999999,
+        "matched_brands": [
+          "bosch",
+          "whirlpool",
+          "ge",
+          "bosch"
+        ],
+        "matched_products": [
+          "washer",
+          "dishwasher"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance",
+          "maintenance",
+          "maintenance"
+        ]
+      }
+    ],
+    "content_angle": "Product Comparisons Content",
+    "example_videos": [
+      "Custom content needed"
+    ],
+    "hashtags": [
+      "#product_comparisons"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "AycxZLXvEgU",
+        "title": "Tool Tear Down: Orbital Sander | How to Disassemble Your Orbital Sander | eReplacementParts.com",
+        "channel": "fixtechguides",
+        "description_snippet": "In previous videos we've taken apart a Reciprocating Saw, a Circular Saw, and a Cordless Drill, but today we're going to be taking a look at the disassembly process of an Orbital Sander. Most...",
+        "relevance_score": 55.42,
+        "scoring_breakdown": {
+          "semantic_score": 13.63,
+          "keyword_score": 29,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:saw",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:drill",
+            "tfidf:recip",
+            "tfidf:circular"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "Vxo3BEDyB9g",
+        "title": "How to Replace the Power Switch on a Skil or Bosch Worm Drive Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "In this video, Mark explains how to replace the switch on a Skil or Bosch Worm Drive Saw. On older saw models, the switch's wiring has changed, making it necessary for you to identify the correct...",
+        "relevance_score": 52.71,
+        "scoring_breakdown": {
+          "semantic_score": 10.55,
+          "keyword_score": 30,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:saw",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:bosch",
+            "fuzzy_tfidf:need(75.0)"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "MPGIHx_xy_M",
+        "title": "Is This The Best Dishwasher of 2025?? This Dishwasher is the Best Bang for Your Buck!",
+        "channel": "partselect",
+        "description_snippet": "What's the Best Dishwasher to Buy in 2025? We've scoured through hundreds of reviews from four of the top dishwasher retailers, and the Bosch 500 Series Dishwasher is the best bang for your...",
+        "relevance_score": 40.66,
+        "scoring_breakdown": {
+          "semantic_score": 15.97,
+          "keyword_score": 11,
+          "intent_score": 10.0,
+          "content_boost": 1.1,
+          "content_type": "comparison"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:bosch",
+            "fuzzy_tfidf:free(75.0)",
+            "product:bosch"
+          ],
+          "intent_matches": [
+            "buying_advice:12.0↔5.0"
+          ]
+        }
+      },
+      {
+        "video_id": "v5bgEvFV_4U",
+        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
+        "relevance_score": 36.99,
+        "scoring_breakdown": {
+          "semantic_score": 16.06,
+          "keyword_score": 8,
+          "intent_score": 4.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:need",
+            "fuzzy_tfidf:drill(75.0)"
+          ],
+          "intent_matches": [
+            "buying_advice:12.0↔1.0",
+            "troubleshooting:1.2↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "iUBMViME_oY",
+        "title": "How to Change the Blade Clamp on the Bosch RS15 and RS20 saws",
+        "channel": "fixtechguides",
+        "description_snippet": "Learn how to change the blade clamp on the Bosch RS15 and RS2 reciprocating saw with this helpful video from Dale, one of eReplacementParts.com's professional tool repair technicians.\n\nFor...",
+        "relevance_score": 52.69,
+        "scoring_breakdown": {
+          "semantic_score": 16.53,
+          "keyword_score": 24,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:saw",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:bosch",
+            "tfidf:recip",
+            "product:saw"
           ],
           "intent_matches": []
         }
@@ -727,44 +494,40 @@
   },
   {
     "theme": "buying_advice",
-    "post_count": 62,
-    "avg_engagement": 50.435483870967744,
-    "avg_relevance": 27.218322580645154,
-    "total_comments": 2666,
-    "demand_strength": 85111.6947096774,
+    "post_count": 60,
+    "avg_engagement": 85.3,
+    "avg_relevance": 23.976399999999998,
+    "total_comments": 2844,
+    "demand_strength": 122711.21519999999,
     "sample_posts": [
       {
-        "subreddit": "DIY",
-        "title": "Hercules VS Greenworks Pro VS Ryobi HP VS Ridgid",
-        "selftext": "I'm struggling to choose between budget tool brands, my main use cases would be general DIY/Home Maintenance, light woodworking and lawncare options are a plus. My main considerations are price to performance/value (especially batteries), warranty, and brand reliability. I'm also not against keeping the Ryobi for lawncare and going for a second brand for other tools.\n\nRyobi Pros :\n\n* I have one 2Ah, one 4Ah battery, a string trimmer, small chainsaw, and polesaw\n* Largest selection including lawncare\n* Longest running battery ecosyste\n* Offbrand batteries available through CEENR\n\nCons :\n\n* Many different battery types\n* Most expensive top tier batteries\n* Generally least powerful tools overall\n* Shortest warranty (3-year tool/battery)\n* Proprietary charger\n\nGreenworks Pros :\n\n* USB-C Charging (Biggest plus of Greenworks, more companies need to do this)\n* I have one 2Ah battery\n* 200+ tools\n* Best outdoor brand (Not my priority)\n* Mid cost batteries\n* Pro line performs better than Ryobi ",
-        "score": 14,
-        "num_comments": 55,
-        "created_utc": 1794157985.0,
-        "url": "https://www.reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "permalink": "https://reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "relevance_score": 79.91999999999999,
+        "subreddit": "Makita",
+        "title": "Makita XRJ05 VS DeWalt DCS384 Recip saws",
+        "selftext": "I need to buy a reciprocating saw.   Job one is a lot of thick roots that need to be cut.  I will get a coated 9\" 3TPI carbide pruning blade when I get my saw.  Once I have it I'll use it for many things, of course.\n\nI'm interested in hearing user experience and expert opinion. I have the specs on paper, I want real world usage and expert opinion. Specs aren't everything.\n\nI also love the XRJ08.  It's wonderfully light weight but I'm not sure it's strong enough to do what I need repeatedly.  Anyone have the opportunity to use all 3?  Here's a table of differences.  If you have real world experience with recip saws in general, or any of these in particular, how do you like them?  What do they do well and what not so well?  What do you think are the most important things to look at when choosing a recip saw?  What differences matter and what ones don't.\n\nI like the idea of a speed limiter like the Makitas have.  How important is that when using a saw for a variety of tasks and materials?",
+        "score": 2,
+        "num_comments": 16,
+        "created_utc": 1794822579.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "relevance_score": 63.11999999999999,
         "matched_brands": [
-          "greenworks",
-          "ryobi",
-          "ryobi",
-          "ridgid",
-          "hercules",
+          "dewalt",
+          "makita",
+          "dewalt",
+          "makita",
           "ge"
         ],
         "matched_products": [
-          "chainsaw",
-          "string trimmer"
+          "reciprocating saw"
         ],
         "matched_keywords": [
-          "outdoor",
           "brushless",
           "battery",
+          "volt",
           "ah",
-          "woodworking",
-          "reliability"
+          "compact"
         ],
         "detected_intents": [
-          "buying_intent",
           "buying_intent",
           "buying_intent",
           "troubleshooting",
@@ -774,62 +537,67 @@
         ]
       },
       {
-        "subreddit": "woodworking",
-        "title": "Shoji Lamp Revisited",
-        "selftext": "Hi all, since posting my last Shoji lamp, I made another \"sister\" lamp. I also got a few DMs asking general Kumiko questions and I wanted to give some more detail about what is needed to make these lamps (both tools and skill-wise).\n\nKumiko as it's intimidating for a beginner - and I'm not going to lie, it IS intimidating.  But with some patience, the right jigs setup, and willingness to redo some cuts which will inevitably go awry, it's quite possible.  \n\n1 - A table saw. I personally use a Dewalt 7491RS.  It's a contractors saw but I dialed it in very well in my calibration, which is important when making the rails of the lamp.  If things are even more than 1/32\" out of square, it's noticeable - CALIBRATION IS KEY!\n\nOnce calibrated square, you then need to build a Kumiko cross-cut sled. There are varying degrees of complexity in which crosscut sleds can be built, but the important thing is you build one which is square to the blade, has no wobble in the mitre slots, and allows for re",
-        "score": 544,
-        "num_comments": 16,
-        "created_utc": 1794351798.0,
-        "url": "https://www.reddit.com/gallery/1xt1jbo",
-        "permalink": "https://reddit.com/r/woodworking/comments/1xt1jbo/shoji_lamp_revisited/",
-        "relevance_score": 67.86,
+        "subreddit": "HomeImprovement",
+        "title": "Is RYOBI a decent brand?  Looking for a basic Drill, circular saw and a jigsaw",
+        "selftext": "THere is a black friday deal at HD right now and it is a RYOBI buy 2 get one free.  \nI am a woman and merely need a relatively simple, easy to use and budget friendly cordless tool set  for small projects and repairs. (mostly hobby/small shelves /fix stuff.\n\nIs RYOBI a decent brand? The deal woult be 179 for a drill and circular saw (smallish) and a \"free\" jigsaw.  My partner says RYOBI is crap though.  Yet all the other sets out there are far too much .. (I don't need 2 drills or another leafblower etc).\n\nThoughts?  \nI was even thinking about going to Harbor Freight but would pay about the same for a Bauer or their other brand.\n\nWant to keep 3 tools under 200 if possible.  Not building a house, but home repair and small projects. Thanks\n\nEDIT: \n\nThanks everyone. I ordered a circular saw a drill and a jig saw. There are other things I will need but this make me feel better. thanks for all your advice.  ",
+        "score": 202,
+        "num_comments": 613,
+        "created_utc": 1795283394.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "relevance_score": 55.559999999999995,
         "matched_brands": [
-          "dewalt",
-          "dewalt",
-          "skil",
+          "ryobi",
+          "ryobi",
+          "bauer",
           "ge"
         ],
         "matched_products": [
-          "table saw",
-          "planer"
+          "drill",
+          "circular saw",
+          "jigsaw"
         ],
         "matched_keywords": [
-          "woodworking",
-          "contractor"
+          "cordless"
         ],
         "detected_intents": [
           "buying_intent",
           "buying_intent",
+          "troubleshooting",
           "learning_intent",
-          "learning_intent",
-          "maintenance"
+          "comparison"
         ]
       },
       {
-        "subreddit": "Ryobi",
-        "title": "Ryobi Track Saw Splinter Guard Replacement",
-        "selftext": "Anyone know if the items on amazon that fit Makita/DeWalt/Milwaukee/Festool ect. splinter guards are compatible with Ryobi? I can't imagine that a rubber adhesive strip can't be? Just want to confirm before purchase.",
-        "score": 2,
-        "num_comments": 0,
-        "created_utc": 1794579024.0,
-        "url": "https://www.amazon.com/Replacement-Self-Adhesive-Anti-Splinter-Compatible-Accessories/dp/B0G18YFSDD/ref=sr_1_1?adgrpid=188348372124&dib=eyJ2IjoiMSJ9.zIQy2dOu8hqujvSy7N5yW4fAQ3gAJtwbuoe7O8gAoTrkfc5GGOWYIvuE8ovwGs11v1i9f6SLrMrOdO0nCJHGKYiuuSbjIQ6rooFgRftSi4WZRbpfUI8nXLA44j1ssmkZ57LWE_s588BqeLMxyPAzA3Ms5ujEOskc6qrbYmv5IqLa6YSs1zdQ1nG2GS5oTs1ffLmXtKqSc1MDZHjAxS-ZNwJBIKwgOfuZTJLzFQz6_WRpyLY5B3Bm-g9IJbB3YmUdmJzwn7IMNm3hzUYEN4SbK_lq_d5UYqoytYTDoKXrVJc.anyXdacb8jhKlIii-i6J-bbG8hkcu_OEwRLHI7gau4M&dib_tag=se&hvadid=779614835713&hvdev=c&hvexpln=0&hvlocphy=9004518&hvnetw=g&hvocijid=17431715797383154770--&hvqmt=e&hvrand=17431715797383154770&hvtargid=kwd-2486182524222&hydadcr=28625_14957696_2323199&keywords=ryobi%2Btrack%2Bsaw%2Bsplinter%2Bguard&mcid=25c59b6b77a7326c9f0dfbcd09cc7a49&qid=1794578864&sr=8-1&th=1",
-        "permalink": "https://reddit.com/r/ryobi/comments/1xv8vlc/ryobi_track_saw_splinter_guard_replacement/",
-        "relevance_score": 57.599999999999994,
+        "subreddit": "appliances",
+        "title": "Does everyone's love for Bosch apply to their lower end dishwashers as well?",
+        "selftext": "I'm in the market for a new dishwasher before my current one totally crumbles. We're hoping to stay under $1K including shipping, installation and haul away.\n\nI keep hearing that Bosch is one of the few reliable brands and totally worth the money... but does that mean that people are buying the more expensive models? Because I'm seeing one at my local Lowe's that is only slightly discounted and still under $600. It isn't my favorite just based on layout and appearance (the tines on the racks are weirdly slanted and close together and the silverware holder is tiny, though it does have a third rack) but I'd consider it if it's going to last longer and clean more reliably for the price.\n\nOther options include a slightly higher end Bosch that might not be *that* much more expensive overall because it's above the threshold for free delivery. (I can't really tell what's supposed to be better about it and the layout is similar.) Or maybe the Whirlpool WDTA50 because it's recommended by Wirecu",
+        "score": 5,
+        "num_comments": 60,
+        "created_utc": 1795134545.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "relevance_score": 53.51999999999999,
         "matched_brands": [
-          "ryobi",
-          "dewalt",
-          "milwaukee",
-          "makita",
-          "dewalt",
-          "makita",
-          "milwaukee",
-          "ryobi",
-          "festool"
+          "bosch",
+          "whirlpool",
+          "ge",
+          "bosch"
         ],
-        "matched_products": [],
+        "matched_products": [
+          "washer",
+          "dishwasher"
+        ],
         "matched_keywords": [],
         "detected_intents": [
-          "buying_intent"
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance",
+          "maintenance",
+          "maintenance"
         ]
       }
     ],
@@ -847,131 +615,359 @@
     ],
     "matched_videos": [
       {
-        "video_id": "YkFqrESU39g",
-        "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
+        "video_id": "AycxZLXvEgU",
+        "title": "Tool Tear Down: Orbital Sander | How to Disassemble Your Orbital Sander | eReplacementParts.com",
         "channel": "fixtechguides",
-        "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 60.65,
+        "description_snippet": "In previous videos we've taken apart a Reciprocating Saw, a Circular Saw, and a Cordless Drill, but today we're going to be taking a look at the disassembly process of an Orbital Sander. Most...",
+        "relevance_score": 55.42,
         "scoring_breakdown": {
-          "semantic_score": 17.86,
-          "keyword_score": 21,
-          "intent_score": 7.800000000000001,
+          "semantic_score": 13.63,
+          "keyword_score": 29,
+          "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:saw",
-            "tfidf:battery",
-            "tfidf:vs",
-            "product:saw",
-            "product:chainsaw"
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:drill",
+            "tfidf:recip",
+            "tfidf:circular"
           ],
-          "intent_matches": [
-            "buying_advice:12.0↔1.0",
-            "how_to_guide:1.1↔1.1",
-            "comparison:6.3↔1.8"
-          ]
+          "intent_matches": []
         }
       },
       {
-        "video_id": "h0LW6pBr0Yk",
-        "title": "Gas Powered Chainsaw or Battery Powered Chainsaw? Which One Is Better? | eReplacementParts.com",
+        "video_id": "Vxo3BEDyB9g",
+        "title": "How to Replace the Power Switch on a Skil or Bosch Worm Drive Saw",
         "channel": "fixtechguides",
-        "description_snippet": "We're back with another video in our Gas vs. Battery Power Equipment Series! This time, we're taking a look at Gas-Powered Chainsaws vs. Electric or Battery-Powered Chainsaws!\n\nIn this video...",
-        "relevance_score": 54.0,
+        "description_snippet": "In this video, Mark explains how to replace the switch on a Skil or Bosch Worm Drive Saw. On older saw models, the switch's wiring has changed, making it necessary for you to identify the correct...",
+        "relevance_score": 52.71,
         "scoring_breakdown": {
-          "semantic_score": 20.69,
-          "keyword_score": 21,
-          "intent_score": 7.4,
+          "semantic_score": 10.55,
+          "keyword_score": 30,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:saw",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:bosch",
+            "fuzzy_tfidf:need(75.0)"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "MPGIHx_xy_M",
+        "title": "Is This The Best Dishwasher of 2025?? This Dishwasher is the Best Bang for Your Buck!",
+        "channel": "partselect",
+        "description_snippet": "What's the Best Dishwasher to Buy in 2025? We've scoured through hundreds of reviews from four of the top dishwasher retailers, and the Bosch 500 Series Dishwasher is the best bang for your...",
+        "relevance_score": 40.66,
+        "scoring_breakdown": {
+          "semantic_score": 15.97,
+          "keyword_score": 11,
+          "intent_score": 10.0,
           "content_boost": 1.1,
           "content_type": "comparison"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:saw",
-            "tfidf:battery",
-            "tfidf:vs",
-            "product:saw",
-            "product:chainsaw"
+            "tfidf:bosch",
+            "fuzzy_tfidf:free(75.0)",
+            "product:bosch"
           ],
           "intent_matches": [
-            "buying_advice:12.0↔1.0",
-            "comparison:6.3↔2.7"
+            "buying_advice:12.0↔5.0"
           ]
         }
       },
       {
-        "video_id": "vEUugYzsI3g",
-        "title": "A Complete Guide to Basic Chainsaw Maintenance | PartSelect.com",
+        "video_id": "v5bgEvFV_4U",
+        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
         "channel": "partselect",
-        "description_snippet": "If you're a seasonal chainsaw user, meaning that you use the chainsaw for specific jobs here and there around the house, it's important that you conduct some routine maintenance, if your saw...",
-        "relevance_score": 40.26,
+        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
+        "relevance_score": 36.99,
         "scoring_breakdown": {
-          "semantic_score": 11.17,
-          "keyword_score": 16,
-          "intent_score": 3.8000000000000003,
+          "semantic_score": 16.06,
+          "keyword_score": 8,
+          "intent_score": 4.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:saw",
-            "tfidf:important",
-            "product:saw",
-            "product:chainsaw"
-          ],
-          "intent_matches": [
-            "how_to_guide:1.1↔1.1",
-            "maintenance:0.8↔2.4000000000000004"
-          ]
-        }
-      },
-      {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 33.02,
-        "scoring_breakdown": {
-          "semantic_score": 16.2,
-          "keyword_score": 5,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tools"
+            "tfidf:need",
+            "fuzzy_tfidf:drill(75.0)"
           ],
           "intent_matches": [
             "buying_advice:12.0↔1.0",
-            "how_to_guide:1.1↔1.1"
+            "troubleshooting:1.2↔1.2"
           ]
         }
       },
       {
-        "video_id": "HqVEdc7xCRM",
-        "title": "Tool Tear Down: Cordless Batteries | What's Inside and How to Replace Them | eReplacementParts.com",
+        "video_id": "iUBMViME_oY",
+        "title": "How to Change the Blade Clamp on the Bosch RS15 and RS20 saws",
         "channel": "fixtechguides",
-        "description_snippet": "When it comes to power tools, lots of folks like to go old-school and stick with their plug-in, corded tools. However, more and more people these days find themselves turning to another option:...",
-        "relevance_score": 43.74,
+        "description_snippet": "Learn how to change the blade clamp on the Bosch RS15 and RS2 reciprocating saw with this helpful video from Dale, one of eReplacementParts.com's professional tool repair technicians.\n\nFor...",
+        "relevance_score": 52.69,
         "scoring_breakdown": {
-          "semantic_score": 16.45,
-          "keyword_score": 13,
-          "intent_score": 4.2,
+          "semantic_score": 16.53,
+          "keyword_score": 24,
+          "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "fuzzy_tfidf:battery(85.71428571428572)",
-            "tfidf:batteries",
-            "tfidf:tools"
+            "tfidf:saw",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:bosch",
+            "tfidf:recip",
+            "product:saw"
+          ],
+          "intent_matches": []
+        }
+      }
+    ]
+  },
+  {
+    "theme": "how_to_guides",
+    "post_count": 48,
+    "avg_engagement": 111.25,
+    "avg_relevance": 20.326833333333333,
+    "total_comments": 1998,
+    "demand_strength": 108545.29,
+    "sample_posts": [
+      {
+        "subreddit": "HomeImprovement",
+        "title": "Is RYOBI a decent brand?  Looking for a basic Drill, circular saw and a jigsaw",
+        "selftext": "THere is a black friday deal at HD right now and it is a RYOBI buy 2 get one free.  \nI am a woman and merely need a relatively simple, easy to use and budget friendly cordless tool set  for small projects and repairs. (mostly hobby/small shelves /fix stuff.\n\nIs RYOBI a decent brand? The deal woult be 179 for a drill and circular saw (smallish) and a \"free\" jigsaw.  My partner says RYOBI is crap though.  Yet all the other sets out there are far too much .. (I don't need 2 drills or another leafblower etc).\n\nThoughts?  \nI was even thinking about going to Harbor Freight but would pay about the same for a Bauer or their other brand.\n\nWant to keep 3 tools under 200 if possible.  Not building a house, but home repair and small projects. Thanks\n\nEDIT: \n\nThanks everyone. I ordered a circular saw a drill and a jig saw. There are other things I will need but this make me feel better. thanks for all your advice.  ",
+        "score": 202,
+        "num_comments": 613,
+        "created_utc": 1795283394.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "relevance_score": 55.559999999999995,
+        "matched_brands": [
+          "ryobi",
+          "ryobi",
+          "bauer",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "circular saw",
+          "jigsaw"
+        ],
+        "matched_keywords": [
+          "cordless"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "comparison"
+        ]
+      },
+      {
+        "subreddit": "Bosch",
+        "title": "Bosch: German Engineering, Third-World Customer Service",
+        "selftext": "**If you're considering buying a high-end Bosch refrigerator, allow me to share what eight months of absolute customer service hell looks like.**  \nWe purchased a top-of-the-line Bosch refrigerator less than a year ago. Not some bargain-basement appliance. A premium refrigerator from a company that proudly markets itself as a leader in German engineering and quality.  \nApparently, that engineering excellence doesn't extend to making ice.  \n**Our icemaker has been broken for more than EIGHT MONTHS.**  \nEight. Months.  \nIn that time, we've experienced what I can only describe as a master class in corporate incompetence.  \n**Backordered parts.** Because apparently Bosch manufactures refrigerators without considering the possibility that someone might eventually need to repair one.\n\n**Defective replacement parts.** Yes, when the parts finally arrive, there's apparently no guarantee they'll actually work. It's like winning the lottery, except the prize is another broken appliance.\n\n**Absurd",
+        "score": 9,
+        "num_comments": 21,
+        "created_utc": 1795188371.0,
+        "url": "https://www.reddit.com/r/bosch/comments/1y169xk/bosch_german_engineering_thirdworld_customer/",
+        "permalink": "https://reddit.com/r/bosch/comments/1y169xk/bosch_german_engineering_thirdworld_customer/",
+        "relevance_score": 42.0,
+        "matched_brands": [
+          "bosch",
+          "ge",
+          "bosch"
+        ],
+        "matched_products": [
+          "refrigerator"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "troubleshooting",
+          "troubleshooting",
+          "learning_intent",
+          "learning_intent",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Question about VC004G XGT Vacuum",
+        "selftext": "Hello, \n\nI own a VC004G vacuum, and i highly recommend it : very good suction power, lightweight and going cordless is so convenient. Perfect when I have to sand or drill around the house into the walls made of plaster and brick (before, I used our regular household vacuum: a Dyson, but it is just not designed for this, the cyclones don't catch fine dust and the HEPA filter clogged insanely fast, it was tedious to clean).\n\nI use the VC004G as it was shipped, i mean with a polyethylene bag. But when the bag is full, the filters of the vacuum are messy.\n\nI discovered Makita sells paper bags designed for this vacuum.\n\nI would like to ask you guys for your advice, which is the best way to go : polyethylene bag and a bit of work to clean the filters, or paper bags ? I'm afraid using paper bags would mean losing suction power compared to the polyethylene bag setup, right from the beginning, and also continuously as the bag is getting filled.\n\nBut maybe I'm wrong and a paper bag would be a no",
+        "score": 9,
+        "num_comments": 6,
+        "created_utc": 1795034284.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xzq5dt/question_about_vc004g_xgt_vacuum/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xzq5dt/question_about_vc004g_xgt_vacuum/",
+        "relevance_score": 39.959999999999994,
+        "matched_brands": [
+          "makita",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "vacuum"
+        ],
+        "matched_keywords": [
+          "cordless"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "learning_intent",
+          "comparison",
+          "maintenance"
+        ]
+      }
+    ],
+    "content_angle": "How To Guides Content",
+    "example_videos": [
+      "Custom content needed"
+    ],
+    "hashtags": [
+      "#how_to_guides"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "Vxo3BEDyB9g",
+        "title": "How to Replace the Power Switch on a Skil or Bosch Worm Drive Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "In this video, Mark explains how to replace the switch on a Skil or Bosch Worm Drive Saw. On older saw models, the switch's wiring has changed, making it necessary for you to identify the correct...",
+        "relevance_score": 50.3,
+        "scoring_breakdown": {
+          "semantic_score": 8.69,
+          "keyword_score": 30,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:bosch",
+            "tfidf:saw",
+            "fuzzy_tfidf:need(75.0)",
+            "brand:model"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "V5EblqpxfXw",
+        "title": "Tool Tear Down: Jig Saw Comparison | eReplacementParts.com",
+        "channel": "fixtechguides",
+        "description_snippet": "When it comes time to replace or repair your jigsaw, it's handy to know what newer models might be offering that your old one did not. Also, if you're looking to pick up a new to you jigsaw,...",
+        "relevance_score": 49.03,
+        "scoring_breakdown": {
+          "semantic_score": 18.23,
+          "keyword_score": 27,
+          "intent_score": 3.8,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:saw",
+            "tfidf:parts",
+            "fuzzy_tfidf:need(75.0)",
+            "brand:model"
           ],
           "intent_matches": [
-            "buying_advice:12.0↔1.0",
-            "how_to_guide:1.1↔1.1"
+            "buying_advice:7.0↔1.0",
+            "comparison:2.7↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "v5bgEvFV_4U",
+        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
+        "relevance_score": 48.16,
+        "scoring_breakdown": {
+          "semantic_score": 19.64,
+          "keyword_score": 13,
+          "intent_score": 4.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:parts",
+            "fuzzy_tfidf:drill(75.0)",
+            "tfidf:need"
+          ],
+          "intent_matches": [
+            "buying_advice:7.0↔1.0",
+            "troubleshooting:3.5999999999999996↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "my1lLN0u-Ok",
+        "title": "Refrigerator Repair - Door Closure Bearing (Frigidaire Part# 240328201)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 47.79,
+        "scoring_breakdown": {
+          "semantic_score": 13.36,
+          "keyword_score": 21,
+          "intent_score": 2.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:parts",
+            "tfidf:refrigerator",
+            "brand:model",
+            "entity:model"
+          ],
+          "intent_matches": [
+            "troubleshooting:3.5999999999999996↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "vZwollxOtdU",
+        "title": "How to Replace the Gear Case Assembly on a Milwaukee Cordless Hammer Drill Model 2602-20",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement gear case assembly for your Milwaukee hammer drill here: http://www.ereplacementparts.com/milwaukee-hammer-drill-parts-c-131_14946.html\n\nThis tutorial will show you how to...",
+        "relevance_score": 47.81,
+        "scoring_breakdown": {
+          "semantic_score": 10.97,
+          "keyword_score": 24,
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:parts",
+            "tfidf:drill",
+            "brand:model",
+            "product:drill"
+          ],
+          "intent_matches": [
+            "comparison:2.7↔0.9"
           ]
         }
       }
@@ -979,110 +975,108 @@
   },
   {
     "theme": "repair_help",
-    "post_count": 64,
-    "avg_engagement": 49.640625,
-    "avg_relevance": 22.64531250000001,
-    "total_comments": 2240,
-    "demand_strength": 71944.15781250004,
+    "post_count": 53,
+    "avg_engagement": 64.62264150943396,
+    "avg_relevance": 24.272377358490566,
+    "total_comments": 1978,
+    "demand_strength": 83132.89245283019,
     "sample_posts": [
       {
-        "subreddit": "DIY",
-        "title": "Hercules VS Greenworks Pro VS Ryobi HP VS Ridgid",
-        "selftext": "I'm struggling to choose between budget tool brands, my main use cases would be general DIY/Home Maintenance, light woodworking and lawncare options are a plus. My main considerations are price to performance/value (especially batteries), warranty, and brand reliability. I'm also not against keeping the Ryobi for lawncare and going for a second brand for other tools.\n\nRyobi Pros :\n\n* I have one 2Ah, one 4Ah battery, a string trimmer, small chainsaw, and polesaw\n* Largest selection including lawncare\n* Longest running battery ecosyste\n* Offbrand batteries available through CEENR\n\nCons :\n\n* Many different battery types\n* Most expensive top tier batteries\n* Generally least powerful tools overall\n* Shortest warranty (3-year tool/battery)\n* Proprietary charger\n\nGreenworks Pros :\n\n* USB-C Charging (Biggest plus of Greenworks, more companies need to do this)\n* I have one 2Ah battery\n* 200+ tools\n* Best outdoor brand (Not my priority)\n* Mid cost batteries\n* Pro line performs better than Ryobi ",
-        "score": 14,
-        "num_comments": 55,
-        "created_utc": 1794157985.0,
-        "url": "https://www.reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "permalink": "https://reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "relevance_score": 79.91999999999999,
+        "subreddit": "Makita",
+        "title": "Makita XRJ05 VS DeWalt DCS384 Recip saws",
+        "selftext": "I need to buy a reciprocating saw.   Job one is a lot of thick roots that need to be cut.  I will get a coated 9\" 3TPI carbide pruning blade when I get my saw.  Once I have it I'll use it for many things, of course.\n\nI'm interested in hearing user experience and expert opinion. I have the specs on paper, I want real world usage and expert opinion. Specs aren't everything.\n\nI also love the XRJ08.  It's wonderfully light weight but I'm not sure it's strong enough to do what I need repeatedly.  Anyone have the opportunity to use all 3?  Here's a table of differences.  If you have real world experience with recip saws in general, or any of these in particular, how do you like them?  What do they do well and what not so well?  What do you think are the most important things to look at when choosing a recip saw?  What differences matter and what ones don't.\n\nI like the idea of a speed limiter like the Makitas have.  How important is that when using a saw for a variety of tasks and materials?",
+        "score": 2,
+        "num_comments": 16,
+        "created_utc": 1794822579.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xxlf0c/makita_xrj05_vs_dewalt_dcs384_recip_saws/",
+        "relevance_score": 63.11999999999999,
         "matched_brands": [
-          "greenworks",
-          "ryobi",
-          "ryobi",
-          "ridgid",
-          "hercules",
+          "dewalt",
+          "makita",
+          "dewalt",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "reciprocating saw"
+        ],
+        "matched_keywords": [
+          "brushless",
+          "battery",
+          "volt",
+          "ah",
+          "compact"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "buying_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Well boys, I’m in.",
+        "selftext": "Hello!! I just joined the Makita family this afternoon. I have a wood shop in my basement where I build all sorts of things. I have about a 6 acre property with lots of things to always do. My craftsman battery powered stuff that I bought 16 years ago finally started to die. I looked very hard at all of the big brands. Makita was the standout. I chose Makita because it is still family owned, repairability is top notch, and the tools seem to have a great fit and finish for fine woodworking. I build a lot of furniture, jewelry boxes, cabinetry, etc. Having some cordless tools around the shop is a big deal for me because my electric is very limited in the shop. I used a buddy’s mini chainsaw a few months ago, which really turned me onto Makita. I have a big husquavarna chainsaw for the big projects, but that little one really impressed me. My next purchase will be the Makita tracksaw. I’ve never had one, but the Makita seems just about as good as the festool without the cost. Getting that",
+        "score": 86,
+        "num_comments": 40,
+        "created_utc": 1794954847.0,
+        "url": "https://i.redd.it/i0lny8cb292i1.jpeg",
+        "permalink": "https://reddit.com/r/Makita/comments/1xyyfyc/well_boys_im_in/",
+        "relevance_score": 60.0,
+        "matched_brands": [
+          "craftsman",
+          "makita",
+          "makita",
+          "craftsman",
+          "festool",
           "ge"
         ],
         "matched_products": [
           "chainsaw",
-          "string trimmer"
+          "jigsaw"
         ],
         "matched_keywords": [
-          "outdoor",
-          "brushless",
+          "property maintenance",
+          "cordless",
           "battery",
-          "ah",
-          "woodworking",
-          "reliability"
+          "woodworking"
         ],
         "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "comparison",
-          "comparison",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Is there a washing machine out there that is not trash?!?",
-        "selftext": "I have suffered through so much nonsense to try to find a washer that isn’t designed by chimpanzees. I have 2 dogs and 3 kids and they are always making messes so our laundry machine is working overtime all the time.  I had older model Samsung and LG washers that were just OK, but ultimately did not last. The last one had a crack in the drum so was leaking and not worth repairing. \n\nI am super handy and can manage most repairs myself, but I hate having to constantly fix this Maytag washer (also have had to fix the dryer too, but less often). My biggest gripe is that the drain filter is only accessible by removing the top and front panels and it’s so low that you can’t fit a pan under it to drain out the water. So it’s like a 2 hour job just to clear out the dog hair and snack wrappers that inevitably make it in there. \n\nMy life is busy enough that a constant battle with my washing machine seems absolutely unnecessary. I decided that the next time it needs major maintenance, I am gettin",
-        "score": 186,
-        "num_comments": 712,
-        "created_utc": 1794329505.0,
-        "url": "https://i.redd.it/jytn2bpuet0i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xss07h/is_there_a_washing_machine_out_there_that_is_not/",
-        "relevance_score": 52.8,
-        "matched_brands": [
-          "ge",
-          "samsung",
-          "lg",
-          "maytag"
-        ],
-        "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
           "troubleshooting",
           "maintenance"
         ]
       },
       {
-        "subreddit": "appliances",
-        "title": "Got new LG washer and heat pump dryer",
-        "selftext": "After a ton of prep work to get the laundry room ready for new units that involved some plumbing, electrical, and carpentry, I got a new LG washer model DLHC4002W and dryer model WM4000HWA to replace an old mismatched top loader and electric strip dryer that came with the house. I have wanted a heat pump dryer for a while, initially for Wi-Fi and the efficiency of the appliance itself and the amount of air that gets sucked out of the house, but finally because we found that the reason the old dryer didn't work well was because of a long, winding dryer vent.\n\nGenerally speaking, these things are amazing. They work very well. I definitely needed to add the extra rinse, so I did the first load of shirts twice, but now I know. The heat pump dryer took about 2 hours the first time I ran it on \"Extra Dry\" mode, but I'm going to try the \"Normal\" and whatever is in-between settings.\n\nThe one UI/UX quirk that is mildly annoying is not being able to change the defaults, but it only takes a coupl",
-        "score": 35,
-        "num_comments": 42,
-        "created_utc": 1794684186.0,
-        "url": "https://i.redd.it/lgpc0sq0nm1i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xwawd4/got_new_lg_washer_and_heat_pump_dryer/",
-        "relevance_score": 48.959999999999994,
+        "subreddit": "HomeImprovement",
+        "title": "Is RYOBI a decent brand?  Looking for a basic Drill, circular saw and a jigsaw",
+        "selftext": "THere is a black friday deal at HD right now and it is a RYOBI buy 2 get one free.  \nI am a woman and merely need a relatively simple, easy to use and budget friendly cordless tool set  for small projects and repairs. (mostly hobby/small shelves /fix stuff.\n\nIs RYOBI a decent brand? The deal woult be 179 for a drill and circular saw (smallish) and a \"free\" jigsaw.  My partner says RYOBI is crap though.  Yet all the other sets out there are far too much .. (I don't need 2 drills or another leafblower etc).\n\nThoughts?  \nI was even thinking about going to Harbor Freight but would pay about the same for a Bauer or their other brand.\n\nWant to keep 3 tools under 200 if possible.  Not building a house, but home repair and small projects. Thanks\n\nEDIT: \n\nThanks everyone. I ordered a circular saw a drill and a jig saw. There are other things I will need but this make me feel better. thanks for all your advice.  ",
+        "score": 202,
+        "num_comments": 613,
+        "created_utc": 1795283394.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1y22yl0/is_ryobi_a_decent_brand_looking_for_a_basic_drill/",
+        "relevance_score": 55.559999999999995,
         "matched_brands": [
-          "ge",
-          "lg"
+          "ryobi",
+          "ryobi",
+          "bauer",
+          "ge"
         ],
         "matched_products": [
-          "washer",
-          "dryer",
-          "heat pump"
+          "drill",
+          "circular saw",
+          "jigsaw"
         ],
         "matched_keywords": [
-          "front load",
-          "top load"
+          "cordless"
         ],
         "detected_intents": [
           "buying_intent",
           "buying_intent",
-          "troubleshooting",
           "troubleshooting",
           "learning_intent",
           "comparison"
@@ -1103,135 +1097,129 @@
     ],
     "matched_videos": [
       {
-        "video_id": "pJW2otpKhXk",
-        "title": "Washer Not Working? This is How to Reset Your Whirlpool Washer!",
-        "channel": "partselect",
-        "description_snippet": "Sometimes, when your Washer isn't working properly, all it needs is a proper reset! But how do you reset your washer? Well, it's a pretty simple process, and depending on your model, there...",
-        "relevance_score": 58.23,
-        "scoring_breakdown": {
-          "semantic_score": 11.19,
-          "keyword_score": 29,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "tfidf:time",
-            "tfidf:work",
-            "brand:model"
-          ],
-          "intent_matches": [
-            "troubleshooting:2.4↔1.2",
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "NY6M2PvoBuY",
-        "title": "Dryer Repair - Replacing the Thrust Washer (Whirlpool Part# 233520)",
-        "channel": "partselect",
-        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 57.01,
-        "scoring_breakdown": {
-          "semantic_score": 12.25,
-          "keyword_score": 27,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:dryer",
-            "tfidf:washer",
-            "fuzzy_tfidf:heat(75.0)",
-            "brand:model"
-          ],
-          "intent_matches": [
-            "troubleshooting:2.4↔1.2",
-            "how_to_guide:1.1↔3.3000000000000003"
-          ]
-        }
-      },
-      {
-        "video_id": "h0LW6pBr0Yk",
-        "title": "Gas Powered Chainsaw or Battery Powered Chainsaw? Which One Is Better? | eReplacementParts.com",
+        "video_id": "y5R-_8yyX50",
+        "title": "Makita Reciprocating Saw Repair - Replacing the Push Plate (Makita Part # 345214-7)",
         "channel": "fixtechguides",
-        "description_snippet": "We're back with another video in our Gas vs. Battery Power Equipment Series! This time, we're taking a look at Gas-Powered Chainsaws vs. Electric or Battery-Powered Chainsaws!\n\nIn this video...",
-        "relevance_score": 46.95,
+        "description_snippet": "Do you need a replacement Push Plate for your Reciprocating Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances....",
+        "relevance_score": 53.72,
         "scoring_breakdown": {
-          "semantic_score": 19.29,
-          "keyword_score": 16,
-          "intent_score": 7.4,
-          "content_boost": 1.1,
-          "content_type": "comparison"
+          "semantic_score": 20.12,
+          "keyword_score": 30,
+          "intent_score": 3.6,
+          "content_boost": 1.0,
+          "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:battery",
-            "tfidf:time",
-            "fuzzy_tfidf:work(75.0)",
-            "product:chainsaw"
+            "tfidf:saw",
+            "tfidf:makita",
+            "tfidf:need",
+            "fuzzy_tfidf:shop(75.0)",
+            "fuzzy_tfidf:things(83.33333333333334)"
           ],
           "intent_matches": [
-            "buying_advice:6.0↔1.0",
-            "comparison:3.6↔2.7"
+            "comparison:1.8↔1.8"
           ]
         }
       },
       {
-        "video_id": "Ss51Ig0y6s4",
-        "title": "Replace OEM Screws and Hardware on a Ryobi Sander",
+        "video_id": "ot0mOPv_VDc",
+        "title": "Makita Reciprocating Saw Repair - Replacing the Shoe (Makita Part # 163453-5)",
         "channel": "fixtechguides",
-        "description_snippet": "If rusted threads and stripped-out heads are turning the screws against you, it's time to face the fix. Learn how to quickly remove and replace worn out specialty screws and fasteners in a...",
-        "relevance_score": 44.67,
+        "description_snippet": "Do you need a replacement Shoe for your Reciprocating Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances. To...",
+        "relevance_score": 53.52,
         "scoring_breakdown": {
-          "semantic_score": 10.76,
-          "keyword_score": 19,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
+          "semantic_score": 19.92,
+          "keyword_score": 30,
+          "intent_score": 3.6,
+          "content_boost": 1.0,
+          "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:time",
-            "tfidf:ryobi",
-            "fuzzy_tfidf:work(75.0)",
-            "fuzzy_tfidf:heat(75.0)",
-            "product:ryobi"
+            "tfidf:saw",
+            "tfidf:makita",
+            "tfidf:need",
+            "fuzzy_tfidf:shop(75.0)",
+            "fuzzy_tfidf:things(83.33333333333334)"
           ],
           "intent_matches": [
-            "troubleshooting:2.4↔1.2",
-            "how_to_guide:1.1↔2.2"
+            "comparison:1.8↔1.8"
           ]
         }
       },
       {
-        "video_id": "trixDyyuemg",
-        "title": "Ultimate Guide to Choosing the Right Washer",
+        "video_id": "ilj1uAnVang",
+        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
         "channel": "partselect",
-        "description_snippet": "If you're looking for a new washer, you might be wondering \"how to I find out what is the best washer?\". Well, there are a number of factors you should consider, from washer capacity, to load...",
-        "relevance_score": 53.59,
+        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
+        "relevance_score": 40.84,
         "scoring_breakdown": {
-          "semantic_score": 19.03,
-          "keyword_score": 14,
-          "intent_score": 8.2,
+          "semantic_score": 16.42,
+          "keyword_score": 13,
+          "intent_score": 2.0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:time(75.0)",
-            "fuzzy_tfidf:heat(75.0)",
-            "product:washer"
+            "tfidf:need",
+            "tfidf:shop",
+            "fuzzy_tfidf:things(83.33333333333334)"
           ],
           "intent_matches": [
-            "buying_advice:6.0↔3.0",
-            "how_to_guide:1.1↔2.2"
+            "buying_advice:11.0↔1.0"
+          ]
+        }
+      },
+      {
+        "video_id": "v5bgEvFV_4U",
+        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
+        "relevance_score": 40.37,
+        "scoring_breakdown": {
+          "semantic_score": 15.65,
+          "keyword_score": 11,
+          "intent_score": 4.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:need",
+            "fuzzy_tfidf:shop(75.0)",
+            "fuzzy_tfidf:drill(75.0)"
+          ],
+          "intent_matches": [
+            "buying_advice:11.0↔1.0",
+            "troubleshooting:1.2↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "wZvWN9verXA",
+        "title": "Makita Reciprocating Saw Repair - Replacing the Shoe (Makita Part # 163451-9)",
+        "channel": "fixtechguides",
+        "description_snippet": "Do you need a replacement Shoe for your Reciprocating Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances. To...",
+        "relevance_score": 53.52,
+        "scoring_breakdown": {
+          "semantic_score": 19.92,
+          "keyword_score": 30,
+          "intent_score": 3.6,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:saw",
+            "tfidf:makita",
+            "tfidf:need",
+            "fuzzy_tfidf:shop(75.0)",
+            "fuzzy_tfidf:things(83.33333333333334)"
+          ],
+          "intent_matches": [
+            "comparison:1.8↔1.8"
           ]
         }
       }
@@ -1239,100 +1227,100 @@
   },
   {
     "theme": "major_appliances",
-    "post_count": 96,
-    "avg_engagement": 12.052083333333334,
-    "avg_relevance": 20.270041666666664,
-    "total_comments": 2989,
-    "demand_strength": 23452.43820833333,
+    "post_count": 88,
+    "avg_engagement": 27.0,
+    "avg_relevance": 18.750727272727268,
+    "total_comments": 2013,
+    "demand_strength": 44551.72799999999,
     "sample_posts": [
       {
         "subreddit": "appliances",
-        "title": "Is there a washing machine out there that is not trash?!?",
-        "selftext": "I have suffered through so much nonsense to try to find a washer that isn’t designed by chimpanzees. I have 2 dogs and 3 kids and they are always making messes so our laundry machine is working overtime all the time.  I had older model Samsung and LG washers that were just OK, but ultimately did not last. The last one had a crack in the drum so was leaking and not worth repairing. \n\nI am super handy and can manage most repairs myself, but I hate having to constantly fix this Maytag washer (also have had to fix the dryer too, but less often). My biggest gripe is that the drain filter is only accessible by removing the top and front panels and it’s so low that you can’t fit a pan under it to drain out the water. So it’s like a 2 hour job just to clear out the dog hair and snack wrappers that inevitably make it in there. \n\nMy life is busy enough that a constant battle with my washing machine seems absolutely unnecessary. I decided that the next time it needs major maintenance, I am gettin",
-        "score": 186,
-        "num_comments": 712,
-        "created_utc": 1794329505.0,
-        "url": "https://i.redd.it/jytn2bpuet0i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xss07h/is_there_a_washing_machine_out_there_that_is_not/",
-        "relevance_score": 52.8,
+        "title": "Does everyone's love for Bosch apply to their lower end dishwashers as well?",
+        "selftext": "I'm in the market for a new dishwasher before my current one totally crumbles. We're hoping to stay under $1K including shipping, installation and haul away.\n\nI keep hearing that Bosch is one of the few reliable brands and totally worth the money... but does that mean that people are buying the more expensive models? Because I'm seeing one at my local Lowe's that is only slightly discounted and still under $600. It isn't my favorite just based on layout and appearance (the tines on the racks are weirdly slanted and close together and the silverware holder is tiny, though it does have a third rack) but I'd consider it if it's going to last longer and clean more reliably for the price.\n\nOther options include a slightly higher end Bosch that might not be *that* much more expensive overall because it's above the threshold for free delivery. (I can't really tell what's supposed to be better about it and the layout is similar.) Or maybe the Whirlpool WDTA50 because it's recommended by Wirecu",
+        "score": 5,
+        "num_comments": 60,
+        "created_utc": 1795134545.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1y0pgn8/does_everyones_love_for_bosch_apply_to_their/",
+        "relevance_score": 53.51999999999999,
         "matched_brands": [
+          "bosch",
+          "whirlpool",
           "ge",
-          "samsung",
-          "lg",
-          "maytag"
-        ],
-        "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Got new LG washer and heat pump dryer",
-        "selftext": "After a ton of prep work to get the laundry room ready for new units that involved some plumbing, electrical, and carpentry, I got a new LG washer model DLHC4002W and dryer model WM4000HWA to replace an old mismatched top loader and electric strip dryer that came with the house. I have wanted a heat pump dryer for a while, initially for Wi-Fi and the efficiency of the appliance itself and the amount of air that gets sucked out of the house, but finally because we found that the reason the old dryer didn't work well was because of a long, winding dryer vent.\n\nGenerally speaking, these things are amazing. They work very well. I definitely needed to add the extra rinse, so I did the first load of shirts twice, but now I know. The heat pump dryer took about 2 hours the first time I ran it on \"Extra Dry\" mode, but I'm going to try the \"Normal\" and whatever is in-between settings.\n\nThe one UI/UX quirk that is mildly annoying is not being able to change the defaults, but it only takes a coupl",
-        "score": 35,
-        "num_comments": 42,
-        "created_utc": 1794684186.0,
-        "url": "https://i.redd.it/lgpc0sq0nm1i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xwawd4/got_new_lg_washer_and_heat_pump_dryer/",
-        "relevance_score": 48.959999999999994,
-        "matched_brands": [
-          "ge",
-          "lg"
+          "bosch"
         ],
         "matched_products": [
           "washer",
-          "dryer",
-          "heat pump"
-        ],
-        "matched_keywords": [
-          "front load",
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "troubleshooting",
-          "learning_intent",
-          "comparison"
-        ]
-      },
-      {
-        "subreddit": "Ryobi",
-        "title": "Advice welcome",
-        "selftext": "So I have 2200 psi ryobi electric power washer. I’ve had it almost 3 years and have used it 4-6 times a year to keep my driveway and patios clean. I have not used it in about 6-7 months as I had hand surgery and wasn’t able to fully use my dominant hand which made pretty much most things difficult. So it has been sitting unused a bit more than usual. \n\nMy hand is now healed and my driveway is in desperate need of a clean. I did all my prep on Saturday evening to start early Sunday. Went to go use the washer and it immediately would not release any water. It’s kept in a fully enclosed shed. All hoses disconnected while stored. I did accidentally leave the nozzle on the wand this time so it was full of gunk. Cleaned that out thinking that was issue. But then the pressure hose got stuck. So I thought it was air locked even though I bled the water line before I tried it. Finally got the stuck hose off and tried again. Same thing happened. Got the stuck hose off again and checked all my o r",
-        "score": 2,
-        "num_comments": 1,
-        "created_utc": 1794234864.0,
-        "url": "https://www.reddit.com/gallery/1xrt7lg",
-        "permalink": "https://reddit.com/r/ryobi/comments/1xrt7lg/advice_welcome/",
-        "relevance_score": 47.4,
-        "matched_brands": [
-          "ryobi",
-          "ryobi",
-          "ge"
-        ],
-        "matched_products": [
-          "pressure washer",
-          "power washer",
-          "washer"
+          "dishwasher"
         ],
         "matched_keywords": [],
         "detected_intents": [
           "buying_intent",
           "buying_intent",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance",
+          "maintenance",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "appliances",
+        "title": "Looking for a reliable best value for money? (around €700 budget)",
+        "selftext": "Hi everyone!\n\nI’m currently looking to buy a new dishwasher and would appreciate some recommendations from people who have experience with different brands and models.\n\nHere are my requirements:\n\n**Budget:** Up to €700 (ideally less, but I’m willing to spend more if it’s genuinely worth it).\n\n**Type:** Fully integrated/built-in dishwasher, standard 60 cm width.\n\n**Cutlery drawer:** I definitely want a third rack for cutlery instead of a traditional basket.\n\n**Automatic door opening:** Must automatically open the door at the end of the cycle to improve drying.\n\n**Usage:** I run my dishwasher at least once a day, so reliability, durability, and energy efficiency are important.\n\n**Noise:** Preferably quiet (around 42–44 dB or less).\n\n**Good drying performance:** Especially for plastic containers.\n\n**Adjustable racks:** Would be a nice bonus.\n\nI’m based in Europe (Croatia), so I’m mainly interested in models available on the European market.\n\nI’ve been looking at Bosch, Siemens, AEG, and E",
+        "score": 3,
+        "num_comments": 2,
+        "created_utc": 1795126433.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1y0mgi5/looking_for_a_reliable_best_value_for_money/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1y0mgi5/looking_for_a_reliable_best_value_for_money/",
+        "relevance_score": 51.11999999999999,
+        "matched_brands": [
+          "bosch",
+          "ge",
+          "electrolux",
+          "bosch"
+        ],
+        "matched_products": [
+          "washer",
+          "dishwasher"
+        ],
+        "matched_keywords": [
+          "reliability"
+        ],
+        "detected_intents": [
           "buying_intent",
+          "buying_intent",
+          "buying_intent",
+          "comparison",
+          "comparison"
+        ]
+      },
+      {
+        "subreddit": "Bosch",
+        "title": "Bosch: German Engineering, Third-World Customer Service",
+        "selftext": "**If you're considering buying a high-end Bosch refrigerator, allow me to share what eight months of absolute customer service hell looks like.**  \nWe purchased a top-of-the-line Bosch refrigerator less than a year ago. Not some bargain-basement appliance. A premium refrigerator from a company that proudly markets itself as a leader in German engineering and quality.  \nApparently, that engineering excellence doesn't extend to making ice.  \n**Our icemaker has been broken for more than EIGHT MONTHS.**  \nEight. Months.  \nIn that time, we've experienced what I can only describe as a master class in corporate incompetence.  \n**Backordered parts.** Because apparently Bosch manufactures refrigerators without considering the possibility that someone might eventually need to repair one.\n\n**Defective replacement parts.** Yes, when the parts finally arrive, there's apparently no guarantee they'll actually work. It's like winning the lottery, except the prize is another broken appliance.\n\n**Absurd",
+        "score": 9,
+        "num_comments": 21,
+        "created_utc": 1795188371.0,
+        "url": "https://www.reddit.com/r/bosch/comments/1y169xk/bosch_german_engineering_thirdworld_customer/",
+        "permalink": "https://reddit.com/r/bosch/comments/1y169xk/bosch_german_engineering_thirdworld_customer/",
+        "relevance_score": 42.0,
+        "matched_brands": [
+          "bosch",
+          "ge",
+          "bosch"
+        ],
+        "matched_products": [
+          "refrigerator"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "troubleshooting",
+          "troubleshooting",
+          "learning_intent",
           "learning_intent",
           "maintenance"
         ]
@@ -1352,386 +1340,132 @@
     ],
     "matched_videos": [
       {
-        "video_id": "NY6M2PvoBuY",
-        "title": "Dryer Repair - Replacing the Thrust Washer (Whirlpool Part# 233520)",
+        "video_id": "MPGIHx_xy_M",
+        "title": "Is This The Best Dishwasher of 2025?? This Dishwasher is the Best Bang for Your Buck!",
         "channel": "partselect",
-        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 68.25,
+        "description_snippet": "What's the Best Dishwasher to Buy in 2025? We've scoured through hundreds of reviews from four of the top dishwasher retailers, and the Bosch 500 Series Dishwasher is the best bang for your...",
+        "relevance_score": 59.06,
         "scoring_breakdown": {
-          "semantic_score": 17.9,
-          "keyword_score": 30,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
+          "semantic_score": 30.69,
+          "keyword_score": 13,
+          "intent_score": 10.0,
+          "content_boost": 1.1,
+          "content_type": "comparison"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:model",
-            "tfidf:dryer",
-            "tfidf:washer",
-            "fuzzy_tfidf:hose(75.0)",
-            "fuzzy_tfidf:hand(75.0)"
+            "tfidf:bosch",
+            "tfidf:dishwasher",
+            "product:bosch"
           ],
           "intent_matches": [
-            "troubleshooting:3.5999999999999996↔1.2",
-            "how_to_guide:1.1↔3.3000000000000003"
+            "buying_advice:12.0↔5.0"
           ]
         }
       },
       {
-        "video_id": "pJW2otpKhXk",
-        "title": "Washer Not Working? This is How to Reset Your Whirlpool Washer!",
+        "video_id": "tWQcdT8b9Bo",
+        "title": "Dishwasher Not Working? This is How to Reset Your GE Dishwasher!",
         "channel": "partselect",
-        "description_snippet": "Sometimes, when your Washer isn't working properly, all it needs is a proper reset! But how do you reset your washer? Well, it's a pretty simple process, and depending on your model, there...",
-        "relevance_score": 67.11,
+        "description_snippet": "Sometimes, when your Dishwasher isn't working properly, all it needs is a proper reset! But how do you reset your dishwasher? Well, it's a pretty simple process, and depending on your model,...",
+        "relevance_score": 56.68,
         "scoring_breakdown": {
-          "semantic_score": 20.02,
+          "semantic_score": 14.2,
           "keyword_score": 27,
-          "intent_score": 4.6,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:washer",
-            "tfidf:time",
-            "fuzzy_tfidf:hand(75.0)",
-            "brand:model"
+            "tfidf:dishwasher",
+            "fuzzy_tfidf:does(75.0)",
+            "fuzzy_tfidf:models(90.9090909090909)",
+            "tfidf:end"
           ],
           "intent_matches": [
-            "troubleshooting:3.5999999999999996↔1.2",
-            "how_to_guide:1.1↔1.1"
+            "troubleshooting:2.4↔1.2"
           ]
         }
       },
       {
-        "video_id": "q2c2uUlP13s",
-        "title": "How to Fix a Pressure Washer (Part 2 of 2)",
+        "video_id": "V5EblqpxfXw",
+        "title": "Tool Tear Down: Jig Saw Comparison | eReplacementParts.com",
         "channel": "fixtechguides",
-        "description_snippet": "After diagnosing the pressure washer pump and replacing its unloader valve, Mark demonstrates how to reassemble and lubricate the pump with step by step instructions.\n\nGet replacement parts...",
-        "relevance_score": 51.06,
+        "description_snippet": "When it comes time to replace or repair your jigsaw, it's handy to know what newer models might be offering that your old one did not. Also, if you're looking to pick up a new to you jigsaw,...",
+        "relevance_score": 45.47,
         "scoring_breakdown": {
-          "semantic_score": 17.68,
-          "keyword_score": 17,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:hand(75.0)",
-            "fuzzy_tfidf:stuck(80.0)",
-            "fuzzy_tfidf:water(80.0)",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "troubleshooting:3.5999999999999996↔1.2",
-            "how_to_guide:1.1↔3.3000000000000003"
-          ]
-        }
-      },
-      {
-        "video_id": "cc_a2zc_hE0",
-        "title": "WASHER REPAIR: Leaking Washer Troubleshooting - Vent | FIX.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We've already looked at Hoses and Drain Cleanouts as potential spots for a Leak to occur in your Washer, but now it's time to look at your Vents. In this video, we'll show you how to troubleshoot...",
-        "relevance_score": 48.66,
-        "scoring_breakdown": {
-          "semantic_score": 20.06,
-          "keyword_score": 24,
-          "intent_score": 4.6,
+          "semantic_score": 12.67,
+          "keyword_score": 29,
+          "intent_score": 3.8,
           "content_boost": 1.0,
           "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:got(80.0)",
-            "tfidf:time",
-            "tfidf:hose",
-            "fuzzy_tfidf:hand(75.0)"
+            "tfidf:model",
+            "tfidf:looking",
+            "fuzzy_tfidf:does(75.0)",
+            "tfidf:models",
+            "tfidf:parts"
           ],
           "intent_matches": [
-            "troubleshooting:3.5999999999999996↔1.2",
-            "how_to_guide:1.1↔1.1"
+            "buying_advice:12.0↔1.0",
+            "comparison:1.8↔0.9"
           ]
         }
       },
       {
-        "video_id": "MMq7jHIAKZo",
-        "title": "Washing Machine Repair - Replacing the Water Inlet Valve (LG Part # 5220FR2006H)",
-        "channel": "partselect",
-        "description_snippet": "http://www.partselect.com/PS3527427-LG-5220FR2006H-Water-Inlet-Valve-Hot.htm?SourceCode=15 Click here for more information on this part, installation instructions and more. \n\nIf your washing...",
-        "relevance_score": 66.91,
+        "video_id": "3IV5fSTD_T0",
+        "title": "DISHWASHER REPAIR: How to Diagnose the Door Strike or Door Hook on Your Trimmer | FIX.com",
+        "channel": "fixtechguides",
+        "description_snippet": "The Dishwasher's Door Strike or Door Hook (depending on which your model of dishwasher you have), allows the door to remain shut once it's been closed. Without it, obviously the door won't...",
+        "relevance_score": 42.44,
         "scoring_breakdown": {
-          "semantic_score": 20.27,
+          "semantic_score": 14.04,
+          "keyword_score": 24,
+          "intent_score": 4.4,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:dishwasher",
+            "fuzzy_tfidf:models(83.33333333333334)",
+            "tfidf:end",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "buying_advice:12.0↔1.0",
+            "troubleshooting:2.4↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "OKcCClMK4Tw",
+        "title": "Refrigerator Repair  - Replacing the Freezer Door Shelf End Cap (Frigidaire Part# 215473602)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 52.27,
+        "scoring_breakdown": {
+          "semantic_score": 8.81,
           "keyword_score": 29,
-          "intent_score": 2.2,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:machine",
-            "fuzzy_tfidf:washer(80.0)",
-            "tfidf:washing machine",
-            "fuzzy_tfidf:hand(75.0)",
-            "fuzzy_tfidf:stuck(80.0)"
+            "tfidf:model",
+            "fuzzy_tfidf:models(83.33333333333334)",
+            "tfidf:end",
+            "tfidf:refrigerator",
+            "tfidf:parts"
           ],
           "intent_matches": [
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "product_comparisons",
-    "post_count": 37,
-    "avg_engagement": 19.10810810810811,
-    "avg_relevance": 26.960108108108102,
-    "total_comments": 785,
-    "demand_strength": 19060.796432432428,
-    "sample_posts": [
-      {
-        "subreddit": "DIY",
-        "title": "Hercules VS Greenworks Pro VS Ryobi HP VS Ridgid",
-        "selftext": "I'm struggling to choose between budget tool brands, my main use cases would be general DIY/Home Maintenance, light woodworking and lawncare options are a plus. My main considerations are price to performance/value (especially batteries), warranty, and brand reliability. I'm also not against keeping the Ryobi for lawncare and going for a second brand for other tools.\n\nRyobi Pros :\n\n* I have one 2Ah, one 4Ah battery, a string trimmer, small chainsaw, and polesaw\n* Largest selection including lawncare\n* Longest running battery ecosyste\n* Offbrand batteries available through CEENR\n\nCons :\n\n* Many different battery types\n* Most expensive top tier batteries\n* Generally least powerful tools overall\n* Shortest warranty (3-year tool/battery)\n* Proprietary charger\n\nGreenworks Pros :\n\n* USB-C Charging (Biggest plus of Greenworks, more companies need to do this)\n* I have one 2Ah battery\n* 200+ tools\n* Best outdoor brand (Not my priority)\n* Mid cost batteries\n* Pro line performs better than Ryobi ",
-        "score": 14,
-        "num_comments": 55,
-        "created_utc": 1794157985.0,
-        "url": "https://www.reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "permalink": "https://reddit.com/r/DIY/comments/1xr3hbp/hercules_vs_greenworks_pro_vs_ryobi_hp_vs_ridgid/",
-        "relevance_score": 79.91999999999999,
-        "matched_brands": [
-          "greenworks",
-          "ryobi",
-          "ryobi",
-          "ridgid",
-          "hercules",
-          "ge"
-        ],
-        "matched_products": [
-          "chainsaw",
-          "string trimmer"
-        ],
-        "matched_keywords": [
-          "outdoor",
-          "brushless",
-          "battery",
-          "ah",
-          "woodworking",
-          "reliability"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "comparison",
-          "comparison",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "Makita mechanics etc",
-        "selftext": "What tools do you guys wanna see from the Makita XGT line?  \nPersonally I’d love to see more expansion in their ratchet lineup, as well as something to compete with that new DeWalt extended die grinder. I also think they should make a version of the LXT 3” cut-off tool but in XGT. I feel like that would be a big seller imo.  \nA right-angle die grinder would be sick too. And man, that new Milwaukee impact that’s rated at like 950 ft-lbs while being around the size of a mid-torque is a BEAST 👀. Dare I say the new right-angle impact they made should be XGT flavored too?  \nPS I know it’s not really Makita’s style, but an ultra-short/compact yet still powerful impact is always appreciated 😂  \nI’ve made similar posts in the threads before about this kind of stuff, and I always see people saying that if these tools were XGT they’d be too heavy and that tools like this are meant for a smaller battery platform. I kinda disagree with that though. IMO, XGT is supposed to be the higher-performance",
-        "score": 4,
-        "num_comments": 14,
-        "created_utc": 1794254080.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1xs1ve3/makita_mechanics_etc/",
-        "permalink": "https://reddit.com/r/Makita/comments/1xs1ve3/makita_mechanics_etc/",
-        "relevance_score": 53.76,
-        "matched_brands": [
-          "dewalt",
-          "milwaukee",
-          "makita",
-          "dewalt",
-          "makita",
-          "milwaukee",
-          "ge"
-        ],
-        "matched_products": [],
-        "matched_keywords": [
-          "battery",
-          "torque",
-          "compact"
-        ],
-        "detected_intents": [
-          "learning_intent",
-          "comparison"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Got new LG washer and heat pump dryer",
-        "selftext": "After a ton of prep work to get the laundry room ready for new units that involved some plumbing, electrical, and carpentry, I got a new LG washer model DLHC4002W and dryer model WM4000HWA to replace an old mismatched top loader and electric strip dryer that came with the house. I have wanted a heat pump dryer for a while, initially for Wi-Fi and the efficiency of the appliance itself and the amount of air that gets sucked out of the house, but finally because we found that the reason the old dryer didn't work well was because of a long, winding dryer vent.\n\nGenerally speaking, these things are amazing. They work very well. I definitely needed to add the extra rinse, so I did the first load of shirts twice, but now I know. The heat pump dryer took about 2 hours the first time I ran it on \"Extra Dry\" mode, but I'm going to try the \"Normal\" and whatever is in-between settings.\n\nThe one UI/UX quirk that is mildly annoying is not being able to change the defaults, but it only takes a coupl",
-        "score": 35,
-        "num_comments": 42,
-        "created_utc": 1794684186.0,
-        "url": "https://i.redd.it/lgpc0sq0nm1i1.jpeg",
-        "permalink": "https://reddit.com/r/Appliances/comments/1xwawd4/got_new_lg_washer_and_heat_pump_dryer/",
-        "relevance_score": 48.959999999999994,
-        "matched_brands": [
-          "ge",
-          "lg"
-        ],
-        "matched_products": [
-          "washer",
-          "dryer",
-          "heat pump"
-        ],
-        "matched_keywords": [
-          "front load",
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "troubleshooting",
-          "learning_intent",
-          "comparison"
-        ]
-      }
-    ],
-    "content_angle": "Product Comparisons Content",
-    "example_videos": [
-      "Custom content needed"
-    ],
-    "hashtags": [
-      "#product_comparisons"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "2d46qh8cH9g",
-        "title": "5 Essential Power Tools Every DIYer Should Have | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Power Tools can certainly make life easier in the workshop. But if you're new to the game, you may be wondering what tools you'll need to get things started. In this video, we'll cover 5 tools...",
-        "relevance_score": 56.27,
-        "scoring_breakdown": {
-          "semantic_score": 18.08,
-          "keyword_score": 21,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:dryer(80.0)",
-            "tfidf:new",
-            "tfidf:tools",
-            "fuzzy_tfidf:like(75.0)",
-            "tfidf:work"
-          ],
-          "intent_matches": [
-            "buying_advice:7.0↔1.0",
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "YkFqrESU39g",
-        "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 53.59,
-        "scoring_breakdown": {
-          "semantic_score": 19.43,
-          "keyword_score": 14,
-          "intent_score": 7.800000000000001,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:battery",
-            "brand:ps",
-            "product:chainsaw",
-            "entity:ps"
-          ],
-          "intent_matches": [
-            "buying_advice:7.0↔1.0",
-            "how_to_guide:1.1↔1.1",
-            "comparison:3.6↔1.8"
-          ]
-        }
-      },
-      {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 46.71,
-        "scoring_breakdown": {
-          "semantic_score": 18.73,
-          "keyword_score": 13,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:dryer(80.0)",
-            "tfidf:tools",
-            "tfidf:work"
-          ],
-          "intent_matches": [
-            "buying_advice:7.0↔1.0",
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "trixDyyuemg",
-        "title": "Ultimate Guide to Choosing the Right Washer",
-        "channel": "partselect",
-        "description_snippet": "If you're looking for a new washer, you might be wondering \"how to I find out what is the best washer?\". Well, there are a number of factors you should consider, from washer capacity, to load...",
-        "relevance_score": 36.81,
-        "scoring_breakdown": {
-          "semantic_score": 12.11,
-          "keyword_score": 8,
-          "intent_score": 8.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:new",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "buying_advice:7.0↔3.0",
-            "how_to_guide:1.1↔2.2"
-          ]
-        }
-      },
-      {
-        "video_id": "HqVEdc7xCRM",
-        "title": "Tool Tear Down: Cordless Batteries | What's Inside and How to Replace Them | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "When it comes to power tools, lots of folks like to go old-school and stick with their plug-in, corded tools. However, more and more people these days find themselves turning to another option:...",
-        "relevance_score": 51.68,
-        "scoring_breakdown": {
-          "semantic_score": 17.56,
-          "keyword_score": 18,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tools",
-            "fuzzy_tfidf:battery(85.71428571428572)",
-            "tfidf:like",
-            "tfidf:batteries"
-          ],
-          "intent_matches": [
-            "buying_advice:7.0↔1.0",
-            "how_to_guide:1.1↔1.1"
+            "troubleshooting:2.4↔1.2"
           ]
         }
       }
@@ -1739,26 +1473,75 @@
   },
   {
     "theme": "utility_appliances",
-    "post_count": 11,
-    "avg_engagement": 45.18181818181818,
-    "avg_relevance": 19.62545454545455,
-    "total_comments": 363,
-    "demand_strength": 9753.85090909091,
+    "post_count": 12,
+    "avg_engagement": 93.41666666666667,
+    "avg_relevance": 17.308333333333334,
+    "total_comments": 293,
+    "demand_strength": 19402.641666666666,
     "sample_posts": [
       {
-        "subreddit": "Tools",
-        "title": "Giraffe tools grandflux vacuum a big let down.",
-        "selftext": "I was one of the first people to order/receive the new grandflux vacuum I think my founders # was 35 out of 500, I was super excited about this vacuum because I've been looking into getting a vacuum for the garage and was considering  a stick vacuum by Milwaukee but the reviews weren't the best.\n\nAll of the specs of the grand flux was exactly what I was looking for so I placed my pre order a few months ago and wasn't expecting it until late November. But it arrived Early and I couldn't wait to set it up. After getting it mounted and everything I tested it out on my car and the suction was pretty low. I didn't expect shop vac level suction because of the 40' hose but it's pretty damn weak for the money. It was able to clean dirt on my floor mats but not the stuff in the carpet. The small powered brush did an awesome job on the floors though.\n\nThe powered attachments work amazing and the convenience can't be ignored. The electric auto retract is awesome but hopefully it lasts the life of",
-        "score": 256,
-        "num_comments": 104,
-        "created_utc": 1794419418.0,
-        "url": "https://v.redd.it/vgkj57kdt01i1",
-        "permalink": "https://reddit.com/r/Tools/comments/1xtoi5x/giraffe_tools_grandflux_vacuum_a_big_let_down/",
-        "relevance_score": 36.6,
+        "subreddit": "Makita",
+        "title": "Makita Service Center & Showroom in Gifu City, Japan",
+        "selftext": "I was in the area, and went out of the way to stop at the local regional Makita Service Center in Gifu City, Japan. It is also one of few throughout the country that's also a showroom. Most Makita Service Centers, such as the one in Anjo, are just for fixing tools and buying parts. This is one of the nicer ones.\n\nOf course, as expected, someone asked if I needed any help a minute after I started checking out what's mostly gardening tools there. I came up with an excuse and said I was there to check out the new CL287FD because I couldn't find it at any store, which is all true. I wanted to see up close what it was like but since it's so new, they didn't have it on display beside the 3 other older stick vac models. The dude disappeared for a while and just as I was getting ready to leave with the latest catalog, he came out with a brand new in box CL287FD and let me check it out of for a minute. It's super quiet for a vacuum cleaner, like the jet engine sound the AS180D makes. I was most",
+        "score": 127,
+        "num_comments": 7,
+        "created_utc": 1794780201.0,
+        "url": "https://www.reddit.com/gallery/1xx83zn",
+        "permalink": "https://reddit.com/r/Makita/comments/1xx83zn/makita_service_center_showroom_in_gifu_city_japan/",
+        "relevance_score": 33.0,
         "matched_brands": [
-          "milwaukee",
-          "milwaukee",
+          "makita",
+          "makita",
           "ge"
+        ],
+        "matched_products": [
+          "vacuum"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "maintenance",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "appliancerepair",
+        "title": "Fridge is running, has cool air but not cold enough",
+        "selftext": "I am not sure the age of the fridge as it came with the house. \n\nThe fridge is running, but it’s hovering around 61\\~63F. The stuff in the back of the fridge is cool but it’s not cold. Freezer section works as expected. \n\nI did vacuum the net/coil thingy?? Also did the unplug/plug… \n\nIs this fixable?\n\nAppreciate all your help!",
+        "score": 2,
+        "num_comments": 24,
+        "created_utc": 1794871455.0,
+        "url": "https://www.reddit.com/gallery/1xy4nog",
+        "permalink": "https://reddit.com/r/appliancerepair/comments/1xy4nog/fridge_is_running_has_cool_air_but_not_cold_enough/",
+        "relevance_score": 25.2,
+        "matched_brands": [
+          "ge"
+        ],
+        "matched_products": [
+          "fridge",
+          "freezer",
+          "vacuum"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "troubleshooting",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Dewalt",
+        "title": "Didn't listen to others, bought the DXV12P-QT| Stealthsonic shop vac, and like others experienced, 20 months later it's dead.",
+        "selftext": "Worked fine a month ago, now flipping the power switch does nothing, which seems to be a common failure.\n\nI tried to file a warranty claim via DᴇWALT's web site, but it demands you select a country… and the United States is not one of the available options (!)\n\nThe \"A\" listing has \"Algeria\" followed by \"Argentina” and the \"U\" listing offers \"United Kingdom\" followed by \"Uruguay.\"\n\nNo, it isn't at the top of the list, either.\n\nHowever it looks like the best way to try to get warranty service is to file a claim directly with the manufacturer, [Alton Industries](https://altonindustries.com/collections/wet-dry-vacuums).",
+        "score": 13,
+        "num_comments": 17,
+        "created_utc": 1794970538.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1xz476i/didnt_listen_to_others_bought_the_dxv12pqt/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1xz476i/didnt_listen_to_others_bought_the_dxv12pqt/",
+        "relevance_score": 23.4,
+        "matched_brands": [
+          "ge",
+          "lg"
         ],
         "matched_products": [
           "vacuum",
@@ -1766,61 +1549,6 @@
         ],
         "matched_keywords": [],
         "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Dewalt",
-        "title": "NWV Day (New Wireless Vacuum) and AirLock accessories day",
-        "selftext": "I'm still working on my setup for my DWV015. Has anyone bought a second DWV9036 in order to extend hose length? I'd also like to get a dust seperator, but I'm not savvy enough with the 3d printer yet for that. The world of adapters is a little overwhelming. So far, I've scooped up adapters DWV9120, DWV9140, and DWV9000 as well as the DWV2759 DeWalt extractor accessory kit. I have an old 20' Craftsman 2.5\" quick lock hose that would be nice to latch onto as well. Any help on navigating these connections would be very much appreciated. ",
-        "score": 9,
-        "num_comments": 0,
-        "created_utc": 1794669059.0,
-        "url": "https://www.reddit.com/gallery/1xw4p6f",
-        "permalink": "https://reddit.com/r/Dewalt/comments/1xw4p6f/nwv_day_new_wireless_vacuum_and_airlock/",
-        "relevance_score": 34.8,
-        "matched_brands": [
-          "craftsman",
-          "dewalt",
-          "dewalt",
-          "craftsman",
-          "ge"
-        ],
-        "matched_products": [
-          "vacuum"
-        ],
-        "matched_keywords": [],
-        "detected_intents": []
-      },
-      {
-        "subreddit": "DIY",
-        "title": "Installed new vapor barrier in crawlspace",
-        "selftext": "I had a mouse issue but it's been a couple weeks without activity so I decided to do what terminex recommend and vacuum all the droppings and replace the vapor barrier. I now have an appt for them to come fog my crawlspace with a deodorizing bleach type thing.\n\nSo anyways just wanna give some advice if anyone else wants to DIY instead of pay $3k for the service. My crawlspace is about 950 sq ft and has 3 separate areas that require crawling over and under pipes and foundation.\n\nTL;DR: it's hard but doable if you're up to a medium challenge \n\nWear a damn mask that is P100 or better, spritz the droppings with bleach/water before vacuuming (hepa filter on vacuum). I dono about where y'all live but we've had a couple cases out in my county/neighboring counties of people getting hantavirus.\n\nThe old plastic barrier takes up a lot of space when you remove it even after trying to roll it up and make it as compact as possible it still filled up my trash bin for the week plus a little bit. Try ",
-        "score": 13,
-        "num_comments": 6,
-        "created_utc": 1794694952.0,
-        "url": "https://www.reddit.com/r/DIY/comments/1xwf0kd/installed_new_vapor_barrier_in_crawlspace/",
-        "permalink": "https://reddit.com/r/DIY/comments/1xwf0kd/installed_new_vapor_barrier_in_crawlspace/",
-        "relevance_score": 33.12,
-        "matched_brands": [
-          "ge"
-        ],
-        "matched_products": [
-          "vacuum"
-        ],
-        "matched_keywords": [
-          "construction",
-          "compact"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "learning_intent",
-          "comparison",
-          "comparison",
-          "maintenance",
           "maintenance"
         ]
       }
@@ -1839,13 +1567,40 @@
     ],
     "matched_videos": [
       {
+        "video_id": "yM8Pr0F3rpc",
+        "title": "Refrigerator Maintenance - Replacing Ice & Water Filter (Whirlpool Part# 4396508)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 51.1,
+        "scoring_breakdown": {
+          "semantic_score": 15.31,
+          "keyword_score": 20,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:fridge(83.33333333333334)",
+            "fuzzy_tfidf:file(75.0)",
+            "fuzzy_tfidf:cool(75.0)",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "troubleshooting:2.4↔1.2",
+            "maintenance:3.2↔0.8"
+          ]
+        }
+      },
+      {
         "video_id": "UerVcdQXJ_Y",
         "title": "Refrigerator Maintenance - Changing Ice & Water Filter (GE Part# MWF)",
         "channel": "partselect",
         "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 38.09,
+        "relevance_score": 50.27,
         "scoring_breakdown": {
-          "semantic_score": 8.3,
+          "semantic_score": 17.67,
           "keyword_score": 17,
           "intent_score": 4.0,
           "content_boost": 1.3,
@@ -1854,100 +1609,76 @@
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "fuzzy_tfidf:hose(75.0)",
-            "fuzzy_tfidf:suction(85.71428571428572)",
+            "fuzzy_tfidf:fridge(83.33333333333334)",
+            "fuzzy_tfidf:file(75.0)",
             "brand:model",
             "entity:model"
           ],
           "intent_matches": [
             "troubleshooting:2.4↔1.2",
-            "maintenance:1.6↔0.8"
+            "maintenance:3.2↔0.8"
           ]
         }
       },
       {
-        "video_id": "ntDRxb7XLdc",
-        "title": "Dryer Repair - Replacing the Dryer Drum Slide (GE Part# WE1M333)",
-        "channel": "partselect",
-        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 37.76,
+        "video_id": "e3hOlzOuuNo",
+        "title": "How to Replace Brush Holders on a Makita Finishing Sander",
+        "channel": "fixtechguides",
+        "description_snippet": "SAND AND DELIVER: Whether you are a sanding pro or a seasonal sander, this article will guide you through the steps required to remove and install new brush holders on a Makita finishing sander....",
+        "relevance_score": 46.7,
         "scoring_breakdown": {
-          "semantic_score": 9.65,
-          "keyword_score": 17,
+          "semantic_score": 13.92,
+          "keyword_score": 22,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "fuzzy_tfidf:like(75.0)",
+            "fuzzy_tfidf:file(75.0)",
+            "fuzzy_tfidf:cold(75.0)",
+            "tfidf:makita",
+            "tfidf:new"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "BGt68eSK-Lk",
+        "title": "How to Replace the Brushes on a Makita Grinder--A Quick Fix",
+        "channel": "fixtechguides",
+        "description_snippet": "Brushes are some of the first parts to fail in any power tool. If your tool isn't running, brushes are very likely to blame. Luckily, you can easily replace brushes yourself, and with step-by-step...",
+        "relevance_score": 44.53,
+        "scoring_breakdown": {
+          "semantic_score": 18.13,
+          "keyword_score": 24,
           "intent_score": 2.4,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "fuzzy_tfidf:hose(75.0)",
-            "fuzzy_tfidf:suction(85.71428571428572)",
-            "brand:model",
-            "entity:model"
-          ],
-          "intent_matches": [
-            "troubleshooting:2.4↔1.2"
-          ]
-        }
-      },
-      {
-        "video_id": "T11KkkFspos",
-        "title": "How to Replace a Vacuum Belt",
-        "channel": "fixtechguides",
-        "description_snippet": "Simple vacuum repairs like this one can be done right at home. Watch our vacuum belt replacement demonstration to learn these money-saving repair steps!\n\nGet vacuum belts and other vacuum replaceme...",
-        "relevance_score": 35.05,
-        "scoring_breakdown": {
-          "semantic_score": 17.16,
-          "keyword_score": 8,
-          "intent_score": 1.8,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:vacuum",
-            "fuzzy_tfidf:hose(75.0)"
-          ],
-          "intent_matches": [
-            "comparison:0.9↔0.9"
-          ]
-        }
-      },
-      {
-        "video_id": "Yd8OkJ39Iko",
-        "title": "Porter Cable Drywall Sander Repair - Replacing the Vacuum Hose (Porter Cable Part # A01929)",
-        "channel": "fixtechguides",
-        "description_snippet": "Do you need a replacement Vacuum Hose for your Drywall Sander? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances....",
-        "relevance_score": 32.24,
-        "scoring_breakdown": {
-          "semantic_score": 14.44,
-          "keyword_score": 16,
-          "intent_score": 1.8,
           "content_boost": 1.0,
           "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:vacuum",
-            "fuzzy_tfidf:order(80.0)",
-            "tfidf:hose",
-            "fuzzy_tfidf:powered(85.71428571428572)"
+            "tfidf:like",
+            "fuzzy_tfidf:file(75.0)",
+            "fuzzy_tfidf:cool(75.0)",
+            "tfidf:running",
+            "tfidf:makita"
           ],
           "intent_matches": [
-            "comparison:0.9↔1.8"
+            "troubleshooting:2.4↔1.2"
           ]
         }
       },
       {
-        "video_id": "yIPnnUqJ6Ds",
-        "title": "Dryer Repair - Replacing the Dryer Drum Slide (GE Part# WE1M481)",
+        "video_id": "PBBZSnJpw4g",
+        "title": "Refrigerator Repair - Replacing the  Water Fill Tube Kit (Whirlpool Part# 2196157)",
         "channel": "partselect",
         "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 37.46,
+        "relevance_score": 48.46,
         "scoring_breakdown": {
-          "semantic_score": 9.41,
-          "keyword_score": 17,
+          "semantic_score": 14.88,
+          "keyword_score": 20,
           "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
@@ -1955,13 +1686,249 @@
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "fuzzy_tfidf:hose(75.0)",
-            "fuzzy_tfidf:suction(85.71428571428572)",
-            "brand:model",
-            "entity:model"
+            "fuzzy_tfidf:fridge(83.33333333333334)",
+            "fuzzy_tfidf:file(75.0)",
+            "fuzzy_tfidf:cool(75.0)",
+            "brand:model"
           ],
           "intent_matches": [
             "troubleshooting:2.4↔1.2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "theme": "outdoor_power_equipment",
+    "post_count": 34,
+    "avg_engagement": 25.941176470588236,
+    "avg_relevance": 20.976117647058828,
+    "total_comments": 772,
+    "demand_strength": 18500.935764705886,
+    "sample_posts": [
+      {
+        "subreddit": "Makita",
+        "title": "Well boys, I’m in.",
+        "selftext": "Hello!! I just joined the Makita family this afternoon. I have a wood shop in my basement where I build all sorts of things. I have about a 6 acre property with lots of things to always do. My craftsman battery powered stuff that I bought 16 years ago finally started to die. I looked very hard at all of the big brands. Makita was the standout. I chose Makita because it is still family owned, repairability is top notch, and the tools seem to have a great fit and finish for fine woodworking. I build a lot of furniture, jewelry boxes, cabinetry, etc. Having some cordless tools around the shop is a big deal for me because my electric is very limited in the shop. I used a buddy’s mini chainsaw a few months ago, which really turned me onto Makita. I have a big husquavarna chainsaw for the big projects, but that little one really impressed me. My next purchase will be the Makita tracksaw. I’ve never had one, but the Makita seems just about as good as the festool without the cost. Getting that",
+        "score": 86,
+        "num_comments": 40,
+        "created_utc": 1794954847.0,
+        "url": "https://i.redd.it/i0lny8cb292i1.jpeg",
+        "permalink": "https://reddit.com/r/Makita/comments/1xyyfyc/well_boys_im_in/",
+        "relevance_score": 60.0,
+        "matched_brands": [
+          "craftsman",
+          "makita",
+          "makita",
+          "craftsman",
+          "festool",
+          "ge"
+        ],
+        "matched_products": [
+          "chainsaw",
+          "jigsaw"
+        ],
+        "matched_keywords": [
+          "property maintenance",
+          "cordless",
+          "battery",
+          "woodworking"
+        ],
+        "detected_intents": [
+          "troubleshooting",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Any 2026 Black Friday deals on outdoor power equipment?",
+        "selftext": "I want to pick up a XUX02SM1X2 (18V LXT Brushless Couple Shaft Power Head 4.0Ah Kit with 13-in. String Trimmer & 20-in. Hedge Trimmer Attachments), but haven't seen news of any upcoming Black Friday sales so far at the usual suspects (Toolnut, Acme Tools, Mowers at Jacks, etc.)  \n\nAnyone know of upcoming Black Friday deals? This isn't a popular item like drill/driver combo kits, so I'm not expecting to see this specific combo on sale, but hoping to find a retailer that has some percentage discount for Makita or $X discount if you spend over $Y.\n\n\n\n\n\n",
+        "score": 3,
+        "num_comments": 3,
+        "created_utc": 1795195857.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1y19glv/any_2026_black_friday_deals_on_outdoor_power/",
+        "permalink": "https://reddit.com/r/Makita/comments/1y19glv/any_2026_black_friday_deals_on_outdoor_power/",
+        "relevance_score": 39.6,
+        "matched_brands": [
+          "makita",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "hedge trimmer",
+          "string trimmer",
+          "drill"
+        ],
+        "matched_keywords": [
+          "outdoor",
+          "brushless",
+          "ah"
+        ],
+        "detected_intents": []
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Makita Couple-Shaft Combo Kit – String Trimmer Attachment Failed After 6 Uses & Zero Support Response XUX02 & EM405MP",
+        "selftext": "I bought a Makita Couple-Shaft Power Head combo kit (includes the power head, extension pole, articulating hedge trimmer, and string trimmer attachment). While the power head and hedge trimmer work well, the string trimmer head failed completely after roughly six light uses—the bump-feed mechanism stopped advancing line altogether.  \nBecause the kit was barely outside the warranty window, I reached out to Makita customer support two weeks ago to see if they would stand behind a nearly unused attachment. I never received a single response—not even an acknowledgment.  \nIf you are considering spending nearly $1,000 on a Makita multi-attachment kit, be aware that the string trimmer head is a weak link and Makita’s customer service will leave you hanging if an attachment fails right after the warranty expires. I ended up throwing the defective head in the trash and replacing it myself rather than wasting more time chasing support. Considering I’m on five other ecosystems, I could stand in t",
+        "score": 0,
+        "num_comments": 16,
+        "created_utc": 1794855712.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1xxxy6i/makita_coupleshaft_combo_kit_string_trimmer/",
+        "permalink": "https://reddit.com/r/Makita/comments/1xxxy6i/makita_coupleshaft_combo_kit_string_trimmer/",
+        "relevance_score": 38.4,
+        "matched_brands": [
+          "makita",
+          "makita",
+          "metabo",
+          "ge"
+        ],
+        "matched_products": [
+          "hedge trimmer",
+          "string trimmer"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "troubleshooting",
+          "maintenance"
+        ]
+      }
+    ],
+    "content_angle": "OPE Reviews, Maintenance & Buying Guides",
+    "example_videos": [
+      "Chainsaw buying guide 2024",
+      "Pressure washer comparison",
+      "Lawn mower maintenance tips"
+    ],
+    "hashtags": [
+      "#chainsaw",
+      "#lawnmower",
+      "#pressurewasher",
+      "#OPE",
+      "#yardwork"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "7L7Juyok1s0",
+        "title": "How to Repair the Leaf Spring on a Makita Power Drill",
+        "channel": "fixtechguides",
+        "description_snippet": "Dale is back to help you troubleshoot a common problem with Makita power drills: the missing leaf spring. The power drill leaf spring causes the drill clutch to click as you change the power...",
+        "relevance_score": 50.91,
+        "scoring_breakdown": {
+          "semantic_score": 16.11,
+          "keyword_score": 30,
+          "intent_score": 4.8,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:makita",
+            "fuzzy_tfidf:head(75.0)",
+            "fuzzy_tfidf:black(80.0)",
+            "fuzzy_tfidf:shop(75.0)",
+            "tfidf:power"
+          ],
+          "intent_matches": [
+            "troubleshooting:3.5999999999999996↔2.4"
+          ]
+        }
+      },
+      {
+        "video_id": "UWaXXYuJZyI",
+        "title": "How to Replace the Cord on a Makita 5277B Circular Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "Learn how to replace the cord on a Makita 5277B circular saw in a few simple steps. Damage to your power cord causes a serious safety risk and should be replaced immediately. This simple repair...",
+        "relevance_score": 49.76,
+        "scoring_breakdown": {
+          "semantic_score": 17.28,
+          "keyword_score": 21,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:makita",
+            "fuzzy_tfidf:shop(75.0)",
+            "tfidf:power",
+            "tfidf:kit",
+            "product:makita"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "ilj1uAnVang",
+        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
+        "relevance_score": 44.09,
+        "scoring_breakdown": {
+          "semantic_score": 21.92,
+          "keyword_score": 10,
+          "intent_score": 2.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:shop",
+            "tfidf:power"
+          ],
+          "intent_matches": [
+            "buying_advice:3.0↔1.0"
+          ]
+        }
+      },
+      {
+        "video_id": "-liWNAFJDsw",
+        "title": "Refrigerator Repair - Replacing the Door Closing Cam Kit (Whirlpool Part # 4318165)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 43.58,
+        "scoring_breakdown": {
+          "semantic_score": 9.12,
+          "keyword_score": 22,
+          "intent_score": 2.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:head(75.0)",
+            "fuzzy_tfidf:shop(75.0)",
+            "tfidf:kit",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "troubleshooting:3.5999999999999996↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "2qBUUT--YpE",
+        "title": "Makita Chop Saw Repair - Replacing the Handle (Makita Part # 271072-4)",
+        "channel": "fixtechguides",
+        "description_snippet": "Do you need a replacement Handle for your Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances. To purchase the...",
+        "relevance_score": 49.02,
+        "scoring_breakdown": {
+          "semantic_score": 23.02,
+          "keyword_score": 24,
+          "intent_score": 2.0,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:makita",
+            "fuzzy_tfidf:head(75.0)",
+            "fuzzy_tfidf:shop(75.0)",
+            "tfidf:power",
+            "tfidf:kit"
+          ],
+          "intent_matches": [
+            "buying_advice:3.0↔1.0"
           ]
         }
       }
