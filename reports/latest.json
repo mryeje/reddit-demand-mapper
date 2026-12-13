@@ -1,96 +1,109 @@
 [
   {
     "theme": "power_tools",
-    "post_count": 111,
-    "avg_engagement": 107.10810810810811,
-    "avg_relevance": 17.866738738738746,
-    "total_comments": 5373,
-    "demand_strength": 212417.65686486496,
+    "post_count": 95,
+    "avg_engagement": 256.30526315789473,
+    "avg_relevance": 18.57621052631578,
+    "total_comments": 5450,
+    "demand_strength": 452312.15010526293,
     "sample_posts": [
       {
+        "subreddit": "Dewalt",
+        "title": "DeWalt clearance at Home Depot and Lowe's, 6 weeks later: the 20V XR 4Ah 2-pack is down to $89.50 at about 360 stores, DWS779 miter saw $199.50, and why I now compare to what tools really sold for instead of the tag's \"was\" price",
+        "selftext": "Follow-up to [the Oct 31 post](https://www.reddit.com/r/Dewalt/comments/1xk1j1o/) and [3 weeks later](https://www.reddit.com/r/Dewalt/comments/1xzz85y/). Ran it again. Every price below comes from store reads taken Dec 9-10, and a store only counts if it showed the item in stock at that price. I've also changed how \"% off\" works. It's now measured against what the item usually sells for (its most common regular price over the last few months), not the \"was\" price on the tag. That's why a few of the old items show a smaller discount than they did before.\r\n\r\nThe biggest change is the 20V MAX XR 4Ah 2-pack. It dropped again, from $116.35 to $89.50, and about 360 Home Depots have it now.\r\n\r\nEach line shows the store(s) with the lowest price. The Home Depot links open at that store.\r\n\r\n**Home Depot: new or cheaper this time**\r\n\r\n- [20V MAX XR 4.0Ah Battery 2-Pack (DCB2104-2)](https://www.homedepot.com/p/331711502?store=0256): **$89.50** (normally $179, 50% off) at **Tampa, FL** (7 in stock)",
+        "score": 55,
+        "num_comments": 15,
+        "created_utc": 1796972440.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1yi580h/dewalt_clearance_at_home_depot_and_lowes_6_weeks/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yi580h/dewalt_clearance_at_home_depot_and_lowes_6_weeks/",
+        "relevance_score": 78.11999999999999,
+        "matched_brands": [
+          "ego",
+          "dewalt",
+          "dewalt",
+          "ge"
+        ],
+        "matched_products": [
+          "hedge trimmer",
+          "string trimmer",
+          "edger",
+          "pressure washer",
+          "miter saw",
+          "router",
+          "washer"
+        ],
+        "matched_keywords": [
+          "cordless",
+          "brushless",
+          "battery",
+          "volt",
+          "ah",
+          "compact"
+        ],
+        "detected_intents": [
+          "comparison",
+          "comparison",
+          "maintenance"
+        ]
+      },
+      {
         "subreddit": "Makita",
-        "title": "The XGT Battery Collection Grows - Should I Add A Tool?",
-        "selftext": "I have been thinking of XGT as solely for OPE and vacuums, with LXT for everything else.  Partly because I have so few XGT batteries versus more LXT batteries than I can use.\n\n“Had”, soon, maybe.  I’ve been keeping my eyes out for used XGT batteries, and now have four 4.0 Ah and one 5.0 Ah.  \n\nMaybe I will soon have enough XGT batteries to consider getting my first XGT construction tool!\n\nWhat should be my first one?\n\nMy track saw is the corded SP6000, I wouldn’t mind a cordless.\n\nMy rotary hammer is the second smallest LXT one with no dust collection.\n\nMaybe Makita will finally bring the XGT tablesaw to the US?\n\nWhat XGT tool will be such an improvement over the LXT version that I should consider it?\n\nAfter finishing this project commercial building, my next project will be a carport, which I’m kind of thinking about building with large timber construction - mortises not Simpson brackets.  But Makita’s chain mortisers are all corded.  Then I’ll convert my finished attic to a master su",
-        "score": 9,
-        "num_comments": 19,
-        "created_utc": 1796005308.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1y8wboq/the_xgt_battery_collection_grows_should_i_add_a/",
-        "permalink": "https://reddit.com/r/Makita/comments/1y8wboq/the_xgt_battery_collection_grows_should_i_add_a/",
-        "relevance_score": 55.84799999999999,
+        "title": "Finally member of both \"Corded\" & \"Cordless\" families",
+        "selftext": "Now I can finally say it: I'm officially into Makita!\n\nGot my HR2670FT corded SDS rotary hammer (with keyless chuck for cylindrical drill bits) this July to work in my garage (cinder blocks on one side, hard concrete on the other two and ceiling) and I was amazed how easy it was to drill 8 and 10 mm into concrete, simply wow!\n\nLast week I was thinking about getting a cordless drill, with or without the hammer function, to replace/complement my cheap hammer drill and ended up with a DHP484 drill, which I love!\n\nA little bit heavier than expected but I think it's a mix of machine and 3Ah battery - no big deal, I'm not a professional and it's for domestic duties only.\n\nFun fact: I got the SDS drill some days after purchasing the family car, like a celebrating gift, and the DHP after my daughter's birth 😎\n\nI nicely call her Maki, misspelling her name from Cami/Kami/Maki 😂",
+        "score": 41,
+        "num_comments": 7,
+        "created_utc": 1796726915.0,
+        "url": "https://www.reddit.com/gallery/1yfuhbm",
+        "permalink": "https://reddit.com/r/Makita/comments/1yfuhbm/finally_member_of_both_corded_cordless_families/",
+        "relevance_score": 56.16,
         "matched_brands": [
           "makita",
           "makita",
           "ge"
         ],
         "matched_products": [
-          "rotary hammer",
-          "vacuum"
+          "drill",
+          "hammer drill",
+          "rotary hammer"
         ],
         "matched_keywords": [
           "cordless",
           "battery",
-          "ah",
-          "construction"
+          "ah"
         ],
         "detected_intents": [
-          "buying_intent",
-          "comparison"
+          "buying_intent"
         ]
       },
       {
         "subreddit": "Dewalt",
-        "title": "New 2027 Dewalt Tool Leaks from a FB Post......",
-        "selftext": "The FB algorithm gave me something good today. Someone posted some 2027 New Tools. The short reels include the already posted right angle impact wrench; but it also included a new LED light, a new DCF602N2 Cordless Screw Driver, a new 20v cooling fan, and I think maybe a  new XR Rotary Tool. \n\nThey posted a lot of videos over the new cordless blower, but the interesting but was the tough case insert that held all the attachments. I was wondering how they expected people to not loose all those attachments.\n\nI might be wrong, but a 20v DCF602 cordless screw driver will be the last too from the 12v line to be ported to the 20v line.\n\nI am really keeping my fingers crossed for a Dewalt 20v version of the Craftsman 20v stapler  \n\n\nKUNG Dewalt\n\n[https://www.facebook.com/reel/1206739262018617](https://www.facebook.com/reel/1206739262018617)\n\n[DCL072](https://preview.redd.it/uh7os1qbdv4i1.png?width=1646&format=png&auto=webp&s=656af939c649ec3f98253e72ab04f364a96e3dff)\n\n[DCF602N](https://preview",
-        "score": 67,
-        "num_comments": 93,
-        "created_utc": 1796097316.0,
-        "url": "https://www.reddit.com/r/Dewalt/comments/1y9t4ip/new_2027_dewalt_tool_leaks_from_a_fb_post/",
-        "permalink": "https://reddit.com/r/Dewalt/comments/1y9t4ip/new_2027_dewalt_tool_leaks_from_a_fb_post/",
-        "relevance_score": 50.4,
+        "title": "Hilti vs Dewalt",
+        "selftext": "I’ve been a huge Hilti fan for most of my life. Since moving to my new home however I have gone all in on a set of Dewalt cordless - DCD1007 combo drill, DCS525 plunge saw, DCS359 Multi tool, DCS334 jigsaw, DCW604 router, and a bunch of batteries 5ah, 5ah power stack, 8ah, and one flexvolt 9ah for future purchase of a grinder. I haven’t had much time to really use them yet but on initial try they seem to be incredible value for what they offer, certainly infinitely better than overpriced Hilti. Hilti make amazing stuff but ridiculously expensive. What is your general experience of Dewalt tools (the XR or flagship ones)? Do they last? Do they perform? I will always take very good care of them and would love them to last ",
+        "score": 9,
+        "num_comments": 19,
+        "created_utc": 1797057041.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "relevance_score": 49.31999999999999,
         "matched_brands": [
-          "craftsman",
           "dewalt",
           "dewalt",
-          "craftsman",
-          "ge",
-          "lg"
-        ],
-        "matched_products": [
-          "rotary hammer",
-          "rotary tool"
-        ],
-        "matched_keywords": [
-          "cordless"
-        ],
-        "detected_intents": [
-          "learning_intent"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "Charles H Day Tool Store",
-        "selftext": "Dropped off my gen 1 Makita brad nailer for repair at Charles H Day Tools here in Portland Ore.\n\nWhat an awesome Makita display.  Check it out!  Way more Makita than any other brand.\n\nAnd really pretty good prices.\n\nI only had fifteen minutes before they closed, and spent most of it chatting with the Makita reps who were setting up for an after-hours event with a large contractor.  The luxury bus with the contractor people arrived as I left.\n\nI managed to only spend $50 on some Stabila tapes.  Restrained myself, I’m proud.\n\nI’m coming back here soon!\n\nThe reps didn’t bring any tools, they said the store had more Makita that they did, the best Makita selection in the state.  They didn’t know when the *Maktrak drawer boxes* were coming.  This summer, Makita engineers were here researching for the *cordless coil siding nailer* \\- whether in development or already developed, the engineers wouldn’t say.  There is a *cable stapler* coming, so maybe Makita isn’t totally ignoring the electrici",
-        "score": 106,
-        "num_comments": 31,
-        "created_utc": 1796361526.0,
-        "url": "https://www.reddit.com/gallery/1ycfyip",
-        "permalink": "https://reddit.com/r/Makita/comments/1ycfyip/charles_h_day_tool_store/",
-        "relevance_score": 49.92,
-        "matched_brands": [
-          "makita",
-          "makita",
-          "metabo",
           "ge"
         ],
         "matched_products": [
-          "brad nailer"
+          "drill",
+          "jigsaw",
+          "router"
         ],
         "matched_keywords": [
           "cordless",
-          "contractor"
+          "volt",
+          "ah"
         ],
         "detected_intents": [
-          "troubleshooting",
+          "buying_intent",
+          "comparison",
+          "comparison",
           "maintenance"
         ]
       }
@@ -110,755 +123,66 @@
     ],
     "matched_videos": [
       {
-        "video_id": "HqVEdc7xCRM",
-        "title": "Tool Tear Down: Cordless Batteries | What's Inside and How to Replace Them | eReplacementParts.com",
+        "video_id": "vZwollxOtdU",
+        "title": "How to Replace the Gear Case Assembly on a Milwaukee Cordless Hammer Drill Model 2602-20",
         "channel": "fixtechguides",
-        "description_snippet": "When it comes to power tools, lots of folks like to go old-school and stick with their plug-in, corded tools. However, more and more people these days find themselves turning to another option:...",
-        "relevance_score": 49.82,
+        "description_snippet": "Get a replacement gear case assembly for your Milwaukee hammer drill here: http://www.ereplacementparts.com/milwaukee-hammer-drill-parts-c-131_14946.html\n\nThis tutorial will show you how to...",
+        "relevance_score": 54.95,
         "scoring_breakdown": {
-          "semantic_score": 18.82,
-          "keyword_score": 29,
-          "intent_score": 2.0,
-          "content_boost": 1.0,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:batteries",
-            "tfidf:tool",
-            "fuzzy_tfidf:xgt batteries(76.92307692307692)",
-            "fuzzy_tfidf:store(80.0)",
-            "fuzzy_tfidf:reps(75.0)"
-          ],
-          "intent_matches": [
-            "buying_advice:5.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "V5EblqpxfXw",
-        "title": "Tool Tear Down: Jig Saw Comparison | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "When it comes time to replace or repair your jigsaw, it's handy to know what newer models might be offering that your old one did not. Also, if you're looking to pick up a new to you jigsaw,...",
-        "relevance_score": 48.92,
-        "scoring_breakdown": {
-          "semantic_score": 15.12,
+          "semantic_score": 10.47,
           "keyword_score": 30,
-          "intent_score": 3.8,
-          "content_boost": 1.0,
-          "content_type": "repair"
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:new",
-            "tfidf:tool",
-            "fuzzy_tfidf:store(80.0)",
-            "fuzzy_tfidf:reps(75.0)"
+            "tfidf:drill",
+            "tfidf:hammer",
+            "tfidf:cordless",
+            "fuzzy_tfidf:store(80.0)"
           ],
           "intent_matches": [
-            "buying_advice:5.0↔1.0",
-            "comparison:0.9↔0.9"
+            "comparison:2.7↔0.9"
           ]
         }
       },
       {
-        "video_id": "ilj1uAnVang",
-        "title": "Top 5 Power Tools Every DIYer Needs | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're just getting started in tackling home renovations or DIY projects, you may be curious as to what tools you'll need to complete these jobs. You don't, in fact, need an entire workshop...",
-        "relevance_score": 34.64,
-        "scoring_breakdown": {
-          "semantic_score": 19.64,
-          "keyword_score": 13,
-          "intent_score": 2.0,
-          "content_boost": 1.0,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tool",
-            "fuzzy_tfidf:maybe(80.0)",
-            "tfidf:tools"
-          ],
-          "intent_matches": [
-            "buying_advice:5.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "v5bgEvFV_4U",
-        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
-        "relevance_score": 33.3,
-        "scoring_breakdown": {
-          "semantic_score": 15.3,
-          "keyword_score": 16,
-          "intent_score": 2.0,
-          "content_boost": 1.0,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:tool",
-            "fuzzy_tfidf:maybe(80.0)",
-            "fuzzy_tfidf:reps(75.0)",
-            "tfidf:tools"
-          ],
-          "intent_matches": [
-            "buying_advice:5.0↔1.0"
-          ]
-        }
-      },
-      {
-        "video_id": "4RohBFVSLB4",
-        "title": "Makita Miter Saw Repair - Replacing the Cord Guard (Makita Part # 682505-8)",
+        "video_id": "6YKI9gcRIhc",
+        "title": "How to Replace the Brushes on a DeWalt DW718 Miter Saw--A Quick Fix (Part # 381028-08)",
         "channel": "fixtechguides",
-        "description_snippet": "Do you need a replacement Cord Guard for your Miter Saw? eReplacementParts.com has thousands of replacement parts for a variety of Power Tools, Outdoor Power Equipment, and Appliances. To purchase...",
-        "relevance_score": 44.79,
+        "description_snippet": "Replacing the brushes on your DeWalt DW718 miter saw can help improve the saw's performance. Mark is here to guide you through the brush-replacing steps in this video. \n\nGet replacement brushes...",
+        "relevance_score": 54.92,
         "scoring_breakdown": {
-          "semantic_score": 16.99,
+          "semantic_score": 16.44,
           "keyword_score": 24,
-          "intent_score": 3.8,
-          "content_boost": 1.0,
-          "content_type": "repair"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:makita",
-            "tfidf:tool",
-            "fuzzy_tfidf:reps(75.0)",
-            "tfidf:tools",
-            "product:makita"
-          ],
-          "intent_matches": [
-            "buying_advice:5.0↔1.0",
-            "comparison:0.9↔1.8"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "buying_advice",
-    "post_count": 59,
-    "avg_engagement": 58.42372881355932,
-    "avg_relevance": 26.86840677966102,
-    "total_comments": 2775,
-    "demand_strength": 92615.39816949153,
-    "sample_posts": [
-      {
-        "subreddit": "Chainsaw",
-        "title": "What Is The Best Electric Chainsaw in 2027?",
-        "selftext": "Now I'm currently searching for the **best electric chainsaw in 2027** that is powerful, safe to use, and handles everyday cutting tasks like trimming branches, cutting firewood, and light yard work. I want something with a long battery life, easy start mechanism, and that operates smoothly without too much noise or maintenance.\n\nI've come across several options during my research, but I'd love to hear about your personal experiences and recommendations. Some options I've been considering include:\n\n* **DEWALT 20V MAX XR Chainsaw**\n* **Greenworks 40V Cordless Chainsaw**\n* **BLACK+DECKER 40V MAX Cordless Chainsaw**\n* **Oregon CS1500 Self-Sharpening Chainsaw**\n* **Makita XCU03PT1 Cordless Chain Saw**\n* **EGO Power+ CS1604 Chainsaw**\n* **Ryobi ONE+ HP 18V Brushless Chainsaw**\n\nIf you have any personal favorites or additional insights on these **best electric chainsaws in 2027** or others that might be better for cutting performance, battery efficiency, and everyday yard reliability, please",
-        "score": 0,
-        "num_comments": 8,
-        "created_utc": 1796529460.0,
-        "url": "https://www.reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "relevance_score": 74.16,
-        "matched_brands": [
-          "ego",
-          "greenworks",
-          "ryobi",
-          "dewalt",
-          "makita",
-          "dewalt",
-          "makita",
-          "ryobi"
-        ],
-        "matched_products": [
-          "chainsaw"
-        ],
-        "matched_keywords": [
-          "yard work",
-          "cordless",
-          "brushless",
-          "battery",
-          "reliability"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "comparison",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Replacing a 4-year-old Samsung washer – what's actually reliable these days? (Canada)",
-        "selftext": "We bought our house two years ago, and it came with a Samsung WA50R5200AW top-load washer (5.8 cu. ft.) and matching dryer. I've confirmed with Samsung that the washer was originally purchased in 2022 and is no longer under warranty.\n\n\n\nThe washer has been an absolute nightmare. It constantly becomes unbalanced, even with relatively small loads, bangs violently during spin cycles, repeatedly adds water, resets the timer and leaves everything soaking wet. Most recently, the lid remained locked for over 24 hours. I've recalibrated it four times without improvement.\n\nI suspect the suspension rods are failing. Samsung referred me to a repair company that charges $88 for the service call, $88/hour for labour (one-hour minimum), plus genuine Samsung parts and tax.\n\nI'm potentially looking at $400–$700 CAD or more to repair a four-year-old washer. At that price, I'd rather put the money towards something new with a warranty.\n\nThe dryer is still working fine, so I don't need to replace it just",
-        "score": 4,
-        "num_comments": 41,
-        "created_utc": 1796231991.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "relevance_score": 61.308,
-        "matched_brands": [
-          "ge",
-          "samsung"
-        ],
-        "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "capacity",
-          "reliability"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "comparison",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "BuyItForLife",
-        "title": "I dread buying a new washer and dryer!",
-        "selftext": "Our current washer and dryer set is at the end of its life, which is good. I hate it. It came with our house that we bought 3 years ago. The washer leaks and has an odor that we cannot get rid of. Our dryer has terrible temperature control and has ruined some clothes and blankets, so we need to run it on low and hope the laundry dries at some point. A few weeks ago our washer was literally trying to walk out the door. I don't know how it happened because it hadn't even done a spin cycle yet, but it had moved away from the wall and was turning itself. Hilarious. But also weird. I have been wanting a new set for almost 2 years now, but....\n\nI absolutely hate the thought of dropping $1,500+ on a new set that isn't built to last. We are not the type to pay for an extended warranty on anything, but I feel like people always have problems with washers and dryers now.\n\nI have been looking at recommendations, and I see LG being recommended over and over. But that's what we have now. And I hate",
-        "score": 36,
-        "num_comments": 104,
-        "created_utc": 1796227563.0,
-        "url": "https://www.reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "permalink": "https://reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "relevance_score": 57.599999999999994,
-        "matched_brands": [
-          "ge",
-          "samsung",
-          "lg",
-          "maytag",
-          "electrolux"
-        ],
-        "matched_products": [
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "learning_intent",
-          "learning_intent",
-          "maintenance",
-          "maintenance"
-        ]
-      }
-    ],
-    "content_angle": "Product Buying Guides & Recommendations",
-    "example_videos": [
-      "What to look for when buying...",
-      "Best value tools under $200",
-      "Professional vs homeowner grade"
-    ],
-    "hashtags": [
-      "#buyingguide",
-      "#recommendations",
-      "#bestvalue",
-      "#professional"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "YkFqrESU39g",
-        "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 66.23,
-        "scoring_breakdown": {
-          "semantic_score": 20.34,
-          "keyword_score": 25,
-          "intent_score": 5.6,
+          "intent_score": 1.8,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:hate(75.0)",
+            "tfidf:dewalt",
+            "fuzzy_tfidf:store(80.0)",
             "tfidf:ve",
-            "fuzzy_tfidf:years(80.0)",
-            "fuzzy_tfidf:best(75.0)"
-          ],
-          "intent_matches": [
-            "buying_advice:8.0↔1.0",
-            "comparison:1.8↔1.8"
-          ]
-        }
-      },
-      {
-        "video_id": "trixDyyuemg",
-        "title": "Ultimate Guide to Choosing the Right Washer",
-        "channel": "partselect",
-        "description_snippet": "If you're looking for a new washer, you might be wondering \"how to I find out what is the best washer?\". Well, there are a number of factors you should consider, from washer capacity, to load...",
-        "relevance_score": 60.36,
-        "scoring_breakdown": {
-          "semantic_score": 19.43,
-          "keyword_score": 21,
-          "intent_score": 6.0,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "tfidf:new",
-            "tfidf:best",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "buying_advice:8.0↔3.0"
-          ]
-        }
-      },
-      {
-        "video_id": "7u28aG7NfLk",
-        "title": "Chainsaw Troubleshooting: How to Properly Clean Your Chainsaw | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "Maintaining yours chainsaw can be a little extra work, but can have HUGE rewards. A clean chainsaw is an efficient chainsaw, and in this video, we'll show you how to properly clean yours, so...",
-        "relevance_score": 58.42,
-        "scoring_breakdown": {
-          "semantic_score": 19.74,
-          "keyword_score": 22,
-          "intent_score": 3.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:hate(75.0)",
-            "tfidf:ve",
-            "fuzzy_tfidf:best(75.0)",
+            "tfidf:saw",
             "product:saw"
           ],
           "intent_matches": [
-            "maintenance:1.6↔2.4000000000000004"
+            "comparison:2.7↔0.9"
           ]
         }
       },
       {
-        "video_id": "h0LW6pBr0Yk",
-        "title": "Gas Powered Chainsaw or Battery Powered Chainsaw? Which One Is Better? | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We're back with another video in our Gas vs. Battery Power Equipment Series! This time, we're taking a look at Gas-Powered Chainsaws vs. Electric or Battery-Powered Chainsaws!\n\nIn this video...",
-        "relevance_score": 53.22,
-        "scoring_breakdown": {
-          "semantic_score": 25.78,
-          "keyword_score": 17,
-          "intent_score": 5.6,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:hate(75.0)",
-            "fuzzy_tfidf:best(75.0)",
-            "product:saw",
-            "product:chainsaw"
-          ],
-          "intent_matches": [
-            "buying_advice:8.0↔1.0",
-            "comparison:1.8↔2.7"
-          ]
-        }
-      },
-      {
-        "video_id": "MPGIHx_xy_M",
-        "title": "Is This The Best Dishwasher of 2025?? This Dishwasher is the Best Bang for Your Buck!",
+        "video_id": "cOGiC-LwPow",
+        "title": "PartSelect Celebrates 10 Million Views!",
         "channel": "partselect",
-        "description_snippet": "What's the Best Dishwasher to Buy in 2025? We've scoured through hundreds of reviews from four of the top dishwasher retailers, and the Bosch 500 Series Dishwasher is the best bang for your...",
-        "relevance_score": 58.03,
+        "description_snippet": "We're celebrating our ten millionth video view, here on YouTube! Thank you, PartSelect customers and viewers, ten million times over!\n\nGet model-specific repair help from PartSelect.com. Learn...",
+        "relevance_score": 42.71,
         "scoring_breakdown": {
-          "semantic_score": 18.76,
-          "keyword_score": 24,
-          "intent_score": 10.0,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "tfidf:ve",
-            "fuzzy_tfidf:washer dryer(75.0)",
-            "tfidf:best"
-          ],
-          "intent_matches": [
-            "buying_advice:8.0↔5.0"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "how_to_guides",
-    "post_count": 51,
-    "avg_engagement": 67.33333333333333,
-    "avg_relevance": 21.08470588235294,
-    "total_comments": 1879,
-    "demand_strength": 72404.87999999998,
-    "sample_posts": [
-      {
-        "subreddit": "BuyItForLife",
-        "title": "I dread buying a new washer and dryer!",
-        "selftext": "Our current washer and dryer set is at the end of its life, which is good. I hate it. It came with our house that we bought 3 years ago. The washer leaks and has an odor that we cannot get rid of. Our dryer has terrible temperature control and has ruined some clothes and blankets, so we need to run it on low and hope the laundry dries at some point. A few weeks ago our washer was literally trying to walk out the door. I don't know how it happened because it hadn't even done a spin cycle yet, but it had moved away from the wall and was turning itself. Hilarious. But also weird. I have been wanting a new set for almost 2 years now, but....\n\nI absolutely hate the thought of dropping $1,500+ on a new set that isn't built to last. We are not the type to pay for an extended warranty on anything, but I feel like people always have problems with washers and dryers now.\n\nI have been looking at recommendations, and I see LG being recommended over and over. But that's what we have now. And I hate",
-        "score": 36,
-        "num_comments": 104,
-        "created_utc": 1796227563.0,
-        "url": "https://www.reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "permalink": "https://reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "relevance_score": 57.599999999999994,
-        "matched_brands": [
-          "ge",
-          "samsung",
-          "lg",
-          "maytag",
-          "electrolux"
-        ],
-        "matched_products": [
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "top load"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "learning_intent",
-          "learning_intent",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Dewalt",
-        "title": "New 2027 Dewalt Tool Leaks from a FB Post......",
-        "selftext": "The FB algorithm gave me something good today. Someone posted some 2027 New Tools. The short reels include the already posted right angle impact wrench; but it also included a new LED light, a new DCF602N2 Cordless Screw Driver, a new 20v cooling fan, and I think maybe a  new XR Rotary Tool. \n\nThey posted a lot of videos over the new cordless blower, but the interesting but was the tough case insert that held all the attachments. I was wondering how they expected people to not loose all those attachments.\n\nI might be wrong, but a 20v DCF602 cordless screw driver will be the last too from the 12v line to be ported to the 20v line.\n\nI am really keeping my fingers crossed for a Dewalt 20v version of the Craftsman 20v stapler  \n\n\nKUNG Dewalt\n\n[https://www.facebook.com/reel/1206739262018617](https://www.facebook.com/reel/1206739262018617)\n\n[DCL072](https://preview.redd.it/uh7os1qbdv4i1.png?width=1646&format=png&auto=webp&s=656af939c649ec3f98253e72ab04f364a96e3dff)\n\n[DCF602N](https://preview",
-        "score": 67,
-        "num_comments": 93,
-        "created_utc": 1796097316.0,
-        "url": "https://www.reddit.com/r/Dewalt/comments/1y9t4ip/new_2027_dewalt_tool_leaks_from_a_fb_post/",
-        "permalink": "https://reddit.com/r/Dewalt/comments/1y9t4ip/new_2027_dewalt_tool_leaks_from_a_fb_post/",
-        "relevance_score": 50.4,
-        "matched_brands": [
-          "craftsman",
-          "dewalt",
-          "dewalt",
-          "craftsman",
-          "ge",
-          "lg"
-        ],
-        "matched_products": [
-          "rotary hammer",
-          "rotary tool"
-        ],
-        "matched_keywords": [
-          "cordless"
-        ],
-        "detected_intents": [
-          "learning_intent"
-        ]
-      },
-      {
-        "subreddit": "Chainsaw",
-        "title": "New to me marketplace deal",
-        "selftext": "Picked up a lightly used ms290 farm boss the other day. The seller has no idea if it ran or when it last ran. Gave $200 bucks for it, poured gas in it and it fired right up.\n\nThe longer story is I was looking for a 2 stage snowblower for a buddy cause he was on the hunt for one. Found a listing for a 24\" craftsman 2 stage snowblower that looked barely used for $125 listed as running condition unknown. Sent my buddy the listing and he went out to go get it. The lady selling it said her husband had died years ago and she just needed to get rid of all his old lawn type stuff and go electric cause she couldn't use any of his stuff anyway and that she had more he could look at while he was there. She had some string trimmers and tiller and stuff but she also had an 025 and an ms290 chainsaws. He called me asked if I wanted anything so I said offer $300 for the saws and she took it. My buddy wanted the 025 so he ended up with that and the snowblower for $225 and I got the ms290 for $200. Eve",
-        "score": 8,
-        "num_comments": 6,
-        "created_utc": 1796489264.0,
-        "url": "https://i.redd.it/y6js3q8xsr5i1.jpeg",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1ydm9e5/new_to_me_marketplace_deal/",
-        "relevance_score": 41.4,
-        "matched_brands": [
-          "craftsman",
-          "craftsman",
-          "ge"
-        ],
-        "matched_products": [
-          "chainsaw",
-          "string trimmer",
-          "tiller"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "learning_intent"
-        ]
-      }
-    ],
-    "content_angle": "How To Guides Content",
-    "example_videos": [
-      "Custom content needed"
-    ],
-    "hashtags": [
-      "#how_to_guides"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "NY6M2PvoBuY",
-        "title": "Dryer Repair - Replacing the Thrust Washer (Whirlpool Part# 233520)",
-        "channel": "partselect",
-        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 66.75,
-        "scoring_breakdown": {
-          "semantic_score": 19.75,
-          "keyword_score": 27,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "tfidf:dryer",
-            "fuzzy_tfidf:hate(75.0)",
-            "brand:model"
-          ],
-          "intent_matches": [
-            "troubleshooting:1.2↔1.2",
-            "how_to_guide:1.1↔3.3000000000000003"
-          ]
-        }
-      },
-      {
-        "video_id": "pJW2otpKhXk",
-        "title": "Washer Not Working? This is How to Reset Your Whirlpool Washer!",
-        "channel": "partselect",
-        "description_snippet": "Sometimes, when your Washer isn't working properly, all it needs is a proper reset! But how do you reset your washer? Well, it's a pretty simple process, and depending on your model, there...",
-        "relevance_score": 61.74,
-        "scoring_breakdown": {
-          "semantic_score": 18.89,
-          "keyword_score": 24,
-          "intent_score": 4.6,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "tfidf:set",
-            "brand:model",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "troubleshooting:1.2↔1.2",
-            "how_to_guide:1.1↔1.1"
-          ]
-        }
-      },
-      {
-        "video_id": "pJ79elPz2zM",
-        "title": "WASHER REPAIR: Lid Switch Schematics | FIX.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Your schematic is the best way to determine which type of lid switch or lid lock you have in your Washer, regardless of whether it's a top-load or front-load model. In this video we'll show...",
-        "relevance_score": 51.01,
-        "scoring_breakdown": {
-          "semantic_score": 14.97,
-          "keyword_score": 25,
-          "intent_score": 6.4,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "fuzzy_tfidf:washer dryer(85.71428571428572)",
-            "brand:model"
-          ],
-          "intent_matches": [
-            "buying_advice:3.0↔2.0",
-            "troubleshooting:1.2↔1.2"
-          ]
-        }
-      },
-      {
-        "video_id": "q2c2uUlP13s",
-        "title": "How to Fix a Pressure Washer (Part 2 of 2)",
-        "channel": "fixtechguides",
-        "description_snippet": "After diagnosing the pressure washer pump and replacing its unloader valve, Mark demonstrates how to reassemble and lubricate the pump with step by step instructions.\n\nGet replacement parts...",
-        "relevance_score": 46.24,
-        "scoring_breakdown": {
-          "semantic_score": 18.17,
-          "keyword_score": 11,
-          "intent_score": 6.3999999999999995,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "troubleshooting:1.2↔1.2",
-            "how_to_guide:1.1↔3.3000000000000003",
-            "comparison:0.9↔0.9"
-          ]
-        }
-      },
-      {
-        "video_id": "trixDyyuemg",
-        "title": "Ultimate Guide to Choosing the Right Washer",
-        "channel": "partselect",
-        "description_snippet": "If you're looking for a new washer, you might be wondering \"how to I find out what is the best washer?\". Well, there are a number of factors you should consider, from washer capacity, to load...",
-        "relevance_score": 59.73,
-        "scoring_breakdown": {
-          "semantic_score": 21.74,
-          "keyword_score": 16,
-          "intent_score": 8.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:new",
-            "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "product:washer"
-          ],
-          "intent_matches": [
-            "buying_advice:3.0↔3.0",
-            "how_to_guide:1.1↔2.2"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "theme": "repair_help",
-    "post_count": 59,
-    "avg_engagement": 47.6271186440678,
-    "avg_relevance": 22.94657627118644,
-    "total_comments": 2410,
-    "demand_strength": 64479.8793220339,
-    "sample_posts": [
-      {
-        "subreddit": "appliances",
-        "title": "Replacing a 4-year-old Samsung washer – what's actually reliable these days? (Canada)",
-        "selftext": "We bought our house two years ago, and it came with a Samsung WA50R5200AW top-load washer (5.8 cu. ft.) and matching dryer. I've confirmed with Samsung that the washer was originally purchased in 2022 and is no longer under warranty.\n\n\n\nThe washer has been an absolute nightmare. It constantly becomes unbalanced, even with relatively small loads, bangs violently during spin cycles, repeatedly adds water, resets the timer and leaves everything soaking wet. Most recently, the lid remained locked for over 24 hours. I've recalibrated it four times without improvement.\n\nI suspect the suspension rods are failing. Samsung referred me to a repair company that charges $88 for the service call, $88/hour for labour (one-hour minimum), plus genuine Samsung parts and tax.\n\nI'm potentially looking at $400–$700 CAD or more to repair a four-year-old washer. At that price, I'd rather put the money towards something new with a warranty.\n\nThe dryer is still working fine, so I don't need to replace it just",
-        "score": 4,
-        "num_comments": 41,
-        "created_utc": 1796231991.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "relevance_score": 61.308,
-        "matched_brands": [
-          "ge",
-          "samsung"
-        ],
-        "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
-        ],
-        "matched_keywords": [
-          "capacity",
-          "reliability"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "buying_intent",
-          "troubleshooting",
-          "comparison",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Makita",
-        "title": "Charles H Day Tool Store",
-        "selftext": "Dropped off my gen 1 Makita brad nailer for repair at Charles H Day Tools here in Portland Ore.\n\nWhat an awesome Makita display.  Check it out!  Way more Makita than any other brand.\n\nAnd really pretty good prices.\n\nI only had fifteen minutes before they closed, and spent most of it chatting with the Makita reps who were setting up for an after-hours event with a large contractor.  The luxury bus with the contractor people arrived as I left.\n\nI managed to only spend $50 on some Stabila tapes.  Restrained myself, I’m proud.\n\nI’m coming back here soon!\n\nThe reps didn’t bring any tools, they said the store had more Makita that they did, the best Makita selection in the state.  They didn’t know when the *Maktrak drawer boxes* were coming.  This summer, Makita engineers were here researching for the *cordless coil siding nailer* \\- whether in development or already developed, the engineers wouldn’t say.  There is a *cable stapler* coming, so maybe Makita isn’t totally ignoring the electrici",
-        "score": 106,
-        "num_comments": 31,
-        "created_utc": 1796361526.0,
-        "url": "https://www.reddit.com/gallery/1ycfyip",
-        "permalink": "https://reddit.com/r/Makita/comments/1ycfyip/charles_h_day_tool_store/",
-        "relevance_score": 49.92,
-        "matched_brands": [
-          "makita",
-          "makita",
-          "metabo",
-          "ge"
-        ],
-        "matched_products": [
-          "brad nailer"
-        ],
-        "matched_keywords": [
-          "cordless",
-          "contractor"
-        ],
-        "detected_intents": [
-          "troubleshooting",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Time to replace 20 year old Whirlpool dishwasher?",
-        "selftext": "Just looked up our Whirlpool dishwasher and it was made in 2006! We’ve had to fix a few clogs, but never any actual repairs in the 6 years we’ve lived in the house. It’s starting to make some loud noises and the cleaning quality is down a bit in the last few months. My parents have offered to gift us a new dishwasher in the price range of the Bosch 800, but the Miele G5008 also seems to have great reviews and more longevity for not too much higher of a price. I know folks say it can be hard to get service for Miele, but the local appliance store we would buy from services them and there are a few others in the area that do as well. Should we run our Whirlpool into the ground or proactively replace?",
-        "score": 9,
-        "num_comments": 19,
-        "created_utc": 1795976046.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1y8lbur/time_to_replace_20_year_old_whirlpool_dishwasher/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1y8lbur/time_to_replace_20_year_old_whirlpool_dishwasher/",
-        "relevance_score": 49.8,
-        "matched_brands": [
-          "bosch",
-          "whirlpool",
-          "ge",
-          "bosch",
-          "miele"
-        ],
-        "matched_products": [
-          "washer",
-          "dishwasher"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "maintenance",
-          "maintenance"
-        ]
-      }
-    ],
-    "content_angle": "Troubleshooting & Repair Tutorials",
-    "example_videos": [
-      "Common tool problems and fixes",
-      "Appliance troubleshooting guide",
-      "When to repair vs replace"
-    ],
-    "hashtags": [
-      "#repair",
-      "#troubleshooting",
-      "#DIYrepair",
-      "#maintenance"
-    ],
-    "matched_videos": [
-      {
-        "video_id": "hpX_qWYBeME",
-        "title": "Dryer Troubleshooting: How to Disassemble a Front Control Samsung Dryer | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "We've already showed you how to disassemble two Whirlpool Dryer models, and this week, we're going to take you through a Front-Control Samsung Dryer disassembly! We'll show you how to gain...",
-        "relevance_score": 67.35,
-        "scoring_breakdown": {
-          "semantic_score": 21.81,
-          "keyword_score": 30,
+          "semantic_score": 10.85,
+          "keyword_score": 22,
           "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
@@ -866,10 +190,10 @@
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:samsung",
-            "tfidf:whirlpool",
+            "fuzzy_tfidf:home(75.0)",
+            "fuzzy_tfidf:store(80.0)",
             "tfidf:ve",
-            "fuzzy_tfidf:year old(75.0)"
+            "brand:model"
           ],
           "intent_matches": []
         }
@@ -879,103 +203,48 @@
         "title": "Washer Not Working? This is How to Reset Your Whirlpool Washer!",
         "channel": "partselect",
         "description_snippet": "Sometimes, when your Washer isn't working properly, all it needs is a proper reset! But how do you reset your washer? Well, it's a pretty simple process, and depending on your model, there...",
-        "relevance_score": 67.04,
+        "relevance_score": 37.1,
         "scoring_breakdown": {
-          "semantic_score": 19.17,
-          "keyword_score": 30,
-          "intent_score": 2.4,
+          "semantic_score": 8.54,
+          "keyword_score": 20,
+          "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:washer",
-            "tfidf:whirlpool",
-            "fuzzy_tfidf:dishwasher(75.0)",
-            "fuzzy_tfidf:price(80.0)"
-          ],
-          "intent_matches": [
-            "troubleshooting:1.2↔1.2"
-          ]
-        }
-      },
-      {
-        "video_id": "pJ79elPz2zM",
-        "title": "WASHER REPAIR: Lid Switch Schematics | FIX.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Your schematic is the best way to determine which type of lid switch or lid lock you have in your Washer, regardless of whether it's a top-load or front-load model. In this video we'll show...",
-        "relevance_score": 58.38,
-        "scoring_breakdown": {
-          "semantic_score": 16.68,
-          "keyword_score": 30,
-          "intent_score": 6.4,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "fuzzy_tfidf:dishwasher(75.0)",
-            "tfidf:ve",
-            "fuzzy_tfidf:year(75.0)"
-          ],
-          "intent_matches": [
-            "buying_advice:6.0↔2.0",
-            "troubleshooting:1.2↔1.2"
-          ]
-        }
-      },
-      {
-        "video_id": "q2c2uUlP13s",
-        "title": "How to Fix a Pressure Washer (Part 2 of 2)",
-        "channel": "fixtechguides",
-        "description_snippet": "After diagnosing the pressure washer pump and replacing its unloader valve, Mark demonstrates how to reassemble and lubricate the pump with step by step instructions.\n\nGet replacement parts...",
-        "relevance_score": 54.12,
-        "scoring_breakdown": {
-          "semantic_score": 18.23,
-          "keyword_score": 21,
-          "intent_score": 2.4,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:washer",
-            "tfidf:ve",
-            "tfidf:replace",
+            "fuzzy_tfidf:price(80.0)",
+            "fuzzy_tfidf:home(75.0)",
             "fuzzy_tfidf:store(80.0)",
-            "product:washer"
+            "brand:model"
           ],
-          "intent_matches": [
-            "troubleshooting:1.2↔1.2"
-          ]
+          "intent_matches": []
         }
       },
       {
-        "video_id": "NY6M2PvoBuY",
-        "title": "Dryer Repair - Replacing the Thrust Washer (Whirlpool Part# 233520)",
-        "channel": "partselect",
-        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 66.57,
+        "video_id": "_gup7mlP5ag",
+        "title": "How to Replace the Cord on a DeWALT DW718 Miter Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement cord for your DeWALT DW718 miter saw here: http://www.ereplacementparts.com/power-cord-gauge-2wire-p-66327.html\n\nThis tutorial will show you how to remove and install the...",
+        "relevance_score": 53.17,
         "scoring_breakdown": {
-          "semantic_score": 18.81,
-          "keyword_score": 30,
-          "intent_score": 2.4,
+          "semantic_score": 15.1,
+          "keyword_score": 24,
+          "intent_score": 1.8,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:model",
-            "tfidf:washer",
-            "tfidf:whirlpool",
-            "fuzzy_tfidf:replace(85.71428571428572)",
-            "fuzzy_tfidf:year(75.0)"
+            "tfidf:dewalt",
+            "fuzzy_tfidf:store(80.0)",
+            "tfidf:ve",
+            "tfidf:saw",
+            "product:saw"
           ],
           "intent_matches": [
-            "troubleshooting:1.2↔1.2"
+            "comparison:2.7↔0.9"
           ]
         }
       }
@@ -983,60 +252,79 @@
   },
   {
     "theme": "major_appliances",
-    "post_count": 76,
-    "avg_engagement": 27.68421052631579,
-    "avg_relevance": 19.04352631578947,
-    "total_comments": 2861,
-    "demand_strength": 40067.579368421044,
+    "post_count": 93,
+    "avg_engagement": 98.96774193548387,
+    "avg_relevance": 17.9033634408602,
+    "total_comments": 3845,
+    "demand_strength": 164782.5571096773,
     "sample_posts": [
       {
+        "subreddit": "appliancerepair",
+        "title": "Should I NOT get this LG  LDCS24223S",
+        "selftext": "I have a Frigidaire refrigerator that is 24 year old & it has been great for us. It has not caused any issue. But it is getting older. Long story short I found a preowned LDCS24223S LG stainless steel bottom freezer/top refrigerator built in 2016 that a seller on FB market place has for sale. Our kids have bought a washer/dryer from them & a stove & they have been very good to them.|  \nThey had a issue with the washer they got from them 6 months after they bought it ( a used one) and they came out free of charge & fixed it. They seem to have a good reputation.   \nThey are offering to me the LG LDCS24223S for $375.00 Installed & he told me he did replace the compressor last week & tested it and it works great. I am not sure IF I want to get it?  I am Leary of the compressor & door seal issues? The seller said he will give me a 30 day warranty. I do k ow my kids like him because he is courteous and seems to be honest. Anyway, any thoughts? Every day when I see my Frigidaire I am amazed t",
+        "score": 2,
+        "num_comments": 6,
+        "created_utc": 1796957788.0,
+        "url": "https://www.reddit.com/r/appliancerepair/comments/1yi0x3y/should_i_not_get_this_lg_ldcs24223s/",
+        "permalink": "https://reddit.com/r/appliancerepair/comments/1yi0x3y/should_i_not_get_this_lg_ldcs24223s/",
+        "relevance_score": 43.199999999999996,
+        "matched_brands": [
+          "ge",
+          "lg",
+          "frigidaire"
+        ],
+        "matched_products": [
+          "washer",
+          "dryer",
+          "refrigerator",
+          "freezer"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "troubleshooting",
+          "troubleshooting"
+        ]
+      },
+      {
         "subreddit": "appliances",
-        "title": "Replacing a 4-year-old Samsung washer – what's actually reliable these days? (Canada)",
-        "selftext": "We bought our house two years ago, and it came with a Samsung WA50R5200AW top-load washer (5.8 cu. ft.) and matching dryer. I've confirmed with Samsung that the washer was originally purchased in 2022 and is no longer under warranty.\n\n\n\nThe washer has been an absolute nightmare. It constantly becomes unbalanced, even with relatively small loads, bangs violently during spin cycles, repeatedly adds water, resets the timer and leaves everything soaking wet. Most recently, the lid remained locked for over 24 hours. I've recalibrated it four times without improvement.\n\nI suspect the suspension rods are failing. Samsung referred me to a repair company that charges $88 for the service call, $88/hour for labour (one-hour minimum), plus genuine Samsung parts and tax.\n\nI'm potentially looking at $400–$700 CAD or more to repair a four-year-old washer. At that price, I'd rather put the money towards something new with a warranty.\n\nThe dryer is still working fine, so I don't need to replace it just",
-        "score": 4,
-        "num_comments": 41,
-        "created_utc": 1796231991.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "relevance_score": 61.308,
+        "title": "Refrigerator advice",
+        "selftext": "Hey everyone looking for some advice. I'm a new homeowner bought a samsung fridge about 5 years ago and its no longer working. Had a tech come look at it, there is a leak and its not worth fixing. Obviously Samsung is not a reliable brand in this space. Looking for educated opinions on the most reliable brands and brands to avoid at all cost as replacing a 1k$ fridge every 5 years doesn't sound fun. Looking for 28-30in top freezer refrigerators without any extras just need cold groceries. Thanks in advance for your advice/expertise. ",
+        "score": 10,
+        "num_comments": 46,
+        "created_utc": 1796753649.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "relevance_score": 35.4,
         "matched_brands": [
           "ge",
           "samsung"
         ],
         "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
+          "refrigerator",
+          "fridge",
+          "freezer"
         ],
-        "matched_keywords": [
-          "capacity",
-          "reliability"
-        ],
+        "matched_keywords": [],
         "detected_intents": [
           "buying_intent",
-          "buying_intent",
           "troubleshooting",
-          "comparison",
-          "maintenance",
-          "maintenance"
+          "learning_intent"
         ]
       },
       {
-        "subreddit": "BuyItForLife",
-        "title": "I dread buying a new washer and dryer!",
-        "selftext": "Our current washer and dryer set is at the end of its life, which is good. I hate it. It came with our house that we bought 3 years ago. The washer leaks and has an odor that we cannot get rid of. Our dryer has terrible temperature control and has ruined some clothes and blankets, so we need to run it on low and hope the laundry dries at some point. A few weeks ago our washer was literally trying to walk out the door. I don't know how it happened because it hadn't even done a spin cycle yet, but it had moved away from the wall and was turning itself. Hilarious. But also weird. I have been wanting a new set for almost 2 years now, but....\n\nI absolutely hate the thought of dropping $1,500+ on a new set that isn't built to last. We are not the type to pay for an extended warranty on anything, but I feel like people always have problems with washers and dryers now.\n\nI have been looking at recommendations, and I see LG being recommended over and over. But that's what we have now. And I hate",
-        "score": 36,
-        "num_comments": 104,
-        "created_utc": 1796227563.0,
-        "url": "https://www.reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "permalink": "https://reddit.com/r/BuyItForLife/comments/1yb2igv/i_dread_buying_a_new_washer_and_dryer/",
-        "relevance_score": 57.599999999999994,
+        "subreddit": "appliances",
+        "title": "Heavily leaning toward buying the LG ColdWash Agitator Medium, Model #WT7005CW",
+        "selftext": "I've done lots of research reading what Consumer Reports suggests, as well as the threads here. \n\n  \nI kinda need a top load washer because my washer and dryer location is in a hallway and leaving the door open for the tub to dry out is hella inconvenient. My sister lives in the condo next door (mirrored floor plan) and she never leaves hers open so it's all moldy. \n\n  \nWhat I like about the LG WT7005 is that it has a stainless steel tub, and is a \"stupid\" washer, yet has an estimated time remaining feature. It's also an agitator, not impeller. I've read a lot of comments here that impellers aren't as good at getting clothes clean. \n\n  \nSpeed Queen is just way out of my budget. Plus, it's only me in the household.",
+        "score": 4,
+        "num_comments": 14,
+        "created_utc": 1796836688.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1ygveb2/heavily_leaning_toward_buying_the_lg_coldwash/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1ygveb2/heavily_leaning_toward_buying_the_lg_coldwash/",
+        "relevance_score": 35.4,
         "matched_brands": [
           "ge",
-          "samsung",
           "lg",
-          "maytag",
-          "electrolux"
+          "speed queen"
         ],
         "matched_products": [
           "washer",
@@ -1047,39 +335,6 @@
         ],
         "detected_intents": [
           "buying_intent",
-          "buying_intent",
-          "learning_intent",
-          "learning_intent",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Time to replace 20 year old Whirlpool dishwasher?",
-        "selftext": "Just looked up our Whirlpool dishwasher and it was made in 2006! We’ve had to fix a few clogs, but never any actual repairs in the 6 years we’ve lived in the house. It’s starting to make some loud noises and the cleaning quality is down a bit in the last few months. My parents have offered to gift us a new dishwasher in the price range of the Bosch 800, but the Miele G5008 also seems to have great reviews and more longevity for not too much higher of a price. I know folks say it can be hard to get service for Miele, but the local appliance store we would buy from services them and there are a few others in the area that do as well. Should we run our Whirlpool into the ground or proactively replace?",
-        "score": 9,
-        "num_comments": 19,
-        "created_utc": 1795976046.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1y8lbur/time_to_replace_20_year_old_whirlpool_dishwasher/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1y8lbur/time_to_replace_20_year_old_whirlpool_dishwasher/",
-        "relevance_score": 49.8,
-        "matched_brands": [
-          "bosch",
-          "whirlpool",
-          "ge",
-          "bosch",
-          "miele"
-        ],
-        "matched_products": [
-          "washer",
-          "dishwasher"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "maintenance",
           "maintenance"
         ]
       }
@@ -1098,14 +353,14 @@
     ],
     "matched_videos": [
       {
-        "video_id": "pJW2otpKhXk",
-        "title": "Washer Not Working? This is How to Reset Your Whirlpool Washer!",
+        "video_id": "OKcCClMK4Tw",
+        "title": "Refrigerator Repair  - Replacing the Freezer Door Shelf End Cap (Frigidaire Part# 215473602)",
         "channel": "partselect",
-        "description_snippet": "Sometimes, when your Washer isn't working properly, all it needs is a proper reset! But how do you reset your washer? Well, it's a pretty simple process, and depending on your model, there...",
-        "relevance_score": 67.6,
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 62.7,
         "scoring_breakdown": {
-          "semantic_score": 19.6,
-          "keyword_score": 30,
+          "semantic_score": 21.83,
+          "keyword_score": 24,
           "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
@@ -1113,38 +368,40 @@
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:washer",
-            "tfidf:whirlpool",
-            "fuzzy_tfidf:dishwasher(75.0)",
-            "tfidf:set"
+            "tfidf:door",
+            "fuzzy_tfidf:lg model(75.0)",
+            "tfidf:refrigerator",
+            "brand:model"
           ],
           "intent_matches": [
-            "troubleshooting:1.2↔1.2"
+            "troubleshooting:2.4↔1.2"
           ]
         }
       },
       {
-        "video_id": "hpX_qWYBeME",
-        "title": "Dryer Troubleshooting: How to Disassemble a Front Control Samsung Dryer | PartSelect.com",
+        "video_id": "rh7QR9v2MDg",
+        "title": "Refrigerator Repair - Replacing the Door Shelf Bin (Frigidaire Part# 240363701)",
         "channel": "partselect",
-        "description_snippet": "We've already showed you how to disassemble two Whirlpool Dryer models, and this week, we're going to take you through a Front-Control Samsung Dryer disassembly! We'll show you how to gain...",
-        "relevance_score": 67.6,
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 61.92,
         "scoring_breakdown": {
-          "semantic_score": 22.0,
-          "keyword_score": 30,
-          "intent_score": 0,
+          "semantic_score": 21.23,
+          "keyword_score": 24,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:samsung",
-            "tfidf:whirlpool",
-            "tfidf:dryer",
-            "tfidf:ve"
+            "tfidf:door",
+            "fuzzy_tfidf:lg model(75.0)",
+            "tfidf:refrigerator",
+            "brand:model"
           ],
-          "intent_matches": []
+          "intent_matches": [
+            "troubleshooting:2.4↔1.2"
+          ]
         }
       },
       {
@@ -1152,10 +409,10 @@
         "title": "WASHER REPAIR: Lid Switch Schematics | FIX.com",
         "channel": "fixtechguides",
         "description_snippet": "Your schematic is the best way to determine which type of lid switch or lid lock you have in your Washer, regardless of whether it's a top-load or front-load model. In this video we'll show...",
-        "relevance_score": 58.61,
+        "relevance_score": 46.63,
         "scoring_breakdown": {
-          "semantic_score": 16.88,
-          "keyword_score": 30,
+          "semantic_score": 10.99,
+          "keyword_score": 25,
           "intent_score": 6.4,
           "content_boost": 1.1,
           "content_type": "comparison"
@@ -1164,52 +421,52 @@
           "keyword_matches": [
             "tfidf:model",
             "tfidf:washer",
-            "fuzzy_tfidf:dishwasher(75.0)",
-            "fuzzy_tfidf:hate(75.0)",
-            "tfidf:ve"
+            "fuzzy_tfidf:door(75.0)",
+            "fuzzy_tfidf:lg model(75.0)",
+            "brand:model"
           ],
           "intent_matches": [
-            "buying_advice:6.0↔2.0",
-            "troubleshooting:1.2↔1.2"
+            "buying_advice:8.0↔2.0",
+            "troubleshooting:2.4↔1.2"
           ]
         }
       },
       {
-        "video_id": "q2c2uUlP13s",
-        "title": "How to Fix a Pressure Washer (Part 2 of 2)",
+        "video_id": "3IV5fSTD_T0",
+        "title": "DISHWASHER REPAIR: How to Diagnose the Door Strike or Door Hook on Your Trimmer | FIX.com",
         "channel": "fixtechguides",
-        "description_snippet": "After diagnosing the pressure washer pump and replacing its unloader valve, Mark demonstrates how to reassemble and lubricate the pump with step by step instructions.\n\nGet replacement parts...",
-        "relevance_score": 55.61,
+        "description_snippet": "The Dishwasher's Door Strike or Door Hook (depending on which your model of dishwasher you have), allows the door to remain shut once it's been closed. Without it, obviously the door won't...",
+        "relevance_score": 42.41,
         "scoring_breakdown": {
-          "semantic_score": 17.57,
-          "keyword_score": 21,
-          "intent_score": 4.2,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
+          "semantic_score": 8.01,
+          "keyword_score": 30,
+          "intent_score": 4.4,
+          "content_boost": 1.0,
+          "content_type": "repair"
         },
         "match_evidence": {
           "keyword_matches": [
+            "tfidf:model",
             "tfidf:washer",
-            "fuzzy_tfidf:hate(75.0)",
-            "tfidf:ve",
-            "tfidf:replace",
-            "product:washer"
+            "fuzzy_tfidf:open(75.0)",
+            "tfidf:door",
+            "fuzzy_tfidf:lg model(75.0)"
           ],
           "intent_matches": [
-            "troubleshooting:1.2↔1.2",
-            "comparison:0.9↔0.9"
+            "buying_advice:8.0↔1.0",
+            "troubleshooting:2.4↔1.2"
           ]
         }
       },
       {
-        "video_id": "NY6M2PvoBuY",
-        "title": "Dryer Repair - Replacing the Thrust Washer (Whirlpool Part# 233520)",
+        "video_id": "jivKTK44sAo",
+        "title": "Refrigerator Repair - Replacing the Fridge Door Shelf End Cap (Frigidaire Part# 215267701)",
         "channel": "partselect",
         "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
-        "relevance_score": 66.66,
+        "relevance_score": 61.72,
         "scoring_breakdown": {
-          "semantic_score": 18.88,
-          "keyword_score": 30,
+          "semantic_score": 21.07,
+          "keyword_score": 24,
           "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
@@ -1217,13 +474,13 @@
         "match_evidence": {
           "keyword_matches": [
             "tfidf:model",
-            "tfidf:washer",
-            "tfidf:whirlpool",
-            "tfidf:dryer",
-            "fuzzy_tfidf:hate(75.0)"
+            "tfidf:door",
+            "fuzzy_tfidf:lg model(75.0)",
+            "tfidf:refrigerator",
+            "brand:model"
           ],
           "intent_matches": [
-            "troubleshooting:1.2↔1.2"
+            "troubleshooting:2.4↔1.2"
           ]
         }
       }
@@ -1231,108 +488,105 @@
   },
   {
     "theme": "product_comparisons",
-    "post_count": 27,
-    "avg_engagement": 51.18518518518518,
-    "avg_relevance": 27.099111111111114,
-    "total_comments": 969,
-    "demand_strength": 37450.97155555556,
+    "post_count": 44,
+    "avg_engagement": 172.97727272727272,
+    "avg_relevance": 21.09338181818182,
+    "total_comments": 4239,
+    "demand_strength": 160541.72901818182,
     "sample_posts": [
       {
-        "subreddit": "Chainsaw",
-        "title": "What Is The Best Electric Chainsaw in 2027?",
-        "selftext": "Now I'm currently searching for the **best electric chainsaw in 2027** that is powerful, safe to use, and handles everyday cutting tasks like trimming branches, cutting firewood, and light yard work. I want something with a long battery life, easy start mechanism, and that operates smoothly without too much noise or maintenance.\n\nI've come across several options during my research, but I'd love to hear about your personal experiences and recommendations. Some options I've been considering include:\n\n* **DEWALT 20V MAX XR Chainsaw**\n* **Greenworks 40V Cordless Chainsaw**\n* **BLACK+DECKER 40V MAX Cordless Chainsaw**\n* **Oregon CS1500 Self-Sharpening Chainsaw**\n* **Makita XCU03PT1 Cordless Chain Saw**\n* **EGO Power+ CS1604 Chainsaw**\n* **Ryobi ONE+ HP 18V Brushless Chainsaw**\n\nIf you have any personal favorites or additional insights on these **best electric chainsaws in 2027** or others that might be better for cutting performance, battery efficiency, and everyday yard reliability, please",
-        "score": 0,
-        "num_comments": 8,
-        "created_utc": 1796529460.0,
-        "url": "https://www.reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "relevance_score": 74.16,
+        "subreddit": "Dewalt",
+        "title": "DeWalt clearance at Home Depot and Lowe's, 6 weeks later: the 20V XR 4Ah 2-pack is down to $89.50 at about 360 stores, DWS779 miter saw $199.50, and why I now compare to what tools really sold for instead of the tag's \"was\" price",
+        "selftext": "Follow-up to [the Oct 31 post](https://www.reddit.com/r/Dewalt/comments/1xk1j1o/) and [3 weeks later](https://www.reddit.com/r/Dewalt/comments/1xzz85y/). Ran it again. Every price below comes from store reads taken Dec 9-10, and a store only counts if it showed the item in stock at that price. I've also changed how \"% off\" works. It's now measured against what the item usually sells for (its most common regular price over the last few months), not the \"was\" price on the tag. That's why a few of the old items show a smaller discount than they did before.\r\n\r\nThe biggest change is the 20V MAX XR 4Ah 2-pack. It dropped again, from $116.35 to $89.50, and about 360 Home Depots have it now.\r\n\r\nEach line shows the store(s) with the lowest price. The Home Depot links open at that store.\r\n\r\n**Home Depot: new or cheaper this time**\r\n\r\n- [20V MAX XR 4.0Ah Battery 2-Pack (DCB2104-2)](https://www.homedepot.com/p/331711502?store=0256): **$89.50** (normally $179, 50% off) at **Tampa, FL** (7 in stock)",
+        "score": 55,
+        "num_comments": 15,
+        "created_utc": 1796972440.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1yi580h/dewalt_clearance_at_home_depot_and_lowes_6_weeks/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yi580h/dewalt_clearance_at_home_depot_and_lowes_6_weeks/",
+        "relevance_score": 78.11999999999999,
         "matched_brands": [
           "ego",
-          "greenworks",
-          "ryobi",
           "dewalt",
-          "makita",
           "dewalt",
-          "makita",
-          "ryobi"
+          "ge"
         ],
         "matched_products": [
-          "chainsaw"
+          "hedge trimmer",
+          "string trimmer",
+          "edger",
+          "pressure washer",
+          "miter saw",
+          "router",
+          "washer"
         ],
         "matched_keywords": [
-          "yard work",
           "cordless",
           "brushless",
           "battery",
-          "reliability"
+          "volt",
+          "ah",
+          "compact"
         ],
         "detected_intents": [
-          "buying_intent",
           "comparison",
-          "maintenance",
+          "comparison",
           "maintenance"
         ]
       },
       {
-        "subreddit": "appliances",
-        "title": "Replacing a 4-year-old Samsung washer – what's actually reliable these days? (Canada)",
-        "selftext": "We bought our house two years ago, and it came with a Samsung WA50R5200AW top-load washer (5.8 cu. ft.) and matching dryer. I've confirmed with Samsung that the washer was originally purchased in 2022 and is no longer under warranty.\n\n\n\nThe washer has been an absolute nightmare. It constantly becomes unbalanced, even with relatively small loads, bangs violently during spin cycles, repeatedly adds water, resets the timer and leaves everything soaking wet. Most recently, the lid remained locked for over 24 hours. I've recalibrated it four times without improvement.\n\nI suspect the suspension rods are failing. Samsung referred me to a repair company that charges $88 for the service call, $88/hour for labour (one-hour minimum), plus genuine Samsung parts and tax.\n\nI'm potentially looking at $400–$700 CAD or more to repair a four-year-old washer. At that price, I'd rather put the money towards something new with a warranty.\n\nThe dryer is still working fine, so I don't need to replace it just",
-        "score": 4,
-        "num_comments": 41,
-        "created_utc": 1796231991.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1yb4jis/replacing_a_4yearold_samsung_washer_whats/",
-        "relevance_score": 61.308,
+        "subreddit": "Dewalt",
+        "title": "Hilti vs Dewalt",
+        "selftext": "I’ve been a huge Hilti fan for most of my life. Since moving to my new home however I have gone all in on a set of Dewalt cordless - DCD1007 combo drill, DCS525 plunge saw, DCS359 Multi tool, DCS334 jigsaw, DCW604 router, and a bunch of batteries 5ah, 5ah power stack, 8ah, and one flexvolt 9ah for future purchase of a grinder. I haven’t had much time to really use them yet but on initial try they seem to be incredible value for what they offer, certainly infinitely better than overpriced Hilti. Hilti make amazing stuff but ridiculously expensive. What is your general experience of Dewalt tools (the XR or flagship ones)? Do they last? Do they perform? I will always take very good care of them and would love them to last ",
+        "score": 9,
+        "num_comments": 19,
+        "created_utc": 1797057041.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "relevance_score": 49.31999999999999,
         "matched_brands": [
-          "ge",
-          "samsung"
+          "dewalt",
+          "dewalt",
+          "ge"
         ],
         "matched_products": [
-          "washing machine",
-          "washer",
-          "dryer"
+          "drill",
+          "jigsaw",
+          "router"
         ],
         "matched_keywords": [
-          "capacity",
-          "reliability"
+          "cordless",
+          "volt",
+          "ah"
         ],
         "detected_intents": [
           "buying_intent",
-          "buying_intent",
-          "troubleshooting",
           "comparison",
-          "maintenance",
+          "comparison",
           "maintenance"
         ]
       },
       {
         "subreddit": "Makita",
-        "title": "The XGT Battery Collection Grows - Should I Add A Tool?",
-        "selftext": "I have been thinking of XGT as solely for OPE and vacuums, with LXT for everything else.  Partly because I have so few XGT batteries versus more LXT batteries than I can use.\n\n“Had”, soon, maybe.  I’ve been keeping my eyes out for used XGT batteries, and now have four 4.0 Ah and one 5.0 Ah.  \n\nMaybe I will soon have enough XGT batteries to consider getting my first XGT construction tool!\n\nWhat should be my first one?\n\nMy track saw is the corded SP6000, I wouldn’t mind a cordless.\n\nMy rotary hammer is the second smallest LXT one with no dust collection.\n\nMaybe Makita will finally bring the XGT tablesaw to the US?\n\nWhat XGT tool will be such an improvement over the LXT version that I should consider it?\n\nAfter finishing this project commercial building, my next project will be a carport, which I’m kind of thinking about building with large timber construction - mortises not Simpson brackets.  But Makita’s chain mortisers are all corded.  Then I’ll convert my finished attic to a master su",
-        "score": 9,
-        "num_comments": 19,
-        "created_utc": 1796005308.0,
-        "url": "https://www.reddit.com/r/Makita/comments/1y8wboq/the_xgt_battery_collection_grows_should_i_add_a/",
-        "permalink": "https://reddit.com/r/Makita/comments/1y8wboq/the_xgt_battery_collection_grows_should_i_add_a/",
-        "relevance_score": 55.84799999999999,
+        "title": "Makita vs. Ryobi for nailers (18ga | 16ga)",
+        "selftext": "Love Makita and basically all our tools are LXT or XGT. Not a pro (DIY-er). \n\n**I recall there use to be a general consensus that the LXT nailers (18ga brad and 15/16ga finish) were meh at best and not as good as Ryobi’s air strike.** \n\n**How are the Makita nailers now? Looking to possibly add a 15 or 16ga (still undecided) nailer. (would love to hear any advice how to choose between the two. would be for basic DIY home use, not setting doors and installing base/crown every day).** ",
+        "score": 6,
+        "num_comments": 25,
+        "created_utc": 1796600084.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1yeo1jw/makita_vs_ryobi_for_nailers_18ga_16ga/",
+        "permalink": "https://reddit.com/r/Makita/comments/1yeo1jw/makita_vs_ryobi_for_nailers_18ga_16ga/",
+        "relevance_score": 36.96,
         "matched_brands": [
+          "ryobi",
           "makita",
           "makita",
+          "ryobi",
           "ge"
         ],
-        "matched_products": [
-          "rotary hammer",
-          "vacuum"
-        ],
-        "matched_keywords": [
-          "cordless",
-          "battery",
-          "ah",
-          "construction"
-        ],
+        "matched_products": [],
+        "matched_keywords": [],
         "detected_intents": [
-          "buying_intent",
+          "learning_intent",
+          "learning_intent",
           "comparison"
         ]
       }
@@ -1346,57 +600,321 @@
     ],
     "matched_videos": [
       {
-        "video_id": "h0LW6pBr0Yk",
-        "title": "Gas Powered Chainsaw or Battery Powered Chainsaw? Which One Is Better? | eReplacementParts.com",
+        "video_id": "wBDLOndKnIg",
+        "title": "How to Replace the Guard on a DeWALT DW708 Miter Saw",
         "channel": "fixtechguides",
-        "description_snippet": "We're back with another video in our Gas vs. Battery Power Equipment Series! This time, we're taking a look at Gas-Powered Chainsaws vs. Electric or Battery-Powered Chainsaws!\n\nIn this video...",
-        "relevance_score": 58.72,
+        "description_snippet": "Give your DeWALT DW708 Miter Saw a simple upgrade by replacing your old guard with DeWALT's latest guard kit. \n\nUseful tools include a (torque) screwdriver, a small socket and needle nose pliers....",
+        "relevance_score": 54.17,
         "scoring_breakdown": {
-          "semantic_score": 25.78,
-          "keyword_score": 22,
-          "intent_score": 5.6,
-          "content_boost": 1.1,
-          "content_type": "comparison"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:chainsaw",
-            "tfidf:electric",
-            "fuzzy_tfidf:best electric(76.92307692307692)",
-            "fuzzy_tfidf:best(75.0)",
-            "product:saw"
-          ],
-          "intent_matches": [
-            "buying_advice:9.0↔1.0",
-            "comparison:1.8↔2.7"
-          ]
-        }
-      },
-      {
-        "video_id": "YkFqrESU39g",
-        "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 58.43,
-        "scoring_breakdown": {
-          "semantic_score": 20.34,
-          "keyword_score": 19,
-          "intent_score": 5.6,
+          "semantic_score": 15.47,
+          "keyword_score": 24,
+          "intent_score": 2.2,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "tfidf:ve",
-            "fuzzy_tfidf:best(75.0)",
-            "product:saw",
-            "product:chainsaw"
+            "tfidf:dewalt",
+            "tfidf:use",
+            "fuzzy_tfidf:store(80.0)",
+            "tfidf:tools",
+            "product:saw"
           ],
           "intent_matches": [
-            "buying_advice:9.0↔1.0",
-            "comparison:1.8↔1.8"
+            "how_to_guide:1.1↔1.1"
           ]
+        }
+      },
+      {
+        "video_id": "3yLGXVWLi7k",
+        "title": "How to Replace the Switch on a DeWALT DCD950 Cordless Drill",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch for your DeWALT DCD950 cordless drill here: http://www.ereplacementparts.com/switchvsr-p-225205.html\n\nFor other power tool parts, visit: http://www.ereplacementparts.com/po...",
+        "relevance_score": 50.11,
+        "scoring_breakdown": {
+          "semantic_score": 12.55,
+          "keyword_score": 22,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:dewalt",
+            "tfidf:vs",
+            "fuzzy_tfidf:store(80.0)",
+            "fuzzy_tfidf:tools(80.0)",
+            "product:drill"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔1.1",
+            "comparison:3.6↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "cOGiC-LwPow",
+        "title": "PartSelect Celebrates 10 Million Views!",
+        "channel": "partselect",
+        "description_snippet": "We're celebrating our ten millionth video view, here on YouTube! Thank you, PartSelect customers and viewers, ten million times over!\n\nGet model-specific repair help from PartSelect.com. Learn...",
+        "relevance_score": 42.97,
+        "scoring_breakdown": {
+          "semantic_score": 10.85,
+          "keyword_score": 20,
+          "intent_score": 2.2,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:love(75.0)",
+            "fuzzy_tfidf:home(75.0)",
+            "fuzzy_tfidf:store(80.0)",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔1.1"
+          ]
+        }
+      },
+      {
+        "video_id": "AVBYkedhaZA",
+        "title": "Refrigerator & IceMaker Repair - Replacing the Double Outlet Water Valve (GE Part# WR57X10032)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 41.32,
+        "scoring_breakdown": {
+          "semantic_score": 7.58,
+          "keyword_score": 22,
+          "intent_score": 2.2,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:use",
+            "fuzzy_tfidf:love(75.0)",
+            "fuzzy_tfidf:price(80.0)",
+            "brand:model"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔3.3000000000000003"
+          ]
+        }
+      },
+      {
+        "video_id": "6YKI9gcRIhc",
+        "title": "How to Replace the Brushes on a DeWalt DW718 Miter Saw--A Quick Fix (Part # 381028-08)",
+        "channel": "fixtechguides",
+        "description_snippet": "Replacing the brushes on your DeWalt DW718 miter saw can help improve the saw's performance. Mark is here to guide you through the brush-replacing steps in this video. \n\nGet replacement brushes...",
+        "relevance_score": 48.68,
+        "scoring_breakdown": {
+          "semantic_score": 16.44,
+          "keyword_score": 17,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:dewalt",
+            "fuzzy_tfidf:love(75.0)",
+            "fuzzy_tfidf:store(80.0)",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔3.3000000000000003",
+            "comparison:3.6↔0.9"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "theme": "buying_advice",
+    "post_count": 39,
+    "avg_engagement": 155.7948717948718,
+    "avg_relevance": 23.78287179487179,
+    "total_comments": 2113,
+    "demand_strength": 144504.72902564102,
+    "sample_posts": [
+      {
+        "subreddit": "Makita",
+        "title": "Finally member of both \"Corded\" & \"Cordless\" families",
+        "selftext": "Now I can finally say it: I'm officially into Makita!\n\nGot my HR2670FT corded SDS rotary hammer (with keyless chuck for cylindrical drill bits) this July to work in my garage (cinder blocks on one side, hard concrete on the other two and ceiling) and I was amazed how easy it was to drill 8 and 10 mm into concrete, simply wow!\n\nLast week I was thinking about getting a cordless drill, with or without the hammer function, to replace/complement my cheap hammer drill and ended up with a DHP484 drill, which I love!\n\nA little bit heavier than expected but I think it's a mix of machine and 3Ah battery - no big deal, I'm not a professional and it's for domestic duties only.\n\nFun fact: I got the SDS drill some days after purchasing the family car, like a celebrating gift, and the DHP after my daughter's birth 😎\n\nI nicely call her Maki, misspelling her name from Cami/Kami/Maki 😂",
+        "score": 41,
+        "num_comments": 7,
+        "created_utc": 1796726915.0,
+        "url": "https://www.reddit.com/gallery/1yfuhbm",
+        "permalink": "https://reddit.com/r/Makita/comments/1yfuhbm/finally_member_of_both_corded_cordless_families/",
+        "relevance_score": 56.16,
+        "matched_brands": [
+          "makita",
+          "makita",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "hammer drill",
+          "rotary hammer"
+        ],
+        "matched_keywords": [
+          "cordless",
+          "battery",
+          "ah"
+        ],
+        "detected_intents": [
+          "buying_intent"
+        ]
+      },
+      {
+        "subreddit": "Dewalt",
+        "title": "Hilti vs Dewalt",
+        "selftext": "I’ve been a huge Hilti fan for most of my life. Since moving to my new home however I have gone all in on a set of Dewalt cordless - DCD1007 combo drill, DCS525 plunge saw, DCS359 Multi tool, DCS334 jigsaw, DCW604 router, and a bunch of batteries 5ah, 5ah power stack, 8ah, and one flexvolt 9ah for future purchase of a grinder. I haven’t had much time to really use them yet but on initial try they seem to be incredible value for what they offer, certainly infinitely better than overpriced Hilti. Hilti make amazing stuff but ridiculously expensive. What is your general experience of Dewalt tools (the XR or flagship ones)? Do they last? Do they perform? I will always take very good care of them and would love them to last ",
+        "score": 9,
+        "num_comments": 19,
+        "created_utc": 1797057041.0,
+        "url": "https://www.reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yixajs/hilti_vs_dewalt/",
+        "relevance_score": 49.31999999999999,
+        "matched_brands": [
+          "dewalt",
+          "dewalt",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "jigsaw",
+          "router"
+        ],
+        "matched_keywords": [
+          "cordless",
+          "volt",
+          "ah"
+        ],
+        "detected_intents": [
+          "buying_intent",
+          "comparison",
+          "comparison",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Dewalt",
+        "title": "Replacing the ON/OFF Switch on a DeWalt DW705 Compound Miter Saw",
+        "selftext": "I needed to replace the ON/OFF switch on my DeWalt DW705 Compound Miter Saw. Over the years, it would occasionally get stuck in the ON position. I was able to open the handle assembly, clean things up, and get the saw operating again. Eventually, it got to the point where I could no longer get the old switch to work.\n\nMy intention was simply to replace the ON/OFF switch, but the original switch is no longer available. DeWalt created replacement kit **5140112-17**, which replaces the entire handle assembly with a redesigned switch. The kit costs around $75. That's kind of expensive when all you really need is a replacement switch! These kits are readily available online.\n\nMy speculation is that the original switch was problematic enough that DeWalt decided to redesign the switch and handle assembly rather than simply provide a replacement switch.\n\nA picture shows the original handle and switch. Notice the cord clamp and the mounting area for the cord protector.\n\nThe next picture shows t",
+        "score": 8,
+        "num_comments": 0,
+        "created_utc": 1796741279.0,
+        "url": "https://www.reddit.com/gallery/1yfz1xl",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yfz1xl/replacing_the_onoff_switch_on_a_dewalt_dw705/",
+        "relevance_score": 43.199999999999996,
+        "matched_brands": [
+          "dewalt",
+          "dewalt",
+          "ge"
+        ],
+        "matched_products": [
+          "miter saw",
+          "dremel",
+          "rotary tool"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "maintenance"
+        ]
+      }
+    ],
+    "content_angle": "Product Buying Guides & Recommendations",
+    "example_videos": [
+      "What to look for when buying...",
+      "Best value tools under $200",
+      "Professional vs homeowner grade"
+    ],
+    "hashtags": [
+      "#buyingguide",
+      "#recommendations",
+      "#bestvalue",
+      "#professional"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "3yLGXVWLi7k",
+        "title": "How to Replace the Switch on a DeWALT DCD950 Cordless Drill",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch for your DeWALT DCD950 cordless drill here: http://www.ereplacementparts.com/switchvsr-p-225205.html\n\nFor other power tool parts, visit: http://www.ereplacementparts.com/po...",
+        "relevance_score": 66.58,
+        "scoring_breakdown": {
+          "semantic_score": 19.41,
+          "keyword_score": 30,
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:drill",
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "tfidf:cordless",
+            "tfidf:replace"
+          ],
+          "intent_matches": [
+            "comparison:4.5↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "RptCqxiA5FQ",
+        "title": "How to Replace the Handle Assembly on a DeWALT DCD950 Cordless Drill",
+        "channel": "fixtechguides",
+        "description_snippet": "Learn how quick and easy it is to replace the handle assembly on a DeWALT DCD950 cordless drill. This repair will apply to most other cordless drills as well. Helpful items include needle-nose...",
+        "relevance_score": 65.63,
+        "scoring_breakdown": {
+          "semantic_score": 20.48,
+          "keyword_score": 30,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:drill",
+            "tfidf:dewalt",
+            "tfidf:cordless",
+            "tfidf:handle",
+            "tfidf:replace"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "KYafjwm8ijk",
+        "title": "Dryer Repair - Replacing the Multi Rib Belt (Whirlpool Part# 40111201)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 27.53,
+        "scoring_breakdown": {
+          "semantic_score": 7.18,
+          "keyword_score": 14,
+          "intent_score": 0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:replace(85.71428571428572)",
+            "brand:model",
+            "entity:model"
+          ],
+          "intent_matches": []
         }
       },
       {
@@ -1404,20 +922,17 @@
         "title": "Chainsaw Troubleshooting: How to Properly Clean Your Chainsaw | PartSelect.com",
         "channel": "partselect",
         "description_snippet": "Maintaining yours chainsaw can be a little extra work, but can have HUGE rewards. A clean chainsaw is an efficient chainsaw, and in this video, we'll show you how to properly clean yours, so...",
-        "relevance_score": 58.42,
+        "relevance_score": 27.39,
         "scoring_breakdown": {
-          "semantic_score": 19.74,
-          "keyword_score": 22,
+          "semantic_score": 9.87,
+          "keyword_score": 8,
           "intent_score": 3.2,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "tfidf:ve",
-            "fuzzy_tfidf:electric(75.0)",
-            "fuzzy_tfidf:best(75.0)",
+            "tfidf:saw",
             "product:saw"
           ],
           "intent_matches": [
@@ -1426,15 +941,191 @@
         }
       },
       {
+        "video_id": "vZwollxOtdU",
+        "title": "How to Replace the Gear Case Assembly on a Milwaukee Cordless Hammer Drill Model 2602-20",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement gear case assembly for your Milwaukee hammer drill here: http://www.ereplacementparts.com/milwaukee-hammer-drill-parts-c-131_14946.html\n\nThis tutorial will show you how to...",
+        "relevance_score": 63.63,
+        "scoring_breakdown": {
+          "semantic_score": 17.15,
+          "keyword_score": 30,
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:drill",
+            "tfidf:hammer",
+            "tfidf:cordless",
+            "tfidf:replace"
+          ],
+          "intent_matches": [
+            "comparison:4.5↔0.9"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "theme": "how_to_guides",
+    "post_count": 54,
+    "avg_engagement": 97.77777777777777,
+    "avg_relevance": 19.83260740740741,
+    "total_comments": 3389,
+    "demand_strength": 104716.16711111112,
+    "sample_posts": [
+      {
+        "subreddit": "Dewalt",
+        "title": "Replacing the ON/OFF Switch on a DeWalt DW705 Compound Miter Saw",
+        "selftext": "I needed to replace the ON/OFF switch on my DeWalt DW705 Compound Miter Saw. Over the years, it would occasionally get stuck in the ON position. I was able to open the handle assembly, clean things up, and get the saw operating again. Eventually, it got to the point where I could no longer get the old switch to work.\n\nMy intention was simply to replace the ON/OFF switch, but the original switch is no longer available. DeWalt created replacement kit **5140112-17**, which replaces the entire handle assembly with a redesigned switch. The kit costs around $75. That's kind of expensive when all you really need is a replacement switch! These kits are readily available online.\n\nMy speculation is that the original switch was problematic enough that DeWalt decided to redesign the switch and handle assembly rather than simply provide a replacement switch.\n\nA picture shows the original handle and switch. Notice the cord clamp and the mounting area for the cord protector.\n\nThe next picture shows t",
+        "score": 8,
+        "num_comments": 0,
+        "created_utc": 1796741279.0,
+        "url": "https://www.reddit.com/gallery/1yfz1xl",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yfz1xl/replacing_the_onoff_switch_on_a_dewalt_dw705/",
+        "relevance_score": 43.199999999999996,
+        "matched_brands": [
+          "dewalt",
+          "dewalt",
+          "ge"
+        ],
+        "matched_products": [
+          "miter saw",
+          "dremel",
+          "rotary tool"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "Makita",
+        "title": "Makita vs. Ryobi for nailers (18ga | 16ga)",
+        "selftext": "Love Makita and basically all our tools are LXT or XGT. Not a pro (DIY-er). \n\n**I recall there use to be a general consensus that the LXT nailers (18ga brad and 15/16ga finish) were meh at best and not as good as Ryobi’s air strike.** \n\n**How are the Makita nailers now? Looking to possibly add a 15 or 16ga (still undecided) nailer. (would love to hear any advice how to choose between the two. would be for basic DIY home use, not setting doors and installing base/crown every day).** ",
+        "score": 6,
+        "num_comments": 25,
+        "created_utc": 1796600084.0,
+        "url": "https://www.reddit.com/r/Makita/comments/1yeo1jw/makita_vs_ryobi_for_nailers_18ga_16ga/",
+        "permalink": "https://reddit.com/r/Makita/comments/1yeo1jw/makita_vs_ryobi_for_nailers_18ga_16ga/",
+        "relevance_score": 36.96,
+        "matched_brands": [
+          "ryobi",
+          "makita",
+          "makita",
+          "ryobi",
+          "ge"
+        ],
+        "matched_products": [],
+        "matched_keywords": [],
+        "detected_intents": [
+          "learning_intent",
+          "learning_intent",
+          "comparison"
+        ]
+      },
+      {
+        "subreddit": "appliances",
+        "title": "Refrigerator advice",
+        "selftext": "Hey everyone looking for some advice. I'm a new homeowner bought a samsung fridge about 5 years ago and its no longer working. Had a tech come look at it, there is a leak and its not worth fixing. Obviously Samsung is not a reliable brand in this space. Looking for educated opinions on the most reliable brands and brands to avoid at all cost as replacing a 1k$ fridge every 5 years doesn't sound fun. Looking for 28-30in top freezer refrigerators without any extras just need cold groceries. Thanks in advance for your advice/expertise. ",
+        "score": 10,
+        "num_comments": 46,
+        "created_utc": 1796753649.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "relevance_score": 35.4,
+        "matched_brands": [
+          "ge",
+          "samsung"
+        ],
+        "matched_products": [
+          "refrigerator",
+          "fridge",
+          "freezer"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent"
+        ]
+      }
+    ],
+    "content_angle": "How To Guides Content",
+    "example_videos": [
+      "Custom content needed"
+    ],
+    "hashtags": [
+      "#how_to_guides"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "iMB_JpEScMY",
+        "title": "How to Replace the Switch on a DeWALT DW703 Miter Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch for your DeWALT DW703 miter saw here: http://www.ereplacementparts.com/switch-p-66326.html\n\nFor other DeWALT miter saw parts, visit: http://www.ereplacementparts.com/dewalt...",
+        "relevance_score": 63.12,
+        "scoring_breakdown": {
+          "semantic_score": 28.55,
+          "keyword_score": 16,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔1.1",
+            "comparison:3.6↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "FJ1Wo2xufzI",
+        "title": "How to Install a Switch Kit on a DeWALT DW705 Miter Saw (Part # 5140112-17)",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch kit for your DeWALT DW705 miter saw here: http://www.ereplacementparts.com/switch-kit-p-1458653.html\n\nThis tutorial will show you how to install a switch kit on a DeWALT...",
+        "relevance_score": 62.19,
+        "scoring_breakdown": {
+          "semantic_score": 27.84,
+          "keyword_score": 16,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔3.3000000000000003",
+            "comparison:3.6↔0.9"
+          ]
+        }
+      },
+      {
         "video_id": "hpX_qWYBeME",
         "title": "Dryer Troubleshooting: How to Disassemble a Front Control Samsung Dryer | PartSelect.com",
         "channel": "partselect",
         "description_snippet": "We've already showed you how to disassemble two Whirlpool Dryer models, and this week, we're going to take you through a Front-Control Samsung Dryer disassembly! We'll show you how to gain...",
-        "relevance_score": 56.58,
+        "relevance_score": 43.01,
         "scoring_breakdown": {
-          "semantic_score": 13.53,
-          "keyword_score": 30,
-          "intent_score": 0,
+          "semantic_score": 8.88,
+          "keyword_score": 22,
+          "intent_score": 2.2,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
@@ -1442,33 +1133,290 @@
           "keyword_matches": [
             "tfidf:model",
             "tfidf:samsung",
-            "tfidf:ve",
-            "fuzzy_tfidf:electric(75.0)",
-            "fuzzy_tfidf:best(75.0)"
+            "brand:samsung",
+            "brand:model",
+            "entity:samsung"
           ],
-          "intent_matches": []
+          "intent_matches": [
+            "how_to_guide:1.1↔3.3000000000000003"
+          ]
         }
       },
       {
-        "video_id": "koOpWGaYiSc",
-        "title": "Tool Tear Down: Electric Chainsaw | How to Disassemble Your Chainsaw | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "In our latest Tool Tear Down, we're going to be taking a look at the Electric Chainsaw. We'll take one of these machines apart, and show you how they work, some of the parts that can malfunction,...",
-        "relevance_score": 55.72,
+        "video_id": "v5bgEvFV_4U",
+        "title": "Top 5 Essential Hand Tools That Every DIYer Should Own! | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "If you're looking to get into DIY repairs and projects around your house, you may be wondering what tools you'll need to help you get started. In this video, our home-DIY expert Denika will...",
+        "relevance_score": 39.89,
         "scoring_breakdown": {
-          "semantic_score": 20.86,
-          "keyword_score": 22,
+          "semantic_score": 15.69,
+          "keyword_score": 13,
+          "intent_score": 2.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:looking",
+            "fuzzy_tfidf:years(80.0)",
+            "tfidf:use"
+          ],
+          "intent_matches": [
+            "buying_advice:8.0↔1.0"
+          ]
+        }
+      },
+      {
+        "video_id": "-1mfQ5tiBNg",
+        "title": "How to Replace the Switch on a DeWalt DW718 Miter Saw (Part # 606056-00)",
+        "channel": "fixtechguides",
+        "description_snippet": "Switches tend to wear out faster than many other miter saw parts. In this video, Mark shows you how to replace the switch yourself, saving you lots of time and money compared to taking your...",
+        "relevance_score": 60.09,
+        "scoring_breakdown": {
+          "semantic_score": 28.02,
+          "keyword_score": 16,
+          "intent_score": 2.2,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "how_to_guide:1.1↔2.2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "theme": "repair_help",
+    "post_count": 58,
+    "avg_engagement": 73.13793103448276,
+    "avg_relevance": 22.908275862068958,
+    "total_comments": 1683,
+    "demand_strength": 97176.90620689651,
+    "sample_posts": [
+      {
+        "subreddit": "Dewalt",
+        "title": "Replacing the ON/OFF Switch on a DeWalt DW705 Compound Miter Saw",
+        "selftext": "I needed to replace the ON/OFF switch on my DeWalt DW705 Compound Miter Saw. Over the years, it would occasionally get stuck in the ON position. I was able to open the handle assembly, clean things up, and get the saw operating again. Eventually, it got to the point where I could no longer get the old switch to work.\n\nMy intention was simply to replace the ON/OFF switch, but the original switch is no longer available. DeWalt created replacement kit **5140112-17**, which replaces the entire handle assembly with a redesigned switch. The kit costs around $75. That's kind of expensive when all you really need is a replacement switch! These kits are readily available online.\n\nMy speculation is that the original switch was problematic enough that DeWalt decided to redesign the switch and handle assembly rather than simply provide a replacement switch.\n\nA picture shows the original handle and switch. Notice the cord clamp and the mounting area for the cord protector.\n\nThe next picture shows t",
+        "score": 8,
+        "num_comments": 0,
+        "created_utc": 1796741279.0,
+        "url": "https://www.reddit.com/gallery/1yfz1xl",
+        "permalink": "https://reddit.com/r/Dewalt/comments/1yfz1xl/replacing_the_onoff_switch_on_a_dewalt_dw705/",
+        "relevance_score": 43.199999999999996,
+        "matched_brands": [
+          "dewalt",
+          "dewalt",
+          "ge"
+        ],
+        "matched_products": [
+          "miter saw",
+          "dremel",
+          "rotary tool"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "appliancerepair",
+        "title": "Should I NOT get this LG  LDCS24223S",
+        "selftext": "I have a Frigidaire refrigerator that is 24 year old & it has been great for us. It has not caused any issue. But it is getting older. Long story short I found a preowned LDCS24223S LG stainless steel bottom freezer/top refrigerator built in 2016 that a seller on FB market place has for sale. Our kids have bought a washer/dryer from them & a stove & they have been very good to them.|  \nThey had a issue with the washer they got from them 6 months after they bought it ( a used one) and they came out free of charge & fixed it. They seem to have a good reputation.   \nThey are offering to me the LG LDCS24223S for $375.00 Installed & he told me he did replace the compressor last week & tested it and it works great. I am not sure IF I want to get it?  I am Leary of the compressor & door seal issues? The seller said he will give me a 30 day warranty. I do k ow my kids like him because he is courteous and seems to be honest. Anyway, any thoughts? Every day when I see my Frigidaire I am amazed t",
+        "score": 2,
+        "num_comments": 6,
+        "created_utc": 1796957788.0,
+        "url": "https://www.reddit.com/r/appliancerepair/comments/1yi0x3y/should_i_not_get_this_lg_ldcs24223s/",
+        "permalink": "https://reddit.com/r/appliancerepair/comments/1yi0x3y/should_i_not_get_this_lg_ldcs24223s/",
+        "relevance_score": 43.199999999999996,
+        "matched_brands": [
+          "ge",
+          "lg",
+          "frigidaire"
+        ],
+        "matched_products": [
+          "washer",
+          "dryer",
+          "refrigerator",
+          "freezer"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "troubleshooting",
+          "troubleshooting"
+        ]
+      },
+      {
+        "subreddit": "appliances",
+        "title": "Refrigerator advice",
+        "selftext": "Hey everyone looking for some advice. I'm a new homeowner bought a samsung fridge about 5 years ago and its no longer working. Had a tech come look at it, there is a leak and its not worth fixing. Obviously Samsung is not a reliable brand in this space. Looking for educated opinions on the most reliable brands and brands to avoid at all cost as replacing a 1k$ fridge every 5 years doesn't sound fun. Looking for 28-30in top freezer refrigerators without any extras just need cold groceries. Thanks in advance for your advice/expertise. ",
+        "score": 10,
+        "num_comments": 46,
+        "created_utc": 1796753649.0,
+        "url": "https://www.reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "permalink": "https://reddit.com/r/Appliances/comments/1yg4668/refrigerator_advice/",
+        "relevance_score": 35.4,
+        "matched_brands": [
+          "ge",
+          "samsung"
+        ],
+        "matched_products": [
+          "refrigerator",
+          "fridge",
+          "freezer"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "learning_intent"
+        ]
+      }
+    ],
+    "content_angle": "Troubleshooting & Repair Tutorials",
+    "example_videos": [
+      "Common tool problems and fixes",
+      "Appliance troubleshooting guide",
+      "When to repair vs replace"
+    ],
+    "hashtags": [
+      "#repair",
+      "#troubleshooting",
+      "#DIYrepair",
+      "#maintenance"
+    ],
+    "matched_videos": [
+      {
+        "video_id": "iMB_JpEScMY",
+        "title": "How to Replace the Switch on a DeWALT DW703 Miter Saw",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch for your DeWALT DW703 miter saw here: http://www.ereplacementparts.com/switch-p-66326.html\n\nFor other DeWALT miter saw parts, visit: http://www.ereplacementparts.com/dewalt...",
+        "relevance_score": 61.34,
+        "scoring_breakdown": {
+          "semantic_score": 29.38,
+          "keyword_score": 16,
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "comparison:2.7↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "FJ1Wo2xufzI",
+        "title": "How to Install a Switch Kit on a DeWALT DW705 Miter Saw (Part # 5140112-17)",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement switch kit for your DeWALT DW705 miter saw here: http://www.ereplacementparts.com/switch-kit-p-1458653.html\n\nThis tutorial will show you how to install a switch kit on a DeWALT...",
+        "relevance_score": 59.15,
+        "scoring_breakdown": {
+          "semantic_score": 27.7,
+          "keyword_score": 16,
+          "intent_score": 1.8,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
+          ],
+          "intent_matches": [
+            "comparison:2.7↔0.9"
+          ]
+        }
+      },
+      {
+        "video_id": "t4m4_eEcAog",
+        "title": "Samsung Refrigerator Repair - How to Replace the Door Switch (Samsung Part #DA34 0066C)",
+        "channel": "partselect",
+        "description_snippet": "Do you need help replacing the Door Switch (Part #DA34-0066C) in your Refrigerator? With this video, we will show you how easy it is to complete this repair yourself, by taking you through...",
+        "relevance_score": 47.5,
+        "scoring_breakdown": {
+          "semantic_score": 21.1,
+          "keyword_score": 24,
+          "intent_score": 2.4,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:switch",
+            "fuzzy_tfidf:bought(80.0)",
+            "tfidf:refrigerator",
+            "tfidf:samsung",
+            "brand:samsung"
+          ],
+          "intent_matches": [
+            "troubleshooting:2.4↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "UerVcdQXJ_Y",
+        "title": "Refrigerator Maintenance - Changing Ice & Water Filter (GE Part# MWF)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 46.67,
+        "scoring_breakdown": {
+          "semantic_score": 15.9,
+          "keyword_score": 16,
+          "intent_score": 4.0,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "tfidf:refrigerator",
+            "brand:model",
+            "entity:model"
+          ],
+          "intent_matches": [
+            "troubleshooting:2.4↔1.2",
+            "maintenance:0.8↔0.8"
+          ]
+        }
+      },
+      {
+        "video_id": "-1mfQ5tiBNg",
+        "title": "How to Replace the Switch on a DeWalt DW718 Miter Saw (Part # 606056-00)",
+        "channel": "fixtechguides",
+        "description_snippet": "Switches tend to wear out faster than many other miter saw parts. In this video, Mark shows you how to replace the switch yourself, saving you lots of time and money compared to taking your...",
+        "relevance_score": 57.9,
+        "scoring_breakdown": {
+          "semantic_score": 28.54,
+          "keyword_score": 16,
           "intent_score": 0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "tfidf:electric",
-            "fuzzy_tfidf:best electric(76.92307692307692)",
-            "fuzzy_tfidf:best(75.0)",
-            "product:saw"
+            "tfidf:switch",
+            "tfidf:dewalt",
+            "product:saw",
+            "product:dewalt"
           ],
           "intent_matches": []
         }
@@ -1477,102 +1425,87 @@
   },
   {
     "theme": "outdoor_power_equipment",
-    "post_count": 23,
-    "avg_engagement": 50.21739130434783,
-    "avg_relevance": 20.161739130434782,
-    "total_comments": 400,
-    "demand_strength": 23286.808695652173,
+    "post_count": 29,
+    "avg_engagement": 87.24137931034483,
+    "avg_relevance": 17.249655172413792,
+    "total_comments": 567,
+    "demand_strength": 43641.627586206894,
     "sample_posts": [
       {
-        "subreddit": "Chainsaw",
-        "title": "What Is The Best Electric Chainsaw in 2027?",
-        "selftext": "Now I'm currently searching for the **best electric chainsaw in 2027** that is powerful, safe to use, and handles everyday cutting tasks like trimming branches, cutting firewood, and light yard work. I want something with a long battery life, easy start mechanism, and that operates smoothly without too much noise or maintenance.\n\nI've come across several options during my research, but I'd love to hear about your personal experiences and recommendations. Some options I've been considering include:\n\n* **DEWALT 20V MAX XR Chainsaw**\n* **Greenworks 40V Cordless Chainsaw**\n* **BLACK+DECKER 40V MAX Cordless Chainsaw**\n* **Oregon CS1500 Self-Sharpening Chainsaw**\n* **Makita XCU03PT1 Cordless Chain Saw**\n* **EGO Power+ CS1604 Chainsaw**\n* **Ryobi ONE+ HP 18V Brushless Chainsaw**\n\nIf you have any personal favorites or additional insights on these **best electric chainsaws in 2027** or others that might be better for cutting performance, battery efficiency, and everyday yard reliability, please",
-        "score": 0,
+        "subreddit": "Ryobi",
+        "title": "My mower broke so I fixed it.",
+        "selftext": "So, I've had this Ryobi mower since 2020. Works great. I use it for grass and leaves. Not really any problems until this year.\n\nThe plastic housing inside the shroud near the pull bar broke, and thus the switch that needs to be pressed to start the mower would back away from the bar, causing the mower to shut off randomly while mowing.\n\nI told my neighbor the problem and he joked and said \"put in a toggle switch.\"\n\nI asked if that'd really work, and he said yes, because all the bar switch does is finish a circuit and allow the mower to run, and a toggle switch does the same thing.\n\nChallenge accepted.\n\nWe took the shroud off, found where the housing had sheared away and that the little switch that the bar normally pressed was essentially free floating. We took it out, disconnected it, and then drilled a hole in the shroud with a drill press and cleaned up some parts to make it look nice.\n\nThen we attached the wires to the toggle, fed it through the shroud and screwed it in, and then us",
+        "score": 33,
         "num_comments": 8,
-        "created_utc": 1796529460.0,
-        "url": "https://www.reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1ye0i1j/what_is_the_best_electric_chainsaw_in_2027/",
-        "relevance_score": 74.16,
+        "created_utc": 1796804921.0,
+        "url": "https://i.redd.it/kuzi2kxuth6i1.jpeg",
+        "permalink": "https://reddit.com/r/ryobi/comments/1ygl6zw/my_mower_broke_so_i_fixed_it/",
+        "relevance_score": 34.8,
         "matched_brands": [
-          "ego",
-          "greenworks",
           "ryobi",
-          "dewalt",
-          "makita",
-          "dewalt",
-          "makita",
-          "ryobi"
+          "ryobi",
+          "ge"
+        ],
+        "matched_products": [
+          "drill",
+          "angle grinder"
+        ],
+        "matched_keywords": [
+          "battery"
+        ],
+        "detected_intents": [
+          "troubleshooting",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "landscaping",
+        "title": "Leaf blower vs Rake",
+        "selftext": "I got a Milwaukee m18 fuel leaf blower. As far as I can tell it’s not lacking power. However, I often find myself putting that away in favor for the old school metal rake. \n\nAm I using the leaf blower incorrectly? \n\nIs the blower only useful in certain scenarios?\n\nIs it a skill issue?\n\nSeems to me the blower might only be better for the “broad strokes”. Getting a large area somewhat condensed into a tighter area. \n\nAfter that, it seems to be more trouble then it’s worth trying to make small piles. ",
+        "score": 5,
+        "num_comments": 20,
+        "created_utc": 1797110401.0,
+        "url": "https://i.redd.it/c7543z6v377i1.jpeg",
+        "permalink": "https://reddit.com/r/landscaping/comments/1yje396/leaf_blower_vs_rake/",
+        "relevance_score": 33.12,
+        "matched_brands": [
+          "milwaukee",
+          "milwaukee",
+          "skil",
+          "ge"
+        ],
+        "matched_products": [
+          "leaf blower"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "comparison",
+          "comparison"
+        ]
+      },
+      {
+        "subreddit": "Ryobi",
+        "title": "40v Best bang for the buck",
+        "selftext": "Last year, we bought my father-in-law a 40v Ryobi blower with an 8ah battery.  He wants a spare battery.  The price for the battery alone is close to what I can get a tool and battery for.  So, what is the best tool package with a 6ah or 8ah battery?  He obviously doesn't need a blower.  He has a nice gas chainsaw and trimmer, but those could be options.",
+        "score": 8,
+        "num_comments": 15,
+        "created_utc": 1796826781.0,
+        "url": "https://www.reddit.com/r/ryobi/comments/1ygrfjj/40v_best_bang_for_the_buck/",
+        "permalink": "https://reddit.com/r/ryobi/comments/1ygrfjj/40v_best_bang_for_the_buck/",
+        "relevance_score": 27.599999999999998,
+        "matched_brands": [
+          "ryobi",
+          "ryobi",
+          "ge"
         ],
         "matched_products": [
           "chainsaw"
         ],
         "matched_keywords": [
-          "yard work",
-          "cordless",
-          "brushless",
           "battery",
-          "reliability"
+          "ah"
         ],
-        "detected_intents": [
-          "buying_intent",
-          "comparison",
-          "maintenance",
-          "maintenance"
-        ]
-      },
-      {
-        "subreddit": "Chainsaw",
-        "title": "New to me marketplace deal",
-        "selftext": "Picked up a lightly used ms290 farm boss the other day. The seller has no idea if it ran or when it last ran. Gave $200 bucks for it, poured gas in it and it fired right up.\n\nThe longer story is I was looking for a 2 stage snowblower for a buddy cause he was on the hunt for one. Found a listing for a 24\" craftsman 2 stage snowblower that looked barely used for $125 listed as running condition unknown. Sent my buddy the listing and he went out to go get it. The lady selling it said her husband had died years ago and she just needed to get rid of all his old lawn type stuff and go electric cause she couldn't use any of his stuff anyway and that she had more he could look at while he was there. She had some string trimmers and tiller and stuff but she also had an 025 and an ms290 chainsaws. He called me asked if I wanted anything so I said offer $300 for the saws and she took it. My buddy wanted the 025 so he ended up with that and the snowblower for $225 and I got the ms290 for $200. Eve",
-        "score": 8,
-        "num_comments": 6,
-        "created_utc": 1796489264.0,
-        "url": "https://i.redd.it/y6js3q8xsr5i1.jpeg",
-        "permalink": "https://reddit.com/r/Chainsaw/comments/1ydm9e5/new_to_me_marketplace_deal/",
-        "relevance_score": 41.4,
-        "matched_brands": [
-          "craftsman",
-          "craftsman",
-          "ge"
-        ],
-        "matched_products": [
-          "chainsaw",
-          "string trimmer",
-          "tiller"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "learning_intent"
-        ]
-      },
-      {
-        "subreddit": "appliancerepair",
-        "title": "Whirlpool dishwasher, circulation pump replaced but not running, control board? Error codes F6E4, then F4E3. It fills with water fine.",
-        "selftext": "Newer Whirlpool dishwasher is not spraying. It enters the cycle, fills to a 1\" depth at the bottom, and then the pump does not engage. The only sound you hear is the fan in the door running.\n\nThe circulation pump and the water inlet valve has been replaced. I've powered off at the breaker a few times and back on again. I don't see any issues with the float, it fills fine. Spray arms checked for clogs.\n\nDiagnostic mode gives error codes of F6E4, then F4E3. I'm thinking I'll need to replace the control board too.\n\nAny thoughts?\n\nI'm on a mission to fix all the broken things in my house. I've fixed the lawnmower, cleared our 50ft clogged dryer vent, replaced the glides and bearing on the squealing dryer, and replaced the element on my stove. This is the last thing, hopefully!\n\n**UPDATE: Checked float switch, it's working fine. Power is coming out from the control board at around 120v to the pump.** **Ran diagnostic again, and it's added \"Diverter can't find position\" to the list of codes.",
-        "score": 3,
-        "num_comments": 9,
-        "created_utc": 1796223647.0,
-        "url": "https://v.redd.it/47y6l9axt55i1",
-        "permalink": "https://reddit.com/r/appliancerepair/comments/1yb0sor/whirlpool_dishwasher_circulation_pump_replaced/",
-        "relevance_score": 39.0,
-        "matched_brands": [
-          "whirlpool",
-          "ge"
-        ],
-        "matched_products": [
-          "washer",
-          "dryer",
-          "dishwasher"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "troubleshooting",
-          "troubleshooting"
-        ]
+        "detected_intents": []
       }
     ],
     "content_angle": "OPE Reviews, Maintenance & Buying Guides",
@@ -1594,135 +1527,127 @@
         "title": "Gas Powered Leaf Blower or Battery Powered Leaf Blower? Which One Is Better? | eReplacementParts.com",
         "channel": "fixtechguides",
         "description_snippet": "We're back this week with another buyer's guide! We've taken you through Gas Powered vs Battery Powered Lawn Mowers (https://www.youtube.com/watch?v=FVhkavCI7h4) and Chainsaws (https://www.youtube....",
-        "relevance_score": 65.63,
+        "relevance_score": 70.78,
         "scoring_breakdown": {
-          "semantic_score": 22.48,
-          "keyword_score": 22,
-          "intent_score": 6.0,
+          "semantic_score": 18.85,
+          "keyword_score": 30,
+          "intent_score": 5.6,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:replaced(87.5)",
-            "tfidf:ve",
-            "product:mower",
-            "product:saw"
+            "tfidf:blower",
+            "tfidf:battery",
+            "tfidf:leaf blower",
+            "tfidf:leaf",
+            "tfidf:mower"
           ],
           "intent_matches": [
             "buying_advice:5.0↔1.0",
-            "how_to_guide:1.1↔1.1",
-            "comparison:0.9↔1.8"
+            "comparison:1.8↔1.8"
           ]
         }
       },
       {
-        "video_id": "koOpWGaYiSc",
-        "title": "Tool Tear Down: Electric Chainsaw | How to Disassemble Your Chainsaw | eReplacementParts.com",
+        "video_id": "SzbukissE7E",
+        "title": "How to Do Maintenance on a Backpack Blower",
         "channel": "fixtechguides",
-        "description_snippet": "In our latest Tool Tear Down, we're going to be taking a look at the Electric Chainsaw. We'll take one of these machines apart, and show you how they work, some of the parts that can malfunction,...",
-        "relevance_score": 59.62,
+        "description_snippet": "A leaf blower can be a landscaper's best friend. In this video Mark will guide you through the steps required to maintain your leaf blower, keeping your leaf blower in great shape year 'round....",
+        "relevance_score": 56.91,
         "scoring_breakdown": {
-          "semantic_score": 19.26,
-          "keyword_score": 22,
-          "intent_score": 4.6,
+          "semantic_score": 12.77,
+          "keyword_score": 29,
+          "intent_score": 2.0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:replaced(87.5)",
-            "fuzzy_tfidf:fine(75.0)",
-            "tfidf:electric",
-            "product:saw"
+            "tfidf:blower",
+            "tfidf:leaf blower",
+            "tfidf:leaf",
+            "fuzzy_tfidf:mower(80.0)",
+            "fuzzy_tfidf:area(75.0)"
           ],
           "intent_matches": [
-            "troubleshooting:6.0↔1.2",
-            "how_to_guide:1.1↔1.1"
+            "buying_advice:5.0↔1.0"
           ]
         }
       },
       {
-        "video_id": "7u28aG7NfLk",
-        "title": "Chainsaw Troubleshooting: How to Properly Clean Your Chainsaw | PartSelect.com",
+        "video_id": "KYafjwm8ijk",
+        "title": "Dryer Repair - Replacing the Multi Rib Belt (Whirlpool Part# 40111201)",
         "channel": "partselect",
-        "description_snippet": "Maintaining yours chainsaw can be a little extra work, but can have HUGE rewards. A clean chainsaw is an efficient chainsaw, and in this video, we'll show you how to properly clean yours, so...",
-        "relevance_score": 53.82,
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 51.85,
         "scoring_breakdown": {
-          "semantic_score": 18.6,
+          "semantic_score": 11.48,
+          "keyword_score": 26,
+          "intent_score": 2.4,
+          "content_boost": 1.3,
+          "content_type": "tutorial"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:leaf(75.0)",
+            "fuzzy_tfidf:area(75.0)",
+            "fuzzy_tfidf:rake(75.0)",
+            "fuzzy_tfidf:tool(75.0)"
+          ],
+          "intent_matches": [
+            "troubleshooting:3.5999999999999996↔1.2"
+          ]
+        }
+      },
+      {
+        "video_id": "n-_0f50GJmI",
+        "title": "Leaf Blower Troubleshooting:  Top 6 Reasons Your Leaf Blower Won't Start | PartSelect.com",
+        "channel": "partselect",
+        "description_snippet": "It goes without saying that if your leaf blower won't start, then it can't do its job removing leaves and other debris from your yard.\n\nIn this video we'll go through some of the most common...",
+        "relevance_score": 50.58,
+        "scoring_breakdown": {
+          "semantic_score": 18.98,
+          "keyword_score": 27,
+          "intent_score": 0,
+          "content_boost": 1.1,
+          "content_type": "comparison"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:blower",
+            "tfidf:leaf blower",
+            "tfidf:leaf",
+            "fuzzy_tfidf:switch(83.33333333333334)",
+            "fuzzy_tfidf:mower(80.0)"
+          ],
+          "intent_matches": []
+        }
+      },
+      {
+        "video_id": "PiqZC3eJM3U",
+        "title": "How to Replace the Engine Stop Switch on a Troy-Bilt TB130 Lawn Mower (Part # 35120-ZM0-003)",
+        "channel": "fixtechguides",
+        "description_snippet": "Get a replacement engine stop switch for your Troy-Bilt TB130 lawn mower here: http://www.ereplacementparts.com/switch-assy-engine-stop-p-554910.html\n\nThis tutorial will show you how to remove...",
+        "relevance_score": 52.48,
+        "scoring_breakdown": {
+          "semantic_score": 19.57,
           "keyword_score": 19,
-          "intent_score": 3.8000000000000003,
+          "intent_score": 1.8,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:chainsaw",
-            "tfidf:ve",
-            "fuzzy_tfidf:electric(75.0)",
-            "product:saw",
-            "product:chainsaw"
+            "tfidf:switch",
+            "tfidf:mower",
+            "fuzzy_tfidf:area(75.0)",
+            "fuzzy_tfidf:best(75.0)",
+            "product:mower"
           ],
           "intent_matches": [
-            "how_to_guide:1.1↔2.2",
-            "maintenance:0.8↔2.4000000000000004"
-          ]
-        }
-      },
-      {
-        "video_id": "vEUugYzsI3g",
-        "title": "A Complete Guide to Basic Chainsaw Maintenance | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "If you're a seasonal chainsaw user, meaning that you use the chainsaw for specific jobs here and there around the house, it's important that you conduct some routine maintenance, if your saw...",
-        "relevance_score": 52.92,
-        "scoring_breakdown": {
-          "semantic_score": 19.91,
-          "keyword_score": 17,
-          "intent_score": 3.8000000000000003,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:fine(75.0)",
-            "fuzzy_tfidf:electric(75.0)",
-            "product:saw",
-            "product:chainsaw"
-          ],
-          "intent_matches": [
-            "how_to_guide:1.1↔1.1",
-            "maintenance:0.8↔2.4000000000000004"
-          ]
-        }
-      },
-      {
-        "video_id": "0dFEr3UAKk4",
-        "title": "Complete Guide to Chainsaw Maintenance | eReplacementParts.com",
-        "channel": "fixtechguides",
-        "description_snippet": "Keeping your chainsaw in good working order, it's important to develop a consistent maintenance routine.  Not only will this help your chainsaw last longer, but it will help improve its performance...",
-        "relevance_score": 58.57,
-        "scoring_breakdown": {
-          "semantic_score": 18.21,
-          "keyword_score": 22,
-          "intent_score": 8.6,
-          "content_boost": 1.2,
-          "content_type": "review"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "tfidf:chainsaw",
-            "fuzzy_tfidf:replaced(87.5)",
-            "fuzzy_tfidf:fine(75.0)",
-            "tfidf:ve",
-            "product:saw"
-          ],
-          "intent_matches": [
-            "troubleshooting:6.0↔2.4",
-            "how_to_guide:1.1↔1.1",
-            "maintenance:0.8↔3.2"
+            "comparison:1.8↔0.9"
           ]
         }
       }
@@ -1730,76 +1655,82 @@
   },
   {
     "theme": "utility_appliances",
-    "post_count": 4,
-    "avg_engagement": 11.75,
-    "avg_relevance": 14.49,
-    "total_comments": 34,
-    "demand_strength": 681.03,
+    "post_count": 8,
+    "avg_engagement": 16.875,
+    "avg_relevance": 13.796999999999997,
+    "total_comments": 106,
+    "demand_strength": 1862.5949999999996,
     "sample_posts": [
       {
-        "subreddit": "HVAC",
-        "title": "LG Multi V 5 (fuck you LG)",
-        "selftext": "Working on some multi v 5 single chassis and a triple chassis system, failed compressors - if you've worked on these damn things you know you can't put a core removal tool on them and get the cores out. If I put it into vacuum mode via the chassis dip switches and control board will eevs across the system stay open if I cut power at the disconnect? I want to just remove the damn electrical box since I need to replace boards and reapply the thermal compound anyway.",
-        "score": 7,
-        "num_comments": 3,
-        "created_utc": 1796416800.0,
-        "url": "https://www.reddit.com/r/HVAC/comments/1ycysjo/lg_multi_v_5_fuck_you_lg/",
-        "permalink": "https://reddit.com/r/HVAC/comments/1ycysjo/lg_multi_v_5_fuck_you_lg/",
-        "relevance_score": 21.96,
-        "matched_brands": [
-          "ge",
-          "lg"
-        ],
-        "matched_products": [
-          "vacuum"
-        ],
-        "matched_keywords": [],
-        "detected_intents": [
-          "troubleshooting",
-          "comparison"
-        ]
-      },
-      {
-        "subreddit": "BuyItForLife",
-        "title": "Boots and socks for long periods of sitting?",
-        "selftext": "I've seen a lot of recommendations on this subreddit for bean boots, sorels, and blundstone boots but I was wondering will these keep my toes warm if I'm going to be sitting still at work? Or is it more for walking around? The place I work in is a small room inside an auto repair shop so it feels like I'm working outdoors. My space heater keeps my body warm but my toes are cold (My entire foot and ankle feels cold if I touch it but I don't really notice it and it's just my toes that bother me). I tried darn tough's steely quarter midweight work socks with bionico boots and my toes were still cold. I think the issue is that my feet are cold before I leave home so there's nothing to insulate but I don't know how to make them warm before I put on the socks. I tried putting them on as soon as I woke up and got out of my blankets but they were still cold at work.",
-        "score": 28,
-        "num_comments": 27,
-        "created_utc": 1796246881.0,
-        "url": "https://www.reddit.com/r/BuyItForLife/comments/1ybb8df/boots_and_socks_for_long_periods_of_sitting/",
-        "permalink": "https://reddit.com/r/BuyItForLife/comments/1ybb8df/boots_and_socks_for_long_periods_of_sitting/",
-        "relevance_score": 16.2,
-        "matched_brands": [],
-        "matched_products": [
-          "space heater"
-        ],
-        "matched_keywords": [
-          "outdoor"
-        ],
-        "detected_intents": [
-          "buying_intent",
-          "troubleshooting",
-          "learning_intent"
-        ]
-      },
-      {
-        "subreddit": "appliances",
-        "title": "Which Mason jar vacuum sealer would you go with?",
-        "selftext": "Hey all! I've been using a regular vacuum sealer for bags to portion and freeze meat, and I'm thinking about getting a Mason jar vacuum sealer too. I have quite a few pantry staples like chips, breakfast cereal, rice, pasta, and coffee beans that I'd like to store in jars to help keep them fresh longer. I've come across the heiyo vp05 and mason genie while looking around. Their looks and how they work seem pretty similar. The heiyo is a bit more affordable, so I'm considering it, but I'm also curious about how well both of them actually seal. Has anyone tried either one?\n\n*Processing img xad3cd3vr35i1...*\n\n*Processing img g8oi4cnvr35i1...*\n\n",
-        "score": 5,
-        "num_comments": 4,
-        "created_utc": 1796011260.0,
-        "url": "https://www.reddit.com/r/Appliances/comments/1y8yamd/which_mason_jar_vacuum_sealer_would_you_go_with/",
-        "permalink": "https://reddit.com/r/Appliances/comments/1y8yamd/which_mason_jar_vacuum_sealer_would_you_go_with/",
-        "relevance_score": 10.799999999999999,
+        "subreddit": "appliancerepair",
+        "title": "[FIXED] Woleix 20L dehumidifier (WD25-250926) – E3 \"gas leak\" error was a faulty evaporator thermistor, not refrigerant",
+        "selftext": "TL;DR: My Woleix dehumidifier constantly showed E3 (\"gas leakage\" per the manual). The refrigerant circuit was fine. Root cause: the evaporator (\"PIPE\") NTC thermistor had an intermittent internal fault and read far too warm while sitting on a cold coil. Replaced it with a 5 kΩ / B 3470 NTC probe from Amazon – E3 is gone and the unit dehumidifies normally again.\n\n**Device / symptoms**\n- Woleix 20 L dehumidifier, model WD25-250926, bought on Amazon.de, delivered January 2026.\n- After about 10 months: permanent E3, no dehumidification. Unplugging/reset didn't help.\n- The manual says E3 = gas leak, OR a non-original drain hose, OR a wrongly installed drain hose. I ran it with the original hose and without any hose (drain cap on) – E3 stayed.\n- Manufacturer didn't respond, Amazon seller is gone.\n\n**How the \"leak detection\" probably works**\nI found no gas sensor. The wiring diagram shows two thermistors, \"R\" (room air) and \"PIPE\" (evaporator), plus a humidity sensor. The manual of a compara",
+        "score": 2,
+        "num_comments": 0,
+        "created_utc": 1796988381.0,
+        "url": "https://www.reddit.com/r/appliancerepair/comments/1yi9928/fixed_woleix_20l_dehumidifier_wd25250926_e3_gas/",
+        "permalink": "https://reddit.com/r/appliancerepair/comments/1yi9928/fixed_woleix_20l_dehumidifier_wd25250926_e3_gas/",
+        "relevance_score": 34.32,
         "matched_brands": [
           "ge"
         ],
         "matched_products": [
-          "vacuum"
+          "dehumidifier",
+          "humidifier"
+        ],
+        "matched_keywords": [],
+        "detected_intents": [
+          "buying_intent",
+          "troubleshooting",
+          "troubleshooting",
+          "troubleshooting",
+          "comparison",
+          "comparison",
+          "maintenance"
+        ]
+      },
+      {
+        "subreddit": "HomeImprovement",
+        "title": "Musty Smell",
+        "selftext": "Good evening. I live in florida 6 months out of the year. My double wide smells musty. I do get mould in my carpet if don't set a dehumidifier. But the house still smells musty. I am getting lvp put in next week. I'm thinking i should spray or fog something on the underlayment. The lvp is a good one that you can basically soak in a bucket with no change. what should I use and should i spray or fog?\n\n",
+        "score": 7,
+        "num_comments": 10,
+        "created_utc": 1796859874.0,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/1yh4ebm/musty_smell/",
+        "permalink": "https://reddit.com/r/HomeImprovement/comments/1yh4ebm/musty_smell/",
+        "relevance_score": 15.6,
+        "matched_brands": [
+          "ge"
+        ],
+        "matched_products": [
+          "dehumidifier",
+          "humidifier"
         ],
         "matched_keywords": [],
         "detected_intents": []
+      },
+      {
+        "subreddit": "DIY",
+        "title": "Running molex pc fans with 24V adapter for DIY air purifier",
+        "selftext": "I have 3 molex fans that came with my pc case which are now just collecting dust, I already connected them to a DC female plug and bought a 12v DC adapter, it works but I feel like it needs more \"POWER\", with 24v they spin faster but would they be OK to run on twice the voltage? I don't care much about the fans themselves, I want to know if it can cause a fire or something or damage my power grid. AI dismisses it saying it would cause heat and destroy the fans but after a minute there is hardly any heat on the fans. Seems to be running fine.",
+        "score": 4,
+        "num_comments": 36,
+        "created_utc": 1796739380.0,
+        "url": "https://www.reddit.com/r/DIY/comments/1yfycm3/running_molex_pc_fans_with_24v_adapter_for_diy/",
+        "permalink": "https://reddit.com/r/DIY/comments/1yfycm3/running_molex_pc_fans_with_24v_adapter_for_diy/",
+        "relevance_score": 15.0,
+        "matched_brands": [
+          "ge"
+        ],
+        "matched_products": [
+          "air purifier"
+        ],
+        "matched_keywords": [
+          "volt"
+        ],
+        "detected_intents": [
+          "maintenance"
+        ]
       }
     ],
     "content_angle": "Home Utility Equipment Reviews",
@@ -1816,135 +1747,129 @@
     ],
     "matched_videos": [
       {
-        "video_id": "Vxo3BEDyB9g",
-        "title": "How to Replace the Power Switch on a Skil or Bosch Worm Drive Saw",
-        "channel": "fixtechguides",
-        "description_snippet": "In this video, Mark explains how to replace the switch on a Skil or Bosch Worm Drive Saw. On older saw models, the switch's wiring has changed, making it necessary for you to identify the correct...",
-        "relevance_score": 42.07,
+        "video_id": "8mbrnoG5Dnw",
+        "title": "Dryer Repair  - Replacing the High Limit Thermal Fuse (Whirlpool Part# 40113801)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 41.52,
         "scoring_breakdown": {
-          "semantic_score": 5.16,
-          "keyword_score": 25,
-          "intent_score": 2.2,
+          "semantic_score": 15.54,
+          "keyword_score": 14,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "fuzzy_tfidf:cold(75.0)",
-            "fuzzy_tfidf:work(75.0)",
             "tfidf:model",
-            "tfidf:ve",
-            "fuzzy_tfidf:warm(75.0)"
-          ],
-          "intent_matches": [
-            "how_to_guide:1.1↔2.2"
-          ]
-        }
-      },
-      {
-        "video_id": "L14hdT915aA",
-        "title": "How to Install a Driver Maintenance Kit on a Porter Cable Nail Gun",
-        "channel": "fixtechguides",
-        "description_snippet": "In this video, Mark guides you through a driver maintenance kit installation on a Porter Cable finishing nail gun. With the right maintenance kit, you can use these steps on most nail gun models....",
-        "relevance_score": 40.58,
-        "scoring_breakdown": {
-          "semantic_score": 8.42,
-          "keyword_score": 19,
-          "intent_score": 3.8000000000000003,
-          "content_boost": 1.3,
-          "content_type": "tutorial"
-        },
-        "match_evidence": {
-          "keyword_matches": [
-            "fuzzy_tfidf:toes(75.0)",
-            "tfidf:model",
-            "tfidf:ve",
+            "fuzzy_tfidf:hose(75.0)",
             "brand:model",
             "entity:model"
           ],
           "intent_matches": [
-            "how_to_guide:1.1↔2.2",
-            "maintenance:0.8↔2.4000000000000004"
+            "troubleshooting:3.5999999999999996↔1.2"
           ]
         }
       },
       {
-        "video_id": "i_rTn9MokPg",
-        "title": "A Quick Guide to HVAC Maintenance | PartSelect.com",
+        "video_id": "yM8Pr0F3rpc",
+        "title": "Refrigerator Maintenance - Replacing Ice & Water Filter (Whirlpool Part# 4396508)",
         "channel": "partselect",
-        "description_snippet": "If your home has an HVAC (Heating, Ventilation and Air Conditioning) System, it's important to perform routine maintenance, to ensure that it works its best. Taking a look at the system annually,...",
-        "relevance_score": 37.83,
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 40.68,
         "scoring_breakdown": {
-          "semantic_score": 7.3,
-          "keyword_score": 16,
-          "intent_score": 5.800000000000001,
+          "semantic_score": 13.29,
+          "keyword_score": 14,
+          "intent_score": 4.0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "fuzzy_tfidf:cold(75.0)",
-            "fuzzy_tfidf:toes(75.0)",
-            "tfidf:work",
-            "tfidf:ve"
+            "tfidf:model",
+            "fuzzy_tfidf:hose(75.0)",
+            "brand:model",
+            "entity:model"
           ],
           "intent_matches": [
-            "buying_advice:1.0↔1.0",
-            "how_to_guide:1.1↔1.1",
-            "maintenance:0.8↔2.4000000000000004"
+            "troubleshooting:3.5999999999999996↔1.2",
+            "maintenance:0.8↔0.8"
           ]
         }
       },
       {
-        "video_id": "OkkjE2u1Dgw",
-        "title": "Is Your Oven Control Board Broken? Here's How to Figure Out What's Wrong with Your Oven!",
-        "channel": "partselect",
-        "description_snippet": "Is nothing happening when you press your oven's buttons? Is the display of your oven not lighting up? It could be an issue with your control board! In this video, we'll take you through some...",
-        "relevance_score": 36.64,
+        "video_id": "EnuHMTMhjxE",
+        "title": "How to install a pump rebuild kit on a Ridgid Tri-Stack air compressor model OF50150TS",
+        "channel": "fixtechguides",
+        "description_snippet": "If leaking seals and service bills are compressing your expenses, it's time to face the fix. This tutorial will show you how to quickly install a pump rebuild kit on your Ridgid Tri-Stack air...",
+        "relevance_score": 35.89,
         "scoring_breakdown": {
-          "semantic_score": 2.19,
-          "keyword_score": 17,
-          "intent_score": 9.0,
+          "semantic_score": 12.6,
+          "keyword_score": 11,
+          "intent_score": 4.0,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "fuzzy_tfidf:cold(75.0)",
-            "fuzzy_tfidf:toes(75.0)",
-            "tfidf:ve",
-            "brand:control board",
-            "entity:control board"
+            "tfidf:model",
+            "brand:model",
+            "entity:model"
           ],
           "intent_matches": [
-            "buying_advice:1.0↔1.0",
-            "troubleshooting:3.5999999999999996↔2.4",
-            "how_to_guide:1.1↔1.1"
+            "troubleshooting:3.5999999999999996↔1.2",
+            "maintenance:0.8↔0.8"
           ]
         }
       },
       {
-        "video_id": "RF-nKshoR0M",
-        "title": "How to Prepare Your Furnace for Winter | PartSelect.com",
-        "channel": "partselect",
-        "description_snippet": "When the weather gets cold, it's time to fire up your furnace! But what if your furnace won't turn on our your furnace won't work? That can leave you and your family in the cold! Don't worry...",
-        "relevance_score": 35.67,
+        "video_id": "sM6ycYAVHgI",
+        "title": "DRYER REPAIR: How to Diagnose the Belt Break Switch on Your Dryer | FIX.com",
+        "channel": "fixtechguides",
+        "description_snippet": "Some dryer models use a belt switch attached to the belt tension pulley, which will open if the dryer's belt breaks, not allowing the dryer to operate. Symptoms of a broken belt are similar...",
+        "relevance_score": 33.81,
         "scoring_breakdown": {
-          "semantic_score": 8.24,
-          "keyword_score": 15,
-          "intent_score": 4.2,
+          "semantic_score": 13.01,
+          "keyword_score": 14,
+          "intent_score": 6.8,
+          "content_boost": 1.0,
+          "content_type": "repair"
+        },
+        "match_evidence": {
+          "keyword_matches": [
+            "tfidf:model",
+            "fuzzy_tfidf:hose(75.0)",
+            "brand:model",
+            "entity:model"
+          ],
+          "intent_matches": [
+            "buying_advice:2.0↔1.0",
+            "troubleshooting:3.5999999999999996↔2.4"
+          ]
+        }
+      },
+      {
+        "video_id": "sid2K9W_ums",
+        "title": "Refrigerator Repair - Replacing the Defrost Timer Kit (Whirlpool Part # 482493)",
+        "channel": "partselect",
+        "description_snippet": "Get model-specific repair help from PartSelect.com. Learn how to troubleshoot, diagnose and repair your appliance with user-generated installation instructions, hundreds of step-by-step repair...",
+        "relevance_score": 40.59,
+        "scoring_breakdown": {
+          "semantic_score": 14.83,
+          "keyword_score": 14,
+          "intent_score": 2.4,
           "content_boost": 1.3,
           "content_type": "tutorial"
         },
         "match_evidence": {
           "keyword_matches": [
-            "tfidf:cold",
-            "tfidf:work",
-            "tfidf:ve"
+            "tfidf:model",
+            "fuzzy_tfidf:hose(75.0)",
+            "brand:model",
+            "entity:model"
           ],
           "intent_matches": [
-            "buying_advice:1.0↔1.0",
-            "how_to_guide:1.1↔1.1"
+            "troubleshooting:3.5999999999999996↔1.2"
           ]
         }
       }
